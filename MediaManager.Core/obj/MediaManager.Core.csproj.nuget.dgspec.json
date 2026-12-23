@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Codes\\Apps\\LocalMediaManager\\MediaManager.Core\\MediaManager.Core.csproj": {}
+    "E:\\Codes\\LocalMediaManager\\MediaManager.Core\\MediaManager.Core.csproj": {}
   },
   "projects": {
-    "D:\\Codes\\Apps\\LocalMediaManager\\MediaManager.Core\\MediaManager.Core.csproj": {
+    "E:\\Codes\\LocalMediaManager\\MediaManager.Core\\MediaManager.Core.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Codes\\Apps\\LocalMediaManager\\MediaManager.Core\\MediaManager.Core.csproj",
+        "projectUniqueName": "E:\\Codes\\LocalMediaManager\\MediaManager.Core\\MediaManager.Core.csproj",
         "projectName": "MediaManager.Core",
-        "projectPath": "D:\\Codes\\Apps\\LocalMediaManager\\MediaManager.Core\\MediaManager.Core.csproj",
-        "packagesPath": "C:\\Users\\lihai\\.nuget\\packages\\",
-        "outputPath": "D:\\Codes\\Apps\\LocalMediaManager\\MediaManager.Core\\obj\\",
+        "projectPath": "E:\\Codes\\LocalMediaManager\\MediaManager.Core\\MediaManager.Core.csproj",
+        "packagesPath": "C:\\Users\\Tony Li\\.nuget\\packages\\",
+        "outputPath": "E:\\Codes\\LocalMediaManager\\MediaManager.Core\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\lihai\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\Tony Li\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -68,7 +68,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.101/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.Extensions.Caching.Abstractions": "(,11.0.32767]",

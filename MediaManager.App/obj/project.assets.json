@@ -1036,23 +1036,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\lihai\\.nuget\\packages\\": {},
+    "C:\\Users\\Tony Li\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Codes\\Apps\\LocalMediaManager\\MediaManager.App\\MediaManager.App.csproj",
+      "projectUniqueName": "E:\\Codes\\LocalMediaManager\\MediaManager.App\\MediaManager.App.csproj",
       "projectName": "MediaManager.App",
-      "projectPath": "D:\\Codes\\Apps\\LocalMediaManager\\MediaManager.App\\MediaManager.App.csproj",
-      "packagesPath": "C:\\Users\\lihai\\.nuget\\packages\\",
-      "outputPath": "D:\\Codes\\Apps\\LocalMediaManager\\MediaManager.App\\obj\\",
+      "projectPath": "E:\\Codes\\LocalMediaManager\\MediaManager.App\\MediaManager.App.csproj",
+      "packagesPath": "C:\\Users\\Tony Li\\.nuget\\packages\\",
+      "outputPath": "E:\\Codes\\LocalMediaManager\\MediaManager.App\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\lihai\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\Tony Li\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -1069,14 +1069,14 @@
           "framework": "net11.0-windows7.0",
           "targetAlias": "net11.0-windows",
           "projectReferences": {
-            "D:\\Codes\\Apps\\LocalMediaManager\\MediaManager.Core\\MediaManager.Core.csproj": {
-              "projectPath": "D:\\Codes\\Apps\\LocalMediaManager\\MediaManager.Core\\MediaManager.Core.csproj"
+            "E:\\Codes\\LocalMediaManager\\MediaManager.Core\\MediaManager.Core.csproj": {
+              "projectPath": "E:\\Codes\\LocalMediaManager\\MediaManager.Core\\MediaManager.Core.csproj"
             },
-            "D:\\Codes\\Apps\\LocalMediaManager\\MediaManager.Infrastructure\\MediaManager.Infrastructure.csproj": {
-              "projectPath": "D:\\Codes\\Apps\\LocalMediaManager\\MediaManager.Infrastructure\\MediaManager.Infrastructure.csproj"
+            "E:\\Codes\\LocalMediaManager\\MediaManager.Infrastructure\\MediaManager.Infrastructure.csproj": {
+              "projectPath": "E:\\Codes\\LocalMediaManager\\MediaManager.Infrastructure\\MediaManager.Infrastructure.csproj"
             },
-            "D:\\Codes\\Apps\\LocalMediaManager\\MediaManager.Metadata\\MediaManager.Metadata.csproj": {
-              "projectPath": "D:\\Codes\\Apps\\LocalMediaManager\\MediaManager.Metadata\\MediaManager.Metadata.csproj"
+            "E:\\Codes\\LocalMediaManager\\MediaManager.Metadata\\MediaManager.Metadata.csproj": {
+              "projectPath": "E:\\Codes\\LocalMediaManager\\MediaManager.Metadata\\MediaManager.Metadata.csproj"
             }
           }
         }
@@ -1122,7 +1122,7 @@
             "privateAssets": "none"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.101/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.Extensions.Caching.Abstractions": "(,11.0.32767]",

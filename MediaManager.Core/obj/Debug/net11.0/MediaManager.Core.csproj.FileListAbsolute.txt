@@ -22,3 +22,15 @@ D:\Codes\Apps\LocalMediaManager\MediaManager.Core\obj\Debug\net11.0\refint\Media
 D:\Codes\Apps\LocalMediaManager\MediaManager.Core\obj\Debug\net11.0\MediaManager.Core.pdb
 D:\Codes\Apps\LocalMediaManager\MediaManager.Core\obj\Debug\net11.0\ref\MediaManager.Core.dll
 D:\Codes\Apps\LocalMediaManager\MediaManager.Core\obj\Debug\net11.0\MediaMan.32DD7BC8.Up2Date
+E:\Codes\LocalMediaManager\MediaManager.Core\bin\Debug\net11.0\MediaManager.Core.deps.json
+E:\Codes\LocalMediaManager\MediaManager.Core\bin\Debug\net11.0\MediaManager.Core.dll
+E:\Codes\LocalMediaManager\MediaManager.Core\bin\Debug\net11.0\MediaManager.Core.pdb
+E:\Codes\LocalMediaManager\MediaManager.Core\obj\Debug\net11.0\MediaManager.Core.GeneratedMSBuildEditorConfig.editorconfig
+E:\Codes\LocalMediaManager\MediaManager.Core\obj\Debug\net11.0\MediaManager.Core.AssemblyInfoInputs.cache
+E:\Codes\LocalMediaManager\MediaManager.Core\obj\Debug\net11.0\MediaManager.Core.AssemblyInfo.cs
+E:\Codes\LocalMediaManager\MediaManager.Core\obj\Debug\net11.0\MediaManager.Core.csproj.CoreCompileInputs.cache
+E:\Codes\LocalMediaManager\MediaManager.Core\obj\Debug\net11.0\MediaManager.Core.sourcelink.json
+E:\Codes\LocalMediaManager\MediaManager.Core\obj\Debug\net11.0\MediaManager.Core.dll
+E:\Codes\LocalMediaManager\MediaManager.Core\obj\Debug\net11.0\refint\MediaManager.Core.dll
+E:\Codes\LocalMediaManager\MediaManager.Core\obj\Debug\net11.0\MediaManager.Core.pdb
+E:\Codes\LocalMediaManager\MediaManager.Core\obj\Debug\net11.0\ref\MediaManager.Core.dll

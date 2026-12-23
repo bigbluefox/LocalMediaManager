@@ -1,13 +1,13 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\Codes\\Apps\\LocalMediaManager\\",
+  "WorkspaceRootPath": "E:\\Codes\\LocalMediaManager\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A98B7F05-BBEE-504B-5B02-96FFBAAD5508}|MediaManager.App\\MediaManager.App.csproj|d:\\codes\\apps\\localmediamanager\\mediamanager.app\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "AbsoluteMoniker": "D:0:0:{A98B7F05-BBEE-504B-5B02-96FFBAAD5508}|MediaManager.App\\MediaManager.App.csproj|e:\\codes\\localmediamanager\\mediamanager.app\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{A98B7F05-BBEE-504B-5B02-96FFBAAD5508}|MediaManager.App\\MediaManager.App.csproj|solutionrelative:mediamanager.app\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{99244059-936C-BF1A-3F54-92C7CF0C5D7E}|MediaManager.Infrastructure\\MediaManager.Infrastructure.csproj|d:\\codes\\apps\\localmediamanager\\mediamanager.infrastructure\\data\\mediadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{99244059-936C-BF1A-3F54-92C7CF0C5D7E}|MediaManager.Infrastructure\\MediaManager.Infrastructure.csproj|e:\\codes\\localmediamanager\\mediamanager.infrastructure\\data\\mediadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{99244059-936C-BF1A-3F54-92C7CF0C5D7E}|MediaManager.Infrastructure\\MediaManager.Infrastructure.csproj|solutionrelative:mediamanager.infrastructure\\data\\mediadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -18,46 +18,36 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
-              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:658659575:0:{13d02fa5-ef49-41d8-92fc-f7ac2055e9eb}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:295725955:0:{13d02fa5-ef49-41d8-92fc-f7ac2055e9eb}"
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "MediaDbContext.cs",
-              "DocumentMoniker": "D:\\Codes\\Apps\\LocalMediaManager\\MediaManager.Infrastructure\\Data\\MediaDbContext.cs",
+              "DocumentMoniker": "E:\\Codes\\LocalMediaManager\\MediaManager.Infrastructure\\Data\\MediaDbContext.cs",
               "RelativeDocumentMoniker": "MediaManager.Infrastructure\\Data\\MediaDbContext.cs",
-              "ToolTip": "D:\\Codes\\Apps\\LocalMediaManager\\MediaManager.Infrastructure\\Data\\MediaDbContext.cs",
+              "ToolTip": "E:\\Codes\\LocalMediaManager\\MediaManager.Infrastructure\\Data\\MediaDbContext.cs",
               "RelativeToolTip": "MediaManager.Infrastructure\\Data\\MediaDbContext.cs",
               "ViewState": "AgIAABAAAAAAAAAAAAA4wAcAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-02T04:04:57.177Z",
-              "OwnerCaption": "%2"
+              "WhenOpened": "2026-12-02T04:04:57.177Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "appsettings.json",
-              "DocumentMoniker": "D:\\Codes\\Apps\\LocalMediaManager\\MediaManager.App\\appsettings.json",
+              "DocumentMoniker": "E:\\Codes\\LocalMediaManager\\MediaManager.App\\appsettings.json",
               "RelativeDocumentMoniker": "MediaManager.App\\appsettings.json",
-              "ToolTip": "D:\\Codes\\Apps\\LocalMediaManager\\MediaManager.App\\appsettings.json",
+              "ToolTip": "E:\\Codes\\LocalMediaManager\\MediaManager.App\\appsettings.json",
               "RelativeToolTip": "MediaManager.App\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAALAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
               "WhenOpened": "2026-12-02T04:03:16.175Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
+              "EditorCaption": ""
             }
           ]
         }

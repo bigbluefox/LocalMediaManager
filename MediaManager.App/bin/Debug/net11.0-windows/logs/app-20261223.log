@@ -4,3 +4,1314 @@
 [2026-12-23 20:14:41.481] [INFO] 日志目录：D:\Codes\Apps\LocalMediaManager\MediaManager.App\bin\Debug\net11.0-windows\logs
 [2026-12-23 20:14:41.493] [INFO] 应用启动，数据库已初始化
 [2026-12-23 20:14:42.448] [DEBUG] 加载文件列表：列表，第 1/10 页，共 937 条，每页 100 条
+[2026-12-23 20:39:58.284] [INFO] 日志目录：E:\Codes\LocalMediaManager\MediaManager.App\bin\Debug\net11.0-windows\logs
+[2026-12-23 20:39:58.291] [INFO] 应用启动，数据库已初始化
+[2026-12-23 20:39:58.950] [DEBUG] 加载文件列表：列表，第 1/10 页，共 937 条，每页 100 条
+[2026-12-23 20:40:11.458] [WARNING] 已清空 1 个扫描目录配置
+[2026-12-23 20:40:20.872] [INFO] 已清空界面日志（磁盘日志文件仍保留）
+[2026-12-23 20:41:00.083] [INFO] 日志目录：E:\Codes\LocalMediaManager\MediaManager.App\bin\Debug\net11.0-windows\logs
+[2026-12-23 20:41:00.092] [INFO] 应用启动，数据库已初始化
+[2026-12-23 20:41:00.661] [INFO] 已创建默认归档目录：E:\Codes\LocalMediaManager\MediaManager.App\bin\Debug\net11.0-windows\Archive
+[2026-12-23 20:41:00.710] [DEBUG] 加载文件列表：列表，第 1/1 页，共 0 条，每页 100 条
+[2026-12-23 20:43:39.347] [INFO] 已添加扫描目录：I:\
+[2026-12-23 20:43:52.156] [INFO] 开始快速扫描，扫描目录数：1
+[2026-12-23 20:43:52.156] [INFO] 准备扫描目录：I:\
+[2026-12-23 20:43:59.001] [WARNING] 读取子目录失败：I:\Recovery，Access to the path 'I:\Recovery' is denied.
+[2026-12-23 20:44:36.734] [INFO] 预计扫描文件数：377927
+[2026-12-23 20:44:36.746] [INFO] 扫描进度 1/377927：I:\视频\Ministry.Of.Sound.Pump.It.Up.Workout.2004.DVDrip.XviD.avi
+[2026-12-23 20:44:36.777] [DEBUG] 新增文件：I:\视频\Ministry.Of.Sound.Pump.It.Up.Workout.2004.DVDrip.XviD.avi，分类：Video，大小：731244544 字节
+[2026-12-23 20:44:36.777] [DEBUG] 新增文件：I:\视频\National.Geographic.War.Machines.Tank.2010.国家地理战争机器坦克.中文字幕.HR-HDTV.AC3.1024X576.x264.mkv，分类：Video，大小：670955896 字节
+[2026-12-23 20:44:38.631] [DEBUG] 新增文件：I:\视频\[十大顶尖兵器].National.Geographic.Top.Ten.Kungfu.Weapons.PDTV.XviD-DEFiNiTE.avi，分类：Video，大小：366458880 字节
+[2026-12-23 20:44:38.631] [DEBUG] 新增文件：I:\视频\[地球的面貌].Faces.Of.Earth.01.Building.The.Planet.720p.HDTV.x264-HDBRiSe.mkv，分类：Video，大小：2348110117 字节
+[2026-12-23 20:44:38.631] [DEBUG] 新增文件：I:\视频\[地球的面貌].Faces.Of.Earth.02.Shaping.The.Planet.720p.HDTV.x264-HDBRiSe.mkv，分类：Video，大小：2347481012 字节
+[2026-12-23 20:44:40.574] [DEBUG] 新增文件：I:\视频\尚米谢库斯托海洋探险.库雷岛之旅.上集.N.G.jean-michel.cousteau.ocean.adventures.voyage.to.kure.ep1.HDTV.MiniSD-TLF.mkv，分类：Video，大小：333887055 字节
+[2026-12-23 20:44:42.029] [DEBUG] 新增文件：I:\视频\麻省理工开放课程\[oCourse][中英][单变量微积分][MIT][Jerison][640x480forPC&PSP]Lec01_导数和变化率.mp4，分类：Video，大小：223608304 字节
+[2026-12-23 20:44:42.893] [DEBUG] 新增文件：I:\视频\麻省理工开放课程\[oCourse][中英][线性代数][MIT][Strang][640x480forPC&PSP]Lec01_方程组的几何解释.mp4，分类：Video，大小：175350207 字节
+[2026-12-23 20:44:43.724] [DEBUG] 新增文件：I:\视频\麻省理工开放课程\[oCourse][中英][线性代数][MIT][Strang][640x480forPC&PSP]Lec02_矩阵消元.mp4，分类：Video，大小：173573178 字节
+[2026-12-23 20:44:44.650] [DEBUG] 新增文件：I:\视频\麻省理工开放课程\[oCourse][中英][线性代数][MIT][Strang][640x480forPC&PSP]Lec03_矩阵乘法和逆.mp4，分类：Video，大小：194437288 字节
+[2026-12-23 20:44:44.650] [DEBUG] 跳过未配置类别的文件（累计 1 个）：I:\视频\麻省理工开放课程\[耶鲁大学开放课程-哲学：死亡].Open.Yale.course—Philosophy：Death.01.Chi_Eng.640X360-YYeTs人人影视制作.rmvb
+[2026-12-23 20:44:45.007] [DEBUG] 新增文件：I:\视频\麻省理工开放课程\[麻省理工开放课程：微积分重点.-.导数].Big.Picture.Derivatives.mp4，分类：Video，大小：69267453 字节
+[2026-12-23 20:44:45.422] [DEBUG] 新增文件：I:\视频\麻省理工开放课程\[麻省理工开放课程：微积分重点.-.微积分].mit.edu.Big.Picture.of.Calculus.mp4，分类：Video，大小：86544728 字节
+[2026-12-23 20:44:45.862] [DEBUG] 新增文件：I:\视频\麻省理工开放课程\[麻省理工开放课程：微积分重点.-.指数函数].The.Exponential.Function.mp4，分类：Video，大小：88773155 字节
+[2026-12-23 20:44:46.300] [DEBUG] 新增文件：I:\视频\麻省理工开放课程\[麻省理工开放课程：微积分重点.-.最大值和最小值以及二次求导].Max.and.Min.and.Second.Derivative.mp4，分类：Video，大小：88318285 字节
+[2026-12-23 20:44:46.719] [DEBUG] 新增文件：I:\视频\麻省理工开放课程\[麻省理工开放课程：微积分重点.-.积分].Big.Picture.Integrals.mp4，分类：Video，大小：85453650 字节
+[2026-12-23 20:44:46.796] [DEBUG] 新增文件：I:\视频\麻省理工开放课程\[麻省理工开放课程：微积分重点.-.绪论].Gil.Strang's.Introduction.to.Highlights.of.Calculus.mp4，分类：Video，大小：11424552 字节
+[2026-12-23 20:44:46.807] [DEBUG] 新增文件：I:\视频\麻省理工开放课程\[麻省理工开放课程：微积分重点].Lecture.Notes.Big.Picture.Derivatives.pdf，分类：Document，大小：76107 字节
+[2026-12-23 20:44:46.818] [DEBUG] 新增文件：I:\视频\麻省理工开放课程\[麻省理工开放课程：微积分重点].Lecture.Notes.Big.Picture.Integrals.pdf，分类：Document，大小：90688 字节
+[2026-12-23 20:44:46.829] [DEBUG] 新增文件：I:\视频\麻省理工开放课程\[麻省理工开放课程：微积分重点].Lecture.Notes.Big.Picture.of.Calculus.pdf，分类：Document，大小：82862 字节
+[2026-12-23 20:44:46.846] [DEBUG] 新增文件：I:\视频\麻省理工开放课程\[麻省理工开放课程：微积分重点].Lecture.Notes.Max.and.Min.and.Second.Derivative.pdf，分类：Document，大小：81902 字节
+[2026-12-23 20:44:46.856] [DEBUG] 新增文件：I:\视频\麻省理工开放课程\[麻省理工开放课程：微积分重点].Lecture.Notes.The.Exponential.Function.pdf，分类：Document，大小：85395 字节
+[2026-12-23 20:44:47.367] [DEBUG] 新增文件：I:\视频\麻省理工开放课程\长喜2010版6级巅峰训练.pdf，分类：Document，大小：80593788 字节
+[2026-12-23 20:44:48.402] [DEBUG] 新增文件：I:\视频\麻省理工开放课程\长喜6级巅峰训练MP3.rar，分类：Archive，大小：208326580 字节
+[2026-12-23 20:44:48.402] [INFO] 扫描进度 25/377927：I:\视频\麻省理工开放课程\耶鲁大学开放课程：金融市场\耶鲁大学开放课程：金融市场.Open.Yale.course：Financial.Markets.01.Chi_Eng.640X360-YYeTs人人影视制作.rmvb
+[2026-12-23 20:44:50.883] [DEBUG] 新增文件：I:\视频\霍金\时间简史.A.Brief.History.Of.Time.1991.BD-MP4.mp4，分类：Video，大小：503746296 字节
+[2026-12-23 20:44:50.883] [INFO] 扫描进度 50/377927：I:\视频\降糖太极操\VTS_01_1.VOB
+[2026-12-23 20:44:50.883] [DEBUG] 新增文件：I:\视频\阿桂动画短片合集\[阿桂动画短片合集][01][七八十年代生人之影视篇][Be.born.in.the.780's.II].avi，分类：Video，大小：740010874 字节
+[2026-12-23 20:44:51.333] [DEBUG] 新增文件：I:\视频\阿桂动画短片合集\[阿桂动画短片合集][01][七八十年代生人之影视篇][WMV版].wmv，分类：Video，大小：86008972 字节
+[2026-12-23 20:44:52.303] [DEBUG] 新增文件：I:\视频\阿桂动画短片合集\[阿桂动画短片合集][02][七八十年代生人之动画篇][Be.born.in.the.780's.I].avi，分类：Video，大小：195883756 字节
+[2026-12-23 20:44:52.450] [DEBUG] 新增文件：I:\视频\阿桂动画短片合集\[阿桂动画短片合集][02][七八十年代生人之动画篇][WMV版]].wmv，分类：Video，大小：25286472 字节
+[2026-12-23 20:44:54.553] [DEBUG] 新增文件：I:\视频\阿桂动画短片合集\[阿桂动画短片合集][03][梦想家之旅3贝多芬与启示录][Beethoven.&.Revelation].avi，分类：Video，大小：429071958 字节
+[2026-12-23 20:44:54.760] [DEBUG] 新增文件：I:\视频\阿桂动画短片合集\[阿桂动画短片合集][03][梦想家之旅3贝多芬与启示录][WMV版]].wmv，分类：Video，大小：34989802 字节
+[2026-12-23 20:44:54.816] [DEBUG] 新增文件：I:\视频\阿桂动画短片合集\[阿桂动画短片合集][04-1][音乐表情秀][WMV版].wmv，分类：Video，大小：6123090 字节
+[2026-12-23 20:44:54.863] [DEBUG] 新增文件：I:\视频\阿桂动画短片合集\[阿桂动画短片合集][04-2][周润发模仿秀][WMV版].wmv，分类：Video，大小：1892294 字节
+[2026-12-23 20:44:54.951] [DEBUG] 新增文件：I:\视频\阿桂动画短片合集\[阿桂动画短片合集][04-3][周润发模仿秀2][WMV版].wmv，分类：Video，大小：7595222 字节
+[2026-12-23 20:44:55.077] [DEBUG] 新增文件：I:\视频\阿桂动画短片合集\[阿桂动画短片合集][04-4][雨中曲模仿秀][WMV版].wmv，分类：Video，大小：12069242 字节
+[2026-12-23 20:44:55.125] [DEBUG] 新增文件：I:\视频\阿桂动画短片合集\[阿桂动画短片合集][04-5][范伟本山模仿秀][WMV版].wmv，分类：Video，大小：4170904 字节
+[2026-12-23 20:44:55.180] [DEBUG] 新增文件：I:\视频\阿桂动画短片合集\[阿桂动画短片合集][04-6][骇客帝国模仿秀][WMV版].wmv，分类：Video，大小：8337694 字节
+[2026-12-23 20:44:55.230] [DEBUG] 新增文件：I:\视频\阿桂动画短片合集\[阿桂动画短片合集][04-7][大长今][WMV版].wmv，分类：Video，大小：4727758 字节
+[2026-12-23 20:44:57.702] [DEBUG] 新增文件：I:\视频\阿桂动画短片合集\[阿桂动画短片合集][04][胖狗狗表演集锦][anmation.actor.show].avi，分类：Video，大小：510874000 字节
+[2026-12-23 20:44:57.841] [DEBUG] 新增文件：I:\视频\阿桂动画短片合集\[阿桂动画短片合集][05][好久没回家][徐子崴][WMV版]].wmv，分类：Video，大小：21683086 字节
+[2026-12-23 20:44:59.556] [DEBUG] 新增文件：I:\视频\阿桂动画短片合集\[阿桂动画短片合集][09][理想服务员][ideals].avi，分类：Video，大小：347311080 字节
+[2026-12-23 20:44:59.556] [INFO] 扫描进度 75/377927：I:\视频\阿桂动画短片合集\[阿桂动画短片合集][09][理想服务员][ideals].swf
+[2026-12-23 20:44:59.774] [DEBUG] 新增文件：I:\视频\阿桂动画短片合集\[阿桂动画短片合集][09][理想服务员][WMV版].wmv，分类：Video，大小：39259004 字节
+[2026-12-23 20:45:00.372] [DEBUG] 新增文件：I:\视频\阿桂动画短片合集\[阿桂动画短片合集][10][侠客行之武侠成功经][the.Bible.of.kungfu.actor].avi，分类：Video，大小：117560528 字节
+[2026-12-23 20:45:00.469] [DEBUG] 新增文件：I:\视频\阿桂动画短片合集\[阿桂动画短片合集][10][侠客行之武侠成功经][WMV版]].wmv，分类：Video，大小：14898324 字节
+[2026-12-23 20:45:00.553] [DEBUG] 新增文件：I:\视频\阅兵专题\60周年国庆阅兵高清图片.rar，分类：Archive，大小：9285118 字节
+[2026-12-23 20:45:00.578] [DEBUG] 新增文件：I:\视频\阅兵专题\[世纪大阅兵].1999.CN.DVDRip.Xvid-abcrci-sub.rar，分类：Archive，大小：1873795 字节
+[2026-12-23 20:45:00.579] [DEBUG] 新增文件：I:\视频\阅兵专题\国庆60周年阅兵.avi，分类：Video，大小：2477867620 字节
+[2026-12-23 20:45:00.579] [DEBUG] 新增文件：I:\视频\阅兵专题\国庆记事.mkv，分类：Video，大小：1465829655 字节
+[2026-12-23 20:45:01.462] [DEBUG] 新增文件：I:\视频\阅兵专题\张召忠评点海军60年阅兵-2009042306.flv，分类：Video，大小：165288037 字节
+[2026-12-23 20:45:01.462] [DEBUG] 新增文件：I:\视频\阅兵专题\解放军建军90周年阅兵.无台标.20170730.HD720P.X264.AAC.Mandarin.NO.commentary&CCTV.commentary.Mp4Ba.mp4，分类：Video，大小：1831848112 字节
+[2026-12-23 20:45:01.462] [DEBUG] 新增文件：I:\视频\阅兵专题\抗战胜利70周年阅兵\反法西斯战争胜利七十周年阅兵纯净版.mp4，分类：Video，大小：1997420134 字节
+[2026-12-23 20:45:01.462] [DEBUG] 新增文件：I:\视频\阅兵专题\抗战胜利70周年阅兵\抗战胜利70周年阅兵（超清-CCTV1）.mp4，分类：Video，大小：1442234133 字节
+[2026-12-23 20:45:01.463] [DEBUG] 新增文件：I:\视频\阅兵专题\国庆记事\国庆记事.mkv，分类：Video，大小：1465829655 字节
+[2026-12-23 20:45:01.463] [DEBUG] 新增文件：I:\视频\阅兵专题\国庆50周年阅兵(1999)\国庆50周年(1999)阅兵.hdtv.版_720p.wmv，分类：Video，大小：756707748 字节
+[2026-12-23 20:45:01.463] [DEBUG] 新增文件：I:\视频\阅兵专题\中华人民共和国成立50周年世纪大阅兵\[世纪大阅兵].1999.CN.DVDRip.Xvid-abcrci.avi，分类：Video，大小：1463412736 字节
+[2026-12-23 20:45:01.463] [DEBUG] 新增文件：I:\视频\阅兵专题\中华人民共和国成立50周年世纪大阅兵\中华人民共和国成立50周年世纪大阅兵.avi，分类：Video，大小：1073324734 字节
+[2026-12-23 20:45:01.463] [DEBUG] 新增文件：I:\视频\阅兵专题\中华人民共和国成立50周年世纪大阅兵\中华人民共和国成立50周年世纪大阅兵.mkv，分类：Video，大小：1425783038 字节
+[2026-12-23 20:45:01.463] [DEBUG] 新增文件：I:\视频\阅兵专题\中华人民共和国成立50周年世纪大阅兵\国庆50周年(1999)阅兵.hdtv.版_720P.wmv，分类：Video，大小：756707748 字节
+[2026-12-23 20:45:01.463] [DEBUG] 新增文件：I:\视频\阅兵专题\70周年阅兵式\70周年阅兵式.全程实况.PRC.Founding.70th.Anniversary.Grand.Celebration.20191001.HD1080P.mp4，分类：Video，大小：7808803463 字节
+[2026-12-23 20:45:01.463] [DEBUG] 新增文件：I:\视频\阅兵专题\70周年阅兵式\建国70周年阅兵.mp4，分类：Video，大小：935367263 字节
+[2026-12-23 20:45:01.463] [INFO] 扫描进度 100/377927：I:\视频\阅兵专题\60周年阅兵(重播)\Program_8.mpeg
+[2026-12-23 20:45:01.463] [DEBUG] 新增文件：I:\视频\阅兵专题\2008奥运会开幕式\02\beijing.olympics.2008.opening.ceremony.720p.hdtv.x264-orenji-002.mkv，分类：Video，大小：664395474 字节
+[2026-12-23 20:45:01.463] [DEBUG] 新增文件：I:\视频\阅兵专题\2008奥运会开幕式\01\beijing.olympics.2008.opening.ceremony.720p.hdtv.x264-orenji.mkv，分类：Video，大小：4616864415 字节
+[2026-12-23 20:45:01.463] [DEBUG] 新增文件：I:\视频\迁徙的鸟\[迁徙的鸟].The.Travelling.Birds.2001.BDRip.X264-TLF.mkv，分类：Video，大小：1465600053 字节
+[2026-12-23 20:45:03.800] [DEBUG] 新增文件：I:\视频\行星地球\Planet.Earth.EP10.mkv，分类：Video，大小：476972067 字节
+[2026-12-23 20:45:06.114] [DEBUG] 新增文件：I:\视频\行星地球\Planet.Earth.EP11.mkv，分类：Video，大小：476196074 字节
+[2026-12-23 20:45:06.114] [DEBUG] 新增文件：I:\视频\行星地球\[行星地球].Planet.Earth.2006.E01.HD-DVDRip.480P.x264.AC3-CHD.mkv，分类：Video，大小：862654265 字节
+[2026-12-23 20:45:06.114] [DEBUG] 新增文件：I:\视频\行星地球\[行星地球].Planet.Earth.2006.E02.HD-DVDRip.480P.x264.AC3-CHD.mkv，分类：Video，大小：842791132 字节
+[2026-12-23 20:45:06.114] [DEBUG] 新增文件：I:\视频\行星地球\[行星地球].Planet.Earth.2006.E03.HD-DVDRip.480P.x264.AC3-CHD.mkv，分类：Video，大小：866284849 字节
+[2026-12-23 20:45:06.114] [DEBUG] 新增文件：I:\视频\行星地球\[行星地球].Planet.Earth.2006.E04.HD-DVDRip.480P.x264.AC3-CHD.mkv，分类：Video，大小：857280052 字节
+[2026-12-23 20:45:06.114] [DEBUG] 新增文件：I:\视频\行星地球\[行星地球].Planet.Earth.2006.E05.HD-DVDRip.480P.X264.AC3-CHD.mkv，分类：Video，大小：857427441 字节
+[2026-12-23 20:45:06.114] [DEBUG] 新增文件：I:\视频\行星地球\[行星地球].Planet.Earth.2006.E06.BDRE.480P.X264.AC3-CHD.mkv，分类：Video，大小：863475829 字节
+[2026-12-23 20:45:06.114] [DEBUG] 新增文件：I:\视频\行星地球\[行星地球].Planet.Earth.2006.E07.BDRE.480P.X264.AC3-CHD.mkv，分类：Video，大小：860048841 字节
+[2026-12-23 20:45:06.114] [INFO] 扫描进度 125/377927：I:\视频\行星地球\[行星地球].Planet.Earth.2006.E08.BDRE.480P.X264.AC3-CHD.mkv
+[2026-12-23 20:45:06.114] [DEBUG] 新增文件：I:\视频\行星地球\[行星地球].Planet.Earth.2006.E08.BDRE.480P.X264.AC3-CHD.mkv，分类：Video，大小：862290641 字节
+[2026-12-23 20:45:06.115] [DEBUG] 新增文件：I:\视频\行星地球\[行星地球].Planet.Earth.2006.E09.BDRE.480P.X264.AC3-CHD.mkv，分类：Video，大小：864018460 字节
+[2026-12-23 20:45:06.723] [DEBUG] 新增文件：I:\视频\蝴蝶JH8190S缝纫机的使用\蝴蝶JH8190S缝纫机的使用方法01——缝纫机的工作准备_超清.flv，分类：Video，大小：113927393 字节
+[2026-12-23 20:45:07.583] [DEBUG] 新增文件：I:\视频\蝴蝶JH8190S缝纫机的使用\蝴蝶JH8190S缝纫机的使用方法02——缝纫机的安装_超清.flv，分类：Video，大小：174849542 字节
+[2026-12-23 20:45:08.950] [DEBUG] 新增文件：I:\视频\蝴蝶JH8190S缝纫机的使用\蝴蝶JH8190S缝纫机的使用方法03——缝纫机的锁边和直线缝制_超清.flv，分类：Video，大小：278266033 字节
+[2026-12-23 20:45:09.304] [DEBUG] 新增文件：I:\视频\蝴蝶JH8190S缝纫机的使用\蝴蝶缝纫机 JH8000系列操作视频_高清.flv，分类：Video，大小：65590097 字节
+[2026-12-23 20:45:09.619] [DEBUG] 新增文件：I:\视频\蝴蝶JH8190S缝纫机的使用\蝴蝶缝纫机 JH8000系列操作视频_高清.mp4，分类：Video，大小：61031522 字节
+[2026-12-23 20:45:09.619] [DEBUG] 新增文件：I:\视频\科学频道\[BBC.太阳系的奇迹].Wonders.Of.The.Solar.System.02.720p.HDTV.x264-SFM.mkv，分类：Video，大小：1564637483 字节
+[2026-12-23 20:45:09.619] [DEBUG] 新增文件：I:\视频\科学频道\[BBC.太阳系的奇迹].Wonders.Of.The.Solar.System.02.Order.Out.Of.Chaos.1080i.HDTV.x264-MVGroup(1).mkv，分类：Video，大小：4039962666 字节
+[2026-12-23 20:45:09.619] [DEBUG] 新增文件：I:\视频\科学频道\[BBC.太阳系的奇迹].Wonders.Of.The.Solar.System.02.Order.Out.Of.Chaos.HDTV.XviD-aAF.avi，分类：Video，大小：575911936 字节
+[2026-12-23 20:45:09.619] [DEBUG] 新增文件：I:\视频\科学频道\[BBC.太阳系的奇迹].Wonders.Of.The.Solar.System.03.The.Thin.Blue.Line.1080i.HDTV.x264-MVGroup(1).mkv，分类：Video，大小：4068677242 字节
+[2026-12-23 20:45:09.620] [DEBUG] 新增文件：I:\视频\科学频道\[BBC.太阳系的奇迹].Wonders.Of.The.Solar.System.03.The.Thin.Blue.Line.720p.HDTV.x264-SFM.mkv，分类：Video，大小：1564082608 字节
+[2026-12-23 20:45:09.620] [DEBUG] 新增文件：I:\视频\科学频道\[BBC.太阳系的奇迹].Wonders.Of.The.Solar.System.03.The.Thin.Blue.Line.DVDRip.XviD-iNGOT.avi，分类：Video，大小：576665600 字节
+[2026-12-23 20:45:09.620] [DEBUG] 新增文件：I:\视频\科学频道\[BBC.太阳系的奇迹].Wonders.Of.The.Solar.System.03.The.Thin.Blue.Line.HDTV.XviD-OBjECT.avi，分类：Video，大小：573547754 字节
+[2026-12-23 20:45:09.620] [DEBUG] 新增文件：I:\视频\科学频道\[BBC.太阳系的奇迹].Wonders.Of.The.Solar.System.04.Dead.Or.Alive.1080i.HDTV.x264-MVGroup(1).mkv，分类：Video，大小：4095659813 字节
+[2026-12-23 20:45:09.620] [DEBUG] 新增文件：I:\视频\科学频道\[BBC.太阳系的奇迹].Wonders.Of.The.Solar.System.04.Dead.Or.Alive.720p.HDTV.x264-SFM.mkv，分类：Video，大小：1564528214 字节
+[2026-12-23 20:45:09.620] [DEBUG] 新增文件：I:\视频\科学频道\[BBC.太阳系的奇迹].Wonders.Of.The.Solar.System.04.Dead.Or.Alive.DVDRip.XviD-iNGOT.avi，分类：Video，大小：576663552 字节
+[2026-12-23 20:45:09.620] [DEBUG] 新增文件：I:\视频\科学频道\[BBC.太阳系的奇迹].Wonders.Of.The.Solar.System.04.Dead.Or.Alive.HDTV.XviD-FTP.avi，分类：Video，大小：576737280 字节
+[2026-12-23 20:45:09.620] [DEBUG] 新增文件：I:\视频\科学频道\[BBC.太阳系的奇迹].Wonders.Of.The.Solar.System.05.Aliens.1080i.HDTV.x264-MVGroup(1).mkv，分类：Video，大小：4159561563 字节
+[2026-12-23 20:45:09.620] [DEBUG] 新增文件：I:\视频\科学频道\[BBC.太阳系的奇迹].Wonders.Of.The.Solar.System.05.Aliens.720p.HDTV.x264-SFM.mkv，分类：Video，大小：1564526132 字节
+[2026-12-23 20:45:09.620] [DEBUG] 新增文件：I:\视频\科学频道\[BBC.太阳系的奇迹].Wonders.Of.The.Solar.System.05.Aliens.DVDRip.XviD-iNGOT.avi，分类：Video，大小：576671744 字节
+[2026-12-23 20:45:09.620] [DEBUG] 新增文件：I:\视频\科学频道\[BBC.太阳系的奇迹].Wonders.Of.The.Solar.System.05.Aliens.HDTV.XviD-FTP.avi，分类：Video，大小：576655360 字节
+[2026-12-23 20:45:09.620] [INFO] 扫描进度 150/377927：I:\视频\科学频道\[BBC.太阳系的奇迹].Wonders.Of.The.Solar.System.05.Aliens.HDTV.XviD-FTP.chs.srt
+[2026-12-23 20:45:09.636] [DEBUG] 新增文件：I:\视频\科学频道\[BBC.太阳系的奇迹].Wonders.Of.The.Solar.System.EP01-05.chn-eng.by.wyman5555.rar，分类：Archive，大小：179614 字节
+[2026-12-23 20:45:11.427] [DEBUG] 新增文件：I:\视频\科学频道\[国家地理频道：已知的宇宙.第三季].National.Geographic.Channel.Known.Universe.2011.3x01.Surviving.Outer.Space.2011-HDTV.XviD-FQM.avi，分类：Video，大小：367259046 字节
+[2026-12-23 20:45:13.232] [DEBUG] 新增文件：I:\视频\科学频道\[国家地理频道：已知的宇宙.第三季].National.Geographic.Channel.Known.Universe.3x02.Treasure.Hunt.2011-HDTV.XviD-FQM.avi，分类：Video，大小：366821978 字节
+[2026-12-23 20:45:15.042] [DEBUG] 新增文件：I:\视频\科学频道\[国家地理频道：已知的宇宙.第三季].National.Geographic.Channel.Known.Universe.3x04.Extreme.Space.Tech.2011-HDTV.XviD-FQM.avi，分类：Video，大小：367180036 字节
+[2026-12-23 20:45:15.042] [DEBUG] 新增文件：I:\视频\科学频道\[国家地理：已知的宇宙].Known.Universe.1x01.The.Fastest.720p.HDTV.x264.mkv，分类：Video，大小：1173952760 字节
+[2026-12-23 20:45:17.484] [DEBUG] 新增文件：I:\视频\科学频道\[国家地理：已知的宇宙].Known.Universe.1x01.The.Most.Explosive.PDTV.XviD-Ekolb.avi，分类：Video，大小：487688192 字节
+[2026-12-23 20:45:17.484] [DEBUG] 新增文件：I:\视频\科学频道\[国家地理：已知的宇宙].Known.Universe.1x02.The.Biggest.And.Smallest.720p.HDTV.x264.mkv，分类：Video，大小：1173807419 字节
+[2026-12-23 20:45:19.993] [DEBUG] 新增文件：I:\视频\科学频道\[国家地理：已知的宇宙].Known.Universe.1x02.The.Biggest.And.Smallest.PDTV.XviD-Ekolb.avi，分类：Video，大小：487612416 字节
+[2026-12-23 20:45:22.359] [DEBUG] 新增文件：I:\视频\科学频道\[国家地理：已知的宇宙].Known.Universe.1x03.The.Fastest.PDTV.XviD-Ekolb.avi，分类：Video，大小：487688192 字节
+[2026-12-23 20:45:22.360] [DEBUG] 新增文件：I:\视频\科学频道\[国家地理：已知的宇宙].Known.Universe.1x03.The.Most.Explosive.720p.HDTV.x264.mkv，分类：Video，大小：1174142224 字节
+[2026-12-23 20:45:22.360] [DEBUG] 新增文件：I:\视频\科学频道\[国家地理：已知的宇宙].Known.Universe.2x01.Cosmic.Collisions.720p.HDTV.x264-aAF.mkv，分类：Video，大小：1172488487 字节
+[2026-12-23 20:45:22.360] [INFO] 扫描进度 175/377927：I:\视频\科学频道\[国家地理：已知的宇宙].Known.Universe.2x01.Cosmic.Collisions.HDTV.XviD-aAF.avi
+[2026-12-23 20:45:24.139] [DEBUG] 新增文件：I:\视频\科学频道\[国家地理：已知的宇宙].Known.Universe.2x01.Cosmic.Collisions.HDTV.XviD-aAF.avi，分类：Video，大小：367720448 字节
+[2026-12-23 20:45:24.139] [DEBUG] 新增文件：I:\视频\科学频道\[国家地理：已知的宇宙].Known.Universe.2x02.Stellar.Storms.720p.HDTV.x264-DHD.mkv，分类：Video，大小：1173163293 字节
+[2026-12-23 20:45:25.947] [DEBUG] 新增文件：I:\视频\科学频道\[国家地理：已知的宇宙].Known.Universe.2x02.Stellar.Storms.HDTV.XviD-FQM.avi，分类：Video，大小：367092918 字节
+[2026-12-23 20:45:25.947] [DEBUG] 新增文件：I:\视频\科学频道\[国家地理：已知的宇宙].Known.Universe.2x03.Alien.Contact.720p.HDTV.x264-DHD.mkv，分类：Video，大小：1172953282 字节
+[2026-12-23 20:45:27.799] [DEBUG] 新增文件：I:\视频\科学频道\[国家地理：已知的宇宙].Known.Universe.2x03.Alien.Contact.HDTV.XviD-FQM.avi，分类：Video，大小：367291682 字节
+[2026-12-23 20:45:27.799] [DEBUG] 新增文件：I:\视频\科学频道\[国家地理：已知的宇宙].Known.Universe.2x04.Decoding.The.Skies.720p.HDTV.x264-DHD.mkv，分类：Video，大小：1173174098 字节
+[2026-12-23 20:45:29.604] [DEBUG] 新增文件：I:\视频\科学频道\[国家地理：已知的宇宙].Known.Universe.2x04.Decoding.The.Skies.HDTV.XviD-FQM.avi，分类：Video，大小：367138328 字节
+[2026-12-23 20:45:29.611] [DEBUG] 新增文件：I:\视频\科学频道\[国家地理：已知的宇宙].Known.Universe.2x05.Final.Frontiers.720p.HDTV.x264-DHD.mkv，分类：Video，大小：1173452587 字节
+[2026-12-23 20:45:31.391] [DEBUG] 新增文件：I:\视频\科学频道\[国家地理：已知的宇宙].Known.Universe.2x05.Final.Frontiers.HDTV.XviD-FQM.avi，分类：Video，大小：366985494 字节
+[2026-12-23 20:45:31.391] [DEBUG] 新增文件：I:\视频\科学频道\[国家地理：已知的宇宙].Known.Universe.2x06.Cosmic.Fury.720p.HDTV.x264-DHD.mkv，分类：Video，大小：1174294956 字节
+[2026-12-23 20:45:33.224] [DEBUG] 新增文件：I:\视频\科学频道\[国家地理：已知的宇宙].Known.Universe.2x06.Cosmic.Fury.HDTV.XviD-FQM.avi，分类：Video，大小：367297326 字节
+[2026-12-23 20:45:33.225] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道.外星球异形探索].Discovery.Channel.Alien.Planet.HDTV.ReEnc.XviD-STF.avi，分类：Video，大小：939292672 字节
+[2026-12-23 20:45:33.225] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道.大世界.第二季].MegaWorld.2x01.Spain.HDTV.XviD-STF.avi，分类：Video，大小：670517248 字节
+[2026-12-23 20:45:33.225] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道.大世界.第二季].MegaWorld.2x02.Switzerland.HDTV.XviD-STF.avi，分类：Video，大小：670564352 字节
+[2026-12-23 20:45:33.225] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道.大世界.第二季].MegaWorld.2x03.Australia.HDTV.XviD-STF.avi，分类：Video，大小：671139840 字节
+[2026-12-23 20:45:33.225] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道.大世界.第二季].MegaWorld.2x04.Western.U.S.A.HDTV.XviD-STF.avi，分类：Video，大小：670498816 字节
+[2026-12-23 20:45:33.225] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道.大世界.第二季].MegaWorld.2x05.Dubai.HDTV.XviD-STF.avi，分类：Video，大小：669884416 字节
+[2026-12-23 20:45:33.225] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道.大世界.第二季].MegaWorld.2x06.Hawaii.HDTV.XviD-STF.avi，分类：Video，大小：670720000 字节
+[2026-12-23 20:45:33.226] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道.大世界.第二季].MegaWorld.2x07.Canada.720p.HDTV.x264-MVGroup.mkv，分类：Video，大小：1510706823 字节
+[2026-12-23 20:45:33.226] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道.宇宙的形成.第一季].Discovery.Ch.How.the.Universe.Works.Season.1.1of8.Stars.PDTV.XviD.MP3.MVGroup.org.avi，分类：Video，大小：735062016 字节
+[2026-12-23 20:45:33.226] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道.宇宙的形成.第一季].Discovery.Ch.How.the.Universe.Works.Season.1.2of8.Black.Holes.PDTV.XviD.MP3.MVGroup.org.avi，分类：Video，大小：735062016 字节
+[2026-12-23 20:45:33.226] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道.宇宙的形成.第一季].Discovery.Ch.How.the.Universe.Works.Season.1.3of8.Big.Bang.PDTV.XviD.MP3.MVGroup.org.avi，分类：Video，大小：735072256 字节
+[2026-12-23 20:45:33.226] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道.宇宙的形成.第一季].Discovery.Ch.How.the.Universe.Works.Season.1.4of8.Galaxies.PDTV.XviD.MP3.MVGroup.org.avi，分类：Video，大小：735068160 字节
+[2026-12-23 20:45:33.226] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道.宇宙的形成.第一季].Discovery.Ch.How.the.Universe.Works.Season.1.5of8.Solar.Systems.PDTV.XviD.MP3.MVGroup.org.avi，分类：Video，大小：735070208 字节
+[2026-12-23 20:45:33.226] [INFO] 扫描进度 200/377927：I:\视频\科学频道\[探索频道.宇宙的形成.第一季].Discovery.Ch.How.the.Universe.Works.Season.1.6of8.Moons.PDTV.XviD.MP3.MVGroup.org.avi
+[2026-12-23 20:45:33.226] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道.宇宙的形成.第一季].Discovery.Ch.How.the.Universe.Works.Season.1.6of8.Moons.PDTV.XviD.MP3.MVGroup.org.avi，分类：Video，大小：693116928 字节
+[2026-12-23 20:45:33.226] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道.宇宙的形成.第一季].Discovery.Ch.How.the.Universe.Works.Season.1.7of8.Plannets.PDTV.XviD.MP3.MVGroup.org.avi，分类：Video，大小：734738432 字节
+[2026-12-23 20:45:33.226] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道.宇宙的形成.第一季].Discovery.Ch.How.the.Universe.Works.Season.1.8of8.Supanovas.PDTV.XviD.MP3.MVGroup.org.avi，分类：Video，大小：735068160 字节
+[2026-12-23 20:45:35.161] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道.宇宙的形成.第一季].How.The.Universe.Works.1x01.Big.Bang.HDTV.XviD-FQM.avi，分类：Video，大小：366987022 字节
+[2026-12-23 20:45:36.973] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道.宇宙的形成.第一季].How.The.Universe.Works.1x02.Black.Holes.HDTV.XviD-FQM.avi，分类：Video，大小：367018244 字节
+[2026-12-23 20:45:38.828] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道.宇宙的形成.第一季].How.The.Universe.Works.1x03.Alien.Galaxies.HDTV.XviD-FQM.avi，分类：Video，大小：369724052 字节
+[2026-12-23 20:45:40.705] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道.宇宙的形成.第一季].How.The.Universe.Works.1x04.Extreme.Stars.HDTV.XviD-FQM.avi，分类：Video，大小：369735342 字节
+[2026-12-23 20:45:42.515] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道.宇宙的形成.第一季].How.The.Universe.Works.1x05.Supernovas.HDTV.XviD-MW.avi，分类：Video，大小：369350618 字节
+[2026-12-23 20:45:44.298] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道.宇宙的形成.第一季].How.The.Universe.Works.1x06.Extreme.Planets.HDTV.XviD-MW.avi，分类：Video，大小：370114850 字节
+[2026-12-23 20:45:46.234] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道.宇宙的形成.第一季].How.The.Universe.Works.1x07.Alien.Solar.Systems.HDTV.XviD-FQM.avi，分类：Video，大小：366683778 字节
+[2026-12-23 20:45:48.144] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道.宇宙的形成.第一季].How.The.Universe.Works.1x08.Alien.Moons.HDTV.XviD-FQM.avi，分类：Video，大小：367120162 字节
+[2026-12-23 20:45:48.144] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道.宇宙的形成.第一季].How.the.Universe.Works.S01E01.Big.Bang.PROPER.720p.HDTV.x264-MOMENTUM.mkv，分类：Video，大小：1172647303 字节
+[2026-12-23 20:45:48.144] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道.宇宙的形成.第一季].How.the.Universe.Works.S01E07.Alien.Solar.Systems.720p.HDTV.x264-DHD.mkv，分类：Video，大小：1173201868 字节
+[2026-12-23 20:45:48.144] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道.宇宙的形成.第一季].How.the.Universe.Works.S01E08.Alien.Moons.720p.HDTV.x264-DHD.mkv，分类：Video，大小：1172650962 字节
+[2026-12-23 20:45:48.150] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道.新时代武器S03E01.强大火力]Discovery.Channel.FutureWeapons.S03E01.Firepower.REPACK.720p.HDTV.x264-DiCH.mkv，分类：Video，大小：1172643918 字节
+[2026-12-23 20:45:48.150] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道.新时代武器S03E02.非致命性武器]Discovery.Channel.FutureWeapons.S03E02.Non-Lethal.Special.720p.HDTV.x264-DiCH.mkv，分类：Video，大小：1173204850 字节
+[2026-12-23 20:45:48.150] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道.新时代武器S03E03.严密戒护]Discovery.Channel.FutureWeapons.S03E03.Close.Protection.720p.HDTV.x264-DiCH.mkv，分类：Video，大小：1173063704 字节
+[2026-12-23 20:45:48.150] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道.新时代武器S03E04.以色列猫咪转角枪]Discovery.Channel.FutureWeapons.S03E04.Israel.Special.720p.HDTV.x264-DiCH.mkv，分类：Video，大小：1173013331 字节
+[2026-12-23 20:45:48.150] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道.新时代武器S03E05.枪火重炮]Discovery.Channel.FutureWeapons.S03E05.Guns.720p.HDTV.x264-DiCH.mkv，分类：Video，大小：1172938637 字节
+[2026-12-23 20:45:48.150] [INFO] 扫描进度 225/377927：I:\视频\科学频道\[探索频道.新时代武器S03E06.机械战士]Discovery.Channel.FutureWeapons.S03E06.Future.Warrior.720p.HDTV.x264-TERRA.mkv
+[2026-12-23 20:45:48.150] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道.新时代武器S03E06.机械战士]Discovery.Channel.FutureWeapons.S03E06.Future.Warrior.720p.HDTV.x264-TERRA.mkv，分类：Video，大小：1173232148 字节
+[2026-12-23 20:45:48.151] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道.新时代武器S03E07.阿拉斯加特战武器]Discovery.Channel.FutureWeapons.S03E07.Alaska.Special.720p.HDTV.x264-DiCH.mkv，分类：Video，大小：1172930081 字节
+[2026-12-23 20:45:48.151] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道.新时代武器S03E08.终极标靶]Discovery.Channel.FutureWeapons.S03E08.Hard.Target.720p.HDTV.x264-DiCH.mkv，分类：Video，大小：1173039596 字节
+[2026-12-23 20:45:48.151] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道.新时代武器S03E09.以色列特集]Discovery.Channel.FutureWeapons.S03E09.Israel.Special.2.720p.HDTV.x264-DiCH.mkv，分类：Video，大小：1173174372 字节
+[2026-12-23 20:45:48.151] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道.新时代武器S03E10.杀戮禁区]Discovery.Channel.FutureWeapons.S03E10.Kill.Zone.720p.HDTV.x264-DiCH.mkv，分类：Video，大小：1173195977 字节
+[2026-12-23 20:45:48.151] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道高清.与霍金一起了解宇宙].Into.the.Universe.With.Stephen.Hawking.S01E01.Aliens.720p.HDTV.DD5.1.x264-CtrlHD.mkv，分类：Video，大小：1593710102 字节
+[2026-12-23 20:45:48.151] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道高清.与霍金一起了解宇宙].Into.the.Universe.With.Stephen.Hawking.S01E02.Time.Travel.720p.HDTV.DD5.1.x264-CtrlHD.mkv，分类：Video，大小：1595860439 字节
+[2026-12-23 20:45:48.152] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道高清.与霍金一起了解宇宙].Into.The.Universe.with.Stephen.Hawking.S01E03.The.Story.of.Everything.720p.720p.HDTV.x264-DHD.mkv，分类：Video，大小：2347875756 字节
+[2026-12-23 20:45:50.050] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道：前线战争机器.第一季].Frontline.Battle.Machines.S01E01.Off.To.War.WS.PDTV.XviD-aAF.avi，分类：Video，大小：367321176 字节
+[2026-12-23 20:45:51.871] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道：前线战争机器.第一季].Frontline.Battle.Machines.S01E02.On.The.Frontline.WS.PDTV.XviD-aAF.avi，分类：Video，大小：367151718 字节
+[2026-12-23 20:45:53.675] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道：极限生存挑战.第一季].Beyond.Survival.With.Les.Stroud.S01E02.Sea.Gypsies.HDTV.XviD-MOMENTUM.avi，分类：Video，大小：366666418 字节
+[2026-12-23 20:45:55.588] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道：极限生存挑战.第一季].Beyond.Survival.With.Les.Stroud.S01E08.Zulu.HDTV.XviD-MOMENTUM.avi，分类：Video，大小：366114152 字节
+[2026-12-23 20:45:57.452] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道：男人,女人,荒野.第一季].Man.Woman.Wild.S01E01.Amazon.2011-PDTV.XviD-P2P.avi，分类：Video，大小：365377422 字节
+[2026-12-23 20:45:57.452] [INFO] 扫描进度 250/377927：I:\视频\科学频道\[探索频道：男人,女人,荒野.第一季].Man.Woman.Wild.S01E02.Botswana.2011-PDTV.XviD-P2P.avi
+[2026-12-23 20:45:59.286] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道：男人,女人,荒野.第一季].Man.Woman.Wild.S01E02.Botswana.2011-PDTV.XviD-P2P.avi，分类：Video，大小：365386594 字节
+[2026-12-23 20:46:01.117] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道：男人,女人,荒野.第一季].Man.Woman.Wild.S01E03.Louisiana.2011-HDTV.XviD-OMiCRON.avi，分类：Video，大小：365027328 字节
+[2026-12-23 20:46:02.991] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道：男人,女人,荒野.第一季].Man.Woman.Wild.S01E03.Louisiana.2011-PDTV.XviD-P2P.avi，分类：Video，大小：365422548 字节
+[2026-12-23 20:46:04.884] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道：男人,女人,荒野.第一季].Man.Woman.Wild.S01E04.Tasmania.2011-PDTV.XviD-P2P.avi，分类：Video，大小：365437544 字节
+[2026-12-23 20:46:06.724] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道：男人,女人,荒野.第一季].Man.Woman.Wild.S01E05.Mexico.2011-PDTV.XviD-P2P.avi，分类：Video，大小：365402302 字节
+[2026-12-23 20:46:08.603] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道：男人,女人,荒野.第一季].Man.Woman.Wild.S01E06.Utah.2011-HDTV.XviD-OMiCRON.avi，分类：Video，大小：365420544 字节
+[2026-12-23 20:46:10.512] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道：男人,女人,荒野.第一季].Man.Woman.Wild.S01E07.Aitutaki.2011-HDTV.XviD-OMiCRON.avi，分类：Video，大小：365639680 字节
+[2026-12-23 20:46:12.445] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道：男人,女人,荒野.第一季].Man.Woman.Wild.S01E08.Alaska.2011-HDTV.XviD-OMiCRON.avi，分类：Video，大小：365811712 字节
+[2026-12-23 20:46:14.295] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道：男人,女人,荒野.第一季].Man.Woman.Wild.S01E08.Alaska.2011-PDTV.XviD-P2P.avi，分类：Video，大小：365412486 字节
+[2026-12-23 20:46:16.052] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道：男人,女人,荒野.第一季].Man.Woman.Wild.S01E09.Tennessee.2011-PDTV.XviD-P2P.avi，分类：Video，大小：365404810 字节
+[2026-12-23 20:46:18.102] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道：男人,女人,荒野.第一季].Man.Woman.Wild.S01E10.Dominica.2011-HDTV.XviD-OMiCRON.avi，分类：Video，大小：365588480 字节
+[2026-12-23 20:46:19.878] [DEBUG] 新增文件：I:\视频\科学频道\[探索频道：男人,女人,荒野.第一季].Man.Woman.Wild.S01E10.Dominica.2011-PDTV.XviD-P2P.avi，分类：Video，大小：365535786 字节
+[2026-12-23 20:46:21.744] [DEBUG] 新增文件：I:\视频\科学频道\[科学频道.平行宇宙].Parallel.Universe.PDTV.XviD-MOMENTUM.avi，分类：Video，大小：366939338 字节
+[2026-12-23 20:46:23.576] [DEBUG] 新增文件：I:\视频\科学频道\[科学频道.建造奇迹.第四季].Build.It.Bigger.4x02.Rio.De.Janeiro.Power.Grid.HDTV.XviD-MOMENTUM.avi，分类：Video，大小：365853112 字节
+[2026-12-23 20:46:25.421] [DEBUG] 新增文件：I:\视频\科学频道\[科学频道.建造奇迹.第四季].Build.it.Bigger.S04E01.HDTV.XviD-MOMENTUM.avi，分类：Video，大小：366182884 字节
+[2026-12-23 20:46:26.840] [DEBUG] 新增文件：I:\视频\科学频道\[科学频道.机器.第一季].Machines.1x01.Coal-Fired.Power.Plant,.Telescope,.Rollercoaster,.Bowling.Pinsetter.DSR.XviD-FUtV.avi，分类：Video，大小：244381696 字节
+[2026-12-23 20:46:28.071] [DEBUG] 新增文件：I:\视频\科学频道\[科学频道.机器.第一季].Machines.1x02.Solar.Power.Planet,.Hydrogen-Powered.Bike,.Escalator,.Tattoo.Machine.DSR.XviD-WaLMaRT.avi，分类：Video，大小：244359168 字节
+[2026-12-23 20:46:29.455] [DEBUG] 新增文件：I:\视频\科学频道\[科学频道.机器.第一季].Machines.1x03.Rally.Car,.Town.Hall.Clock,.Canal.Lift.Lock,.Offset.Printing.Press.REPACK.DSR.XviD-FUtV.avi，分类：Video，大小：244373504 字节
+[2026-12-23 20:46:30.651] [DEBUG] 新增文件：I:\视频\科学频道\[科学频道.机器.第一季].Machines.1x04.Super.Ferris.Wheel,.Jet.Ski,.Hoover.Dam,.Traffic.Light.DSR.XviD-FUtV.avi，分类：Video，大小：244320256 字节
+[2026-12-23 20:46:31.869] [DEBUG] 新增文件：I:\视频\科学频道\[科学频道.机器.第一季].Machines.1x05.Industrial.Loom,.Unmanned.Aerial.Vehicle,.Logging.Machine,.Hovercraft.DSR.XviD-FUtV.avi，分类：Video，大小：244353024 字节
+[2026-12-23 20:46:33.073] [DEBUG] 新增文件：I:\视频\科学频道\[科学频道.机器.第一季].Machines.1x06.Stunt.Plane,.Tug.Boat,.Carousel.DSR.XviD-WaLMaRT.avi，分类：Video，大小：244400128 字节
+[2026-12-23 20:46:34.401] [DEBUG] 新增文件：I:\视频\科学频道\[科学频道.机器.第一季].Machines.1x07.Search.&.Rescue.Boat,.Vacuum.Toilet,.Hybrid.Car,.Reinvented.Zeppelin.DSR.XviD-FUtV.avi，分类：Video，大小：244035584 字节
+[2026-12-23 20:46:35.636] [DEBUG] 新增文件：I:\视频\科学频道\[科学频道.机器.第一季].Machines.1x08.Thames.Flood.Barrier,.Electric.Locomotive,.Gas.Pump,.Photo-finish.Camera.DSR.XviD-FUtV.avi，分类：Video，大小：244377600 字节
+[2026-12-23 20:46:36.832] [DEBUG] 新增文件：I:\视频\科学频道\[科学频道.机器.第一季].Machines.1x09.All.Terrain.Vehicle,.Car.Wash,.Elevator,.ATM.DSR.XviD-FUtV.avi，分类：Video，大小：244328448 字节
+[2026-12-23 20:46:38.061] [DEBUG] 新增文件：I:\视频\科学频道\[科学频道.机器.第一季].Machines.1x10.Water.Bomber,.Combine.Harvester,.Wind.Tunnel,.50.Cal.Machine.Gun.DSR.XviD-FUtV.avi，分类：Video，大小：244316160 字节
+[2026-12-23 20:46:38.061] [INFO] 扫描进度 275/377927：I:\视频\科学频道\[科学频道.机器.第一季].Machines.1x11.Helicopter,.3D.Printer,.Segway,.Streetcar.DSR.XviD-FUtV.avi
+[2026-12-23 20:46:39.413] [DEBUG] 新增文件：I:\视频\科学频道\[科学频道.机器.第一季].Machines.1x11.Helicopter,.3D.Printer,.Segway,.Streetcar.DSR.XviD-FUtV.avi，分类：Video，大小：244350976 字节
+[2026-12-23 20:46:41.258] [DEBUG] 新增文件：I:\视频\科学频道\[科学频道.逃离地球.第一季].Exodus.Earth.1x01.Callisto.HDTV.XviD-FQM.avi，分类：Video，大小：366620692 字节
+[2026-12-23 20:46:43.171] [DEBUG] 新增文件：I:\视频\科学频道\[科学频道.逃离地球.第一季].Exodus.Earth.1x02.Venus.HDTV.XviD-MOMENTUM.avi，分类：Video，大小：366444416 字节
+[2026-12-23 20:46:45.109] [DEBUG] 新增文件：I:\视频\科学频道\[科学频道.逃离地球.第一季].Exodus.Earth.1x03.Mars.HDTV.XviD-MOMENTUM.avi，分类：Video，大小：366272412 字节
+[2026-12-23 20:46:46.898] [DEBUG] 新增文件：I:\视频\科学频道\[科学频道.逃离地球.第一季].Exodus.Earth.1x04.Callisto.HDTV.XviD-MOMENTUM.avi，分类：Video，大小：366474674 字节
+[2026-12-23 20:46:48.706] [DEBUG] 新增文件：I:\视频\科学频道\[科学频道.逃离地球.第一季].Exodus.Earth.1x05.Mercury.HDTV.XviD-MOMENTUM.avi，分类：Video，大小：366294004 字节
+[2026-12-23 20:46:50.522] [DEBUG] 新增文件：I:\视频\科学频道\[科学频道.逃离地球.第一季].Exodus.Earth.1x06.Exoplanet.HDTV.XviD-MOMENTUM.avi，分类：Video，大小：366444250 字节
+[2026-12-23 20:46:50.522] [DEBUG] 新增文件：I:\视频\科学频道\[科学频道：奇迹工程.埃及篇].Science.Channel.Engineering.the.Impossible.Egypt.720p.HDTV.x264-MOMENTUM.mkv，分类：Video，大小：2347151133 字节
+[2026-12-23 20:46:50.522] [DEBUG] 新增文件：I:\视频\科学频道\[科学频道：科幻科学.不可能的物理学.第一季].Science.Channel.Sci-Fi.Science.Physics.Of.The.Impossible.1x01.How.To.Explore.The.Universe.2009-720p.HDTV.x264-CtrlHD.mkv，分类：Video，大小：735901685 字节
+[2026-12-23 20:46:51.766] [DEBUG] 新增文件：I:\视频\科学频道\[科学频道：科幻科学.不可能的物理学.第一季].Science.Channel.Sci-Fi.Science.Physics.Of.The.Impossible.1x01.How.To.Explore.The.Universe.2009-HDTV.XviD-P2P.avi，分类：Video，大小：244455424 字节
+[2026-12-23 20:46:51.766] [DEBUG] 新增文件：I:\视频\科学频道\[科学频道：科幻科学.不可能的物理学.第一季].Science.Channel.Sci-Fi.Science.Physics.Of.The.Impossible.1x02.How.To.Travel.To.A.Parallel.Universe.2009-720p.HDTV.x264-CtrlHD.mkv，分类：Video，大小：740685967 字节
+[2026-12-23 20:46:52.780] [DEBUG] 新增文件：I:\视频\科学频道\[科学频道：科幻科学.不可能的物理学.第一季].Science.Channel.Sci-Fi.Science.Physics.Of.The.Impossible.1x02.How.To.Travel.To.A.Parallel.Universe.2009-HDTV.XviD-GNARLY.avi，分类：Video，大小：182177272 字节
+[2026-12-23 20:46:52.780] [DEBUG] 新增文件：I:\视频\科学频道\[科学频道：科幻科学.不可能的物理学.第一季].Science.Channel.Sci-Fi.Science.Physics.Of.The.Impossible.1x03.How.To.Blow.Up.A.Planet.2009-720p.HDTV.x264-CtrlHD.mkv，分类：Video，大小：741256102 字节
+[2026-12-23 20:46:54.012] [DEBUG] 新增文件：I:\视频\科学频道\[科学频道：科幻科学.不可能的物理学.第一季].Science.Channel.Sci-Fi.Science.Physics.Of.The.Impossible.1x03.How.To.Blow.Up.A.Planet.2009-DSR.XviD-FUtV.avi，分类：Video，大小：243511296 字节
+[2026-12-23 20:46:55.215] [DEBUG] 新增文件：I:\视频\科学频道\[科学频道：科幻科学.不可能的物理学.第一季].Science.Channel.Sci-Fi.Science.Physics.Of.The.Impossible.1x04.How.To.Teleport.2009-DSR.XviD-WaLMaRT.avi，分类：Video，大小：243585024 字节
+[2026-12-23 20:46:55.216] [DEBUG] 新增文件：I:\视频\科学频道\[科学频道：科幻科学.不可能的物理学.第一季].Science.Channel.Sci-Fi.Science.Physics.Of.The.Impossible.1x05.How.To.Become.Invisible.2009-720p.HDTV.x264-CtrlHD.mkv，分类：Video，大小：740810061 字节
+[2026-12-23 20:46:56.545] [DEBUG] 新增文件：I:\视频\科学频道\[科学频道：科幻科学.不可能的物理学.第一季].Science.Channel.Sci-Fi.Science.Physics.Of.The.Impossible.1x05.How.To.Become.Invisible.2009-DSR.XviD-FUtV.avi，分类：Video，大小：243712000 字节
+[2026-12-23 20:46:57.753] [DEBUG] 新增文件：I:\视频\科学频道\[科学频道：科幻科学.不可能的物理学.第一季].Science.Channel.Sci-Fi.Science.Physics.Of.The.Impossible.1x06.How.To.Travel.Through.Time.2009-DSR.XviD-WaLMaRT.avi，分类：Video，大小：243036160 字节
+[2026-12-23 20:46:57.754] [DEBUG] 新增文件：I:\视频\科学频道\[科学频道：科幻科学.不可能的物理学.第一季].Science.Channel.Sci-Fi.Science.Physics.Of.The.Impossible.1x07.How.To.Build.A.Starship.2009-720p.HDTV.x264-CtrlHD.mkv，分类：Video，大小：740278050 字节
+[2026-12-23 20:46:58.663] [DEBUG] 新增文件：I:\视频\科学频道\[科学频道：科幻科学.不可能的物理学.第一季].Science.Channel.Sci-Fi.Science.Physics.Of.The.Impossible.1x07.How.To.Build.A.Starship.2009-HDTV.XviD-GNARLY.avi，分类：Video，大小：182042782 字节
+[2026-12-23 20:46:59.892] [DEBUG] 新增文件：I:\视频\科学频道\[科学频道：科幻科学.不可能的物理学.第一季].Science.Channel.Sci-Fi.Science.Physics.Of.The.Impossible.1x08.How.To.Build.A.Light.Saber.Re-Encode.2009-HDTV.XviD-CtrlHD.avi，分类：Video，大小：244344832 字节
+[2026-12-23 20:46:59.893] [DEBUG] 新增文件：I:\视频\科学频道\[科学频道：科幻科学.不可能的物理学.第一季].Science.Channel.Sci-Fi.Science.Physics.Of.The.Impossible.1x09.How.To.Build.A.Sci.Fi.Robot.2009-720p.HDTV.x264-CtrlHD.mkv，分类：Video，大小：740918424 字节
+[2026-12-23 20:46:59.893] [DEBUG] 新增文件：I:\视频\科学频道\[科学频道：科幻科学.不可能的物理学.第一季].Science.Channel.Sci-Fi.Science.Physics.Of.The.Impossible.1x11.How.To.Build.A.Fying.Saucer.2009-720p.HDTV.x264-CtrlHD.mkv，分类：Video，大小：741460035 字节
+[2026-12-23 20:46:59.893] [INFO] 扫描进度 300/377927：I:\视频\科学频道\[科学频道：科幻科学.不可能的物理学.第一季].Science.Channel.Sci-Fi.Science.Physics.Of.The.Impossible.1x12.How.To.Build.A.Force.Field.2009-DSR.XviD-FUtV.avi
+[2026-12-23 20:47:01.118] [DEBUG] 新增文件：I:\视频\科学频道\[科学频道：科幻科学.不可能的物理学.第一季].Science.Channel.Sci-Fi.Science.Physics.Of.The.Impossible.1x12.How.To.Build.A.Force.Field.2009-DSR.XviD-FUtV.avi，分类：Video，大小：243363840 字节
+[2026-12-23 20:47:02.900] [DEBUG] 新增文件：I:\视频\科学频道\[超大质量黑洞].Supermassive.Black.Holes.PDTV.XviD-MOMENTUM.avi，分类：Video，大小：366665200 字节
+[2026-12-23 20:47:03.223] [DEBUG] 新增文件：I:\视频\科学频道\汤灿.-.[幸福万年长].专辑.(mp3).rar，分类：Archive，大小：60409650 字节
+[2026-12-23 20:47:05.041] [DEBUG] 新增文件：I:\视频\科学频道\逃离地球\[科学频道.逃离地球.第一季].Exodus.Earth.1x01.Callisto.HDTV.XviD-FQM.avi，分类：Video，大小：366620692 字节
+[2026-12-23 20:47:06.839] [DEBUG] 新增文件：I:\视频\科学频道\逃离地球\[科学频道.逃离地球.第一季].Exodus.Earth.1x02.Venus.HDTV.XviD-MOMENTUM.avi，分类：Video，大小：366444416 字节
+[2026-12-23 20:47:08.631] [DEBUG] 新增文件：I:\视频\科学频道\逃离地球\[科学频道.逃离地球.第一季].Exodus.Earth.1x03.Mars.HDTV.XviD-MOMENTUM.avi，分类：Video，大小：366272412 字节
+[2026-12-23 20:47:10.426] [DEBUG] 新增文件：I:\视频\科学频道\逃离地球\[科学频道.逃离地球.第一季].Exodus.Earth.1x04.Callisto.HDTV.XviD-MOMENTUM.avi，分类：Video，大小：366474674 字节
+[2026-12-23 20:47:12.376] [DEBUG] 新增文件：I:\视频\科学频道\逃离地球\[科学频道.逃离地球.第一季].Exodus.Earth.1x05.Mercury.HDTV.XviD-MOMENTUM.avi，分类：Video，大小：366294004 字节
+[2026-12-23 20:47:14.194] [DEBUG] 新增文件：I:\视频\科学频道\逃离地球\[科学频道.逃离地球.第一季].Exodus.Earth.1x06.Exoplanet.HDTV.XviD-MOMENTUM.avi，分类：Video，大小：366444250 字节
+[2026-12-23 20:47:14.194] [DEBUG] 新增文件：I:\视频\科学频道\秦始皇兵马俑\[BBC.秦始皇兵马俑].BBC.Chinas.Terracotta.Army.HDTV.x264.AC3.MVGroup.mkv，分类：Video，大小：1856381319 字节
+[2026-12-23 20:47:16.093] [DEBUG] 新增文件：I:\视频\科学频道\男人,女人,荒野\[探索频道：男人,女人,荒野.第一季].Man.Woman.Wild.S01E01.Amazon.2011-PDTV.XviD-P2P.avi，分类：Video，大小：365377422 字节
+[2026-12-23 20:47:17.900] [DEBUG] 新增文件：I:\视频\科学频道\男人,女人,荒野\[探索频道：男人,女人,荒野.第一季].Man.Woman.Wild.S01E02.Botswana.2011-PDTV.XviD-P2P.avi，分类：Video，大小：365386594 字节
+[2026-12-23 20:47:19.698] [DEBUG] 新增文件：I:\视频\科学频道\男人,女人,荒野\[探索频道：男人,女人,荒野.第一季].Man.Woman.Wild.S01E03.Louisiana.2011-HDTV.XviD-OMiCRON.avi，分类：Video，大小：365027328 字节
+[2026-12-23 20:47:21.488] [DEBUG] 新增文件：I:\视频\科学频道\男人,女人,荒野\[探索频道：男人,女人,荒野.第一季].Man.Woman.Wild.S01E03.Louisiana.2011-PDTV.XviD-P2P.avi，分类：Video，大小：365422548 字节
+[2026-12-23 20:47:23.480] [DEBUG] 新增文件：I:\视频\科学频道\男人,女人,荒野\[探索频道：男人,女人,荒野.第一季].Man.Woman.Wild.S01E04.Tasmania.2011-PDTV.XviD-P2P.avi，分类：Video，大小：365437544 字节
+[2026-12-23 20:47:25.451] [DEBUG] 新增文件：I:\视频\科学频道\男人,女人,荒野\[探索频道：男人,女人,荒野.第一季].Man.Woman.Wild.S01E05.Mexico.2011-PDTV.XviD-P2P.avi，分类：Video，大小：365402302 字节
+[2026-12-23 20:47:27.286] [DEBUG] 新增文件：I:\视频\科学频道\男人,女人,荒野\[探索频道：男人,女人,荒野.第一季].Man.Woman.Wild.S01E06.Utah.2011-HDTV.XviD-OMiCRON.avi，分类：Video，大小：365420544 字节
+[2026-12-23 20:47:29.085] [DEBUG] 新增文件：I:\视频\科学频道\男人,女人,荒野\[探索频道：男人,女人,荒野.第一季].Man.Woman.Wild.S01E07.Aitutaki.2011-HDTV.XviD-OMiCRON.avi，分类：Video，大小：365639680 字节
+[2026-12-23 20:47:30.884] [DEBUG] 新增文件：I:\视频\科学频道\男人,女人,荒野\[探索频道：男人,女人,荒野.第一季].Man.Woman.Wild.S01E08.Alaska.2011-HDTV.XviD-OMiCRON.avi，分类：Video，大小：365811712 字节
+[2026-12-23 20:47:32.654] [DEBUG] 新增文件：I:\视频\科学频道\男人,女人,荒野\[探索频道：男人,女人,荒野.第一季].Man.Woman.Wild.S01E08.Alaska.2011-PDTV.XviD-P2P.avi，分类：Video，大小：365412486 字节
+[2026-12-23 20:47:34.478] [DEBUG] 新增文件：I:\视频\科学频道\男人,女人,荒野\[探索频道：男人,女人,荒野.第一季].Man.Woman.Wild.S01E09.Tennessee.2011-PDTV.XviD-P2P.avi，分类：Video，大小：365404810 字节
+[2026-12-23 20:47:36.257] [DEBUG] 新增文件：I:\视频\科学频道\男人,女人,荒野\[探索频道：男人,女人,荒野.第一季].Man.Woman.Wild.S01E10.Dominica.2011-PDTV.XviD-P2P.avi，分类：Video，大小：365535786 字节
+[2026-12-23 20:47:36.257] [INFO] 扫描进度 325/377927：I:\视频\科学频道\生命的起源\[生命的起源].Oceans.Origins.2001.Blu-ray.1080p.x264.DualAudio.DD51-HiS@SiLUHD.mkv
+[2026-12-23 20:47:36.268] [DEBUG] 新增文件：I:\视频\科学频道\生命的起源\[生命的起源].Oceans.Origins.2001.Blu-ray.1080p.x264.DualAudio.DD51-HiS@SiLUHD.mkv，分类：Video，大小：4615677642 字节
+[2026-12-23 20:47:36.268] [DEBUG] 跳过未配置类别的文件（累计 100 个）：I:\视频\科学频道\消逝的生物\消逝的生物.BBC.Lost.Worlds.Vanished.Lives.EP4.rmvb
+[2026-12-23 20:47:37.529] [DEBUG] 新增文件：I:\视频\科学频道\机器\[科学频道.机器.第一季].Machines.1x01.Coal-Fired.Power.Plant,.Telescope,.Rollercoaster,.Bowling.Pinsetter.DSR.XviD-FUtV.avi，分类：Video，大小：244381696 字节
+[2026-12-23 20:47:38.725] [DEBUG] 新增文件：I:\视频\科学频道\机器\[科学频道.机器.第一季].Machines.1x02.Solar.Power.Planet,.Hydrogen-Powered.Bike,.Escalator,.Tattoo.Machine.DSR.XviD-WaLMaRT.avi，分类：Video，大小：244359168 字节
+[2026-12-23 20:47:39.951] [DEBUG] 新增文件：I:\视频\科学频道\机器\[科学频道.机器.第一季].Machines.1x03.Rally.Car,.Town.Hall.Clock,.Canal.Lift.Lock,.Offset.Printing.Press.REPACK.DSR.XviD-FUtV.avi，分类：Video，大小：244373504 字节
+[2026-12-23 20:47:41.152] [DEBUG] 新增文件：I:\视频\科学频道\机器\[科学频道.机器.第一季].Machines.1x04.Super.Ferris.Wheel,.Jet.Ski,.Hoover.Dam,.Traffic.Light.DSR.XviD-FUtV.avi，分类：Video，大小：244320256 字节
+[2026-12-23 20:47:42.398] [DEBUG] 新增文件：I:\视频\科学频道\机器\[科学频道.机器.第一季].Machines.1x05.Industrial.Loom,.Unmanned.Aerial.Vehicle,.Logging.Machine,.Hovercraft.DSR.XviD-FUtV.avi，分类：Video，大小：244353024 字节
+[2026-12-23 20:47:43.614] [DEBUG] 新增文件：I:\视频\科学频道\机器\[科学频道.机器.第一季].Machines.1x06.Stunt.Plane,.Tug.Boat,.Carousel.DSR.XviD-WaLMaRT.avi，分类：Video，大小：244400128 字节
+[2026-12-23 20:47:44.793] [DEBUG] 新增文件：I:\视频\科学频道\机器\[科学频道.机器.第一季].Machines.1x07.Search.&.Rescue.Boat,.Vacuum.Toilet,.Hybrid.Car,.Reinvented.Zeppelin.DSR.XviD-FUtV.avi，分类：Video，大小：244035584 字节
+[2026-12-23 20:47:45.998] [DEBUG] 新增文件：I:\视频\科学频道\机器\[科学频道.机器.第一季].Machines.1x08.Thames.Flood.Barrier,.Electric.Locomotive,.Gas.Pump,.Photo-finish.Camera.DSR.XviD-FUtV.avi，分类：Video，大小：244377600 字节
+[2026-12-23 20:47:47.193] [DEBUG] 新增文件：I:\视频\科学频道\机器\[科学频道.机器.第一季].Machines.1x09.All.Terrain.Vehicle,.Car.Wash,.Elevator,.ATM.DSR.XviD-FUtV.avi，分类：Video，大小：244328448 字节
+[2026-12-23 20:47:48.419] [DEBUG] 新增文件：I:\视频\科学频道\机器\[科学频道.机器.第一季].Machines.1x10.Water.Bomber,.Combine.Harvester,.Wind.Tunnel,.50.Cal.Machine.Gun.DSR.XviD-FUtV.avi，分类：Video，大小：244316160 字节
+[2026-12-23 20:47:49.607] [DEBUG] 新增文件：I:\视频\科学频道\机器\[科学频道.机器.第一季].Machines.1x11.Helicopter,.3D.Printer,.Segway,.Streetcar.DSR.XviD-FUtV.avi，分类：Video，大小：244350976 字节
+[2026-12-23 20:47:49.623] [DEBUG] 新增文件：I:\视频\科学频道\新时代武器\[探索频道.新时代武器S03E01.强大火力]Discovery.Channel.FutureWeapons.S03E01.Firepower.REPACK.720p.HDTV.x264-DiCH.mkv，分类：Video，大小：1172643918 字节
+[2026-12-23 20:47:49.623] [DEBUG] 新增文件：I:\视频\科学频道\新时代武器\[探索频道.新时代武器S03E02.非致命性武器]Discovery.Channel.FutureWeapons.S03E02.Non-Lethal.Special.720p.HDTV.x264-DiCH.mkv，分类：Video，大小：1173204850 字节
+[2026-12-23 20:47:49.639] [DEBUG] 新增文件：I:\视频\科学频道\新时代武器\[探索频道.新时代武器S03E03.严密戒护]Discovery.Channel.FutureWeapons.S03E03.Close.Protection.720p.HDTV.x264-DiCH.mkv，分类：Video，大小：1173063704 字节
+[2026-12-23 20:47:49.639] [INFO] 扫描进度 350/377927：I:\视频\科学频道\新时代武器\[探索频道.新时代武器S03E04.以色列猫咪转角枪]Discovery.Channel.FutureWeapons.S03E04.Israel.Special.720p.HDTV.x264-DiCH.mkv
+[2026-12-23 20:47:49.640] [DEBUG] 新增文件：I:\视频\科学频道\新时代武器\[探索频道.新时代武器S03E04.以色列猫咪转角枪]Discovery.Channel.FutureWeapons.S03E04.Israel.Special.720p.HDTV.x264-DiCH.mkv，分类：Video，大小：1173013331 字节
+[2026-12-23 20:47:49.656] [DEBUG] 新增文件：I:\视频\科学频道\新时代武器\[探索频道.新时代武器S03E05.枪火重炮]Discovery.Channel.FutureWeapons.S03E05.Guns.720p.HDTV.x264-DiCH.mkv，分类：Video，大小：1172938637 字节
+[2026-12-23 20:47:49.656] [DEBUG] 新增文件：I:\视频\科学频道\新时代武器\[探索频道.新时代武器S03E06.机械战士]Discovery.Channel.FutureWeapons.S03E06.Future.Warrior.720p.HDTV.x264-TERRA.mkv，分类：Video，大小：1173232148 字节
+[2026-12-23 20:47:49.657] [DEBUG] 新增文件：I:\视频\科学频道\新时代武器\[探索频道.新时代武器S03E07.阿拉斯加特战武器]Discovery.Channel.FutureWeapons.S03E07.Alaska.Special.720p.HDTV.x264-DiCH.mkv，分类：Video，大小：1172930081 字节
+[2026-12-23 20:47:49.657] [DEBUG] 新增文件：I:\视频\科学频道\新时代武器\[探索频道.新时代武器S03E08.终极标靶]Discovery.Channel.FutureWeapons.S03E08.Hard.Target.720p.HDTV.x264-DiCH.mkv，分类：Video，大小：1173039596 字节
+[2026-12-23 20:47:49.657] [DEBUG] 新增文件：I:\视频\科学频道\新时代武器\[探索频道.新时代武器S03E09.以色列特集]Discovery.Channel.FutureWeapons.S03E09.Israel.Special.2.720p.HDTV.x264-DiCH.mkv，分类：Video，大小：1173174372 字节
+[2026-12-23 20:47:49.657] [DEBUG] 新增文件：I:\视频\科学频道\新时代武器\[探索频道.新时代武器S03E10.杀戮禁区]Discovery.Channel.FutureWeapons.S03E10.Kill.Zone.720p.HDTV.x264-DiCH.mkv，分类：Video，大小：1173195977 字节
+[2026-12-23 20:47:49.662] [DEBUG] 新增文件：I:\视频\科学频道\宇宙的形成\[探索频道.宇宙的形成.第一季].Discovery.Ch.How.the.Universe.Works.Season.1.1of8.Stars.PDTV.XviD.MP3.MVGroup.org.avi，分类：Video，大小：735062016 字节
+[2026-12-23 20:47:49.663] [DEBUG] 新增文件：I:\视频\科学频道\宇宙的形成\[探索频道.宇宙的形成.第一季].Discovery.Ch.How.the.Universe.Works.Season.1.2of8.Black.Holes.PDTV.XviD.MP3.MVGroup.org.avi，分类：Video，大小：735062016 字节
+[2026-12-23 20:47:49.663] [DEBUG] 新增文件：I:\视频\科学频道\宇宙的形成\[探索频道.宇宙的形成.第一季].Discovery.Ch.How.the.Universe.Works.Season.1.3of8.Big.Bang.PDTV.XviD.MP3.MVGroup.org.avi，分类：Video，大小：735072256 字节
+[2026-12-23 20:47:49.663] [DEBUG] 新增文件：I:\视频\科学频道\宇宙的形成\[探索频道.宇宙的形成.第一季].Discovery.Ch.How.the.Universe.Works.Season.1.4of8.Galaxies.PDTV.XviD.MP3.MVGroup.org.avi，分类：Video，大小：735068160 字节
+[2026-12-23 20:47:49.663] [DEBUG] 新增文件：I:\视频\科学频道\宇宙的形成\[探索频道.宇宙的形成.第一季].Discovery.Ch.How.the.Universe.Works.Season.1.5of8.Solar.Systems.PDTV.XviD.MP3.MVGroup.org.avi，分类：Video，大小：735070208 字节
+[2026-12-23 20:47:49.663] [DEBUG] 新增文件：I:\视频\科学频道\宇宙的形成\[探索频道.宇宙的形成.第一季].Discovery.Ch.How.the.Universe.Works.Season.1.6of8.Moons.PDTV.XviD.MP3.MVGroup.org.avi，分类：Video，大小：693116928 字节
+[2026-12-23 20:47:49.663] [DEBUG] 新增文件：I:\视频\科学频道\宇宙的形成\[探索频道.宇宙的形成.第一季].Discovery.Ch.How.the.Universe.Works.Season.1.7of8.Plannets.PDTV.XviD.MP3.MVGroup.org.avi，分类：Video，大小：734738432 字节
+[2026-12-23 20:47:49.663] [DEBUG] 新增文件：I:\视频\科学频道\宇宙的形成\[探索频道.宇宙的形成.第一季].Discovery.Ch.How.the.Universe.Works.Season.1.8of8.Supanovas.PDTV.XviD.MP3.MVGroup.org.avi，分类：Video，大小：735068160 字节
+[2026-12-23 20:47:51.502] [DEBUG] 新增文件：I:\视频\科学频道\宇宙的形成\[探索频道.宇宙的形成.第一季].How.The.Universe.Works.1x01.Big.Bang.HDTV.XviD-FQM.avi，分类：Video，大小：366987022 字节
+[2026-12-23 20:47:53.275] [DEBUG] 新增文件：I:\视频\科学频道\宇宙的形成\[探索频道.宇宙的形成.第一季].How.The.Universe.Works.1x02.Black.Holes.HDTV.XviD-FQM.avi，分类：Video，大小：367018244 字节
+[2026-12-23 20:47:55.129] [DEBUG] 新增文件：I:\视频\科学频道\宇宙的形成\[探索频道.宇宙的形成.第一季].How.The.Universe.Works.1x03.Alien.Galaxies.HDTV.XviD-FQM.avi，分类：Video，大小：369724052 字节
+[2026-12-23 20:47:56.915] [DEBUG] 新增文件：I:\视频\科学频道\宇宙的形成\[探索频道.宇宙的形成.第一季].How.The.Universe.Works.1x04.Extreme.Stars.HDTV.XviD-FQM.avi，分类：Video，大小：369735342 字节
+[2026-12-23 20:47:56.915] [INFO] 扫描进度 375/377927：I:\视频\科学频道\宇宙的形成\[探索频道.宇宙的形成.第一季].How.The.Universe.Works.1x05.Supernovas.HDTV.XviD-MW.avi
+[2026-12-23 20:47:58.732] [DEBUG] 新增文件：I:\视频\科学频道\宇宙的形成\[探索频道.宇宙的形成.第一季].How.The.Universe.Works.1x05.Supernovas.HDTV.XviD-MW.avi，分类：Video，大小：369350618 字节
+[2026-12-23 20:48:00.579] [DEBUG] 新增文件：I:\视频\科学频道\宇宙的形成\[探索频道.宇宙的形成.第一季].How.The.Universe.Works.1x06.Extreme.Planets.HDTV.XviD-MW.avi，分类：Video，大小：370114850 字节
+[2026-12-23 20:48:02.383] [DEBUG] 新增文件：I:\视频\科学频道\宇宙的形成\[探索频道.宇宙的形成.第一季].How.The.Universe.Works.1x07.Alien.Solar.Systems.HDTV.XviD-FQM.avi，分类：Video，大小：366683778 字节
+[2026-12-23 20:48:04.184] [DEBUG] 新增文件：I:\视频\科学频道\宇宙的形成\[探索频道.宇宙的形成.第一季].How.The.Universe.Works.1x08.Alien.Moons.HDTV.XviD-FQM.avi，分类：Video，大小：367120162 字节
+[2026-12-23 20:48:04.185] [DEBUG] 新增文件：I:\视频\科学频道\宇宙的形成\[探索频道.宇宙的形成.第一季].How.the.Universe.Works.S01E01.Big.Bang.PROPER.720p.HDTV.x264-MOMENTUM.mkv，分类：Video，大小：1172647303 字节
+[2026-12-23 20:48:04.185] [DEBUG] 新增文件：I:\视频\科学频道\宇宙的形成\[探索频道.宇宙的形成.第一季].How.the.Universe.Works.S01E07.Alien.Solar.Systems.720p.HDTV.x264-DHD.mkv，分类：Video，大小：1173201868 字节
+[2026-12-23 20:48:04.185] [DEBUG] 新增文件：I:\视频\科学频道\宇宙的形成\[探索频道.宇宙的形成.第一季].How.the.Universe.Works.S01E08.Alien.Moons.720p.HDTV.x264-DHD.mkv，分类：Video，大小：1172650962 字节
+[2026-12-23 20:48:04.196] [DEBUG] 新增文件：I:\视频\科学频道\太阳系的奇迹\[BBC.太阳系的奇迹].BBC.Wonders.of.the.Solar.System.1of5.Empire.of.the.Sun.Proper.PDTV.XviD.AC3.MVGroup.org.avi，分类：Video，大小：791323436 字节
+[2026-12-23 20:48:04.197] [DEBUG] 新增文件：I:\视频\科学频道\太阳系的奇迹\[BBC.太阳系的奇迹].BBC.Wonders.of.the.Solar.System.2of5.Order.out.of.Chaos.Proper.PDTV.Xvid.AC3.MVGroup.org.avi，分类：Video，大小：790432966 字节
+[2026-12-23 20:48:04.197] [DEBUG] 新增文件：I:\视频\科学频道\太阳系的奇迹\[BBC.太阳系的奇迹].BBC.Wonders.of.the.Solar.System.3of5.The.Thin.Blue.Line.PDTV.XviD.AC3.MVGroup.org.avi，分类：Video，大小：782544896 字节
+[2026-12-23 20:48:04.197] [DEBUG] 新增文件：I:\视频\科学频道\太阳系的奇迹\[BBC.太阳系的奇迹].BBC.Wonders.of.the.Solar.System.4of5.Dead.or.Alive.PDTV.XviD.AC3.MVGroup.org.avi，分类：Video，大小：782542848 字节
+[2026-12-23 20:48:04.197] [DEBUG] 新增文件：I:\视频\科学频道\太阳系的奇迹\[BBC.太阳系的奇迹].BBC.Wonders.of.the.Solar.System.5of5.Aliens.PDTV.XviD.AC3.MVGroup.org.avi，分类：Video，大小：782579712 字节
+[2026-12-23 20:48:04.197] [DEBUG] 新增文件：I:\视频\科学频道\太阳系的奇迹\[BBC.太阳系的奇迹].Wonders.Of.The.Solar.System.01.Empire.Of.The.Sun.1080i.HDTV.x264-MVGroup(1).mkv，分类：Video，大小：4134683494 字节
+[2026-12-23 20:48:04.197] [DEBUG] 新增文件：I:\视频\科学频道\太阳系的奇迹\[BBC.太阳系的奇迹].Wonders.Of.The.Solar.System.01.Empire.Of.The.Sun.720p.HDTV.x264-SFM.mkv，分类：Video，大小：1564579231 字节
+[2026-12-23 20:48:04.198] [DEBUG] 新增文件：I:\视频\科学频道\太阳系的奇迹\[BBC.太阳系的奇迹].Wonders.Of.The.Solar.System.01.Empire.Of.The.Sun.DVDRip.XviD-iNGOT.avi，分类：Video，大小：576612352 字节
+[2026-12-23 20:48:04.198] [DEBUG] 新增文件：I:\视频\科学频道\太阳系的奇迹\[BBC.太阳系的奇迹].Wonders.Of.The.Solar.System.01.Empire.Of.The.Sun.HDTV.XviD-aAF.avi，分类：Video，大小：576712704 字节
+[2026-12-23 20:48:04.198] [DEBUG] 新增文件：I:\视频\科学频道\太阳系的奇迹\[BBC.太阳系的奇迹].Wonders.Of.The.Solar.System.02.720p.HDTV.x264-SFM.mkv，分类：Video，大小：1564637483 字节
+[2026-12-23 20:48:04.198] [DEBUG] 新增文件：I:\视频\科学频道\太阳系的奇迹\[BBC.太阳系的奇迹].Wonders.Of.The.Solar.System.02.Order.Out.Of.Chaos.DVDRip.XviD-iNGOT.avi，分类：Video，大小：576671744 字节
+[2026-12-23 20:48:04.198] [DEBUG] 新增文件：I:\视频\科学频道\太阳系的奇迹\[BBC.太阳系的奇迹].Wonders.Of.The.Solar.System.02.Order.Out.Of.Chaos.HDTV.XviD-aAF.avi，分类：Video，大小：575911936 字节
+[2026-12-23 20:48:04.198] [DEBUG] 新增文件：I:\视频\科学频道\太阳系的奇迹\[BBC.太阳系的奇迹].Wonders.Of.The.Solar.System.03.The.Thin.Blue.Line.720p.HDTV.x264-SFM.mkv，分类：Video，大小：1564082608 字节
+[2026-12-23 20:48:04.198] [DEBUG] 新增文件：I:\视频\科学频道\太阳系的奇迹\[BBC.太阳系的奇迹].Wonders.Of.The.Solar.System.03.The.Thin.Blue.Line.DVDRip.XviD-iNGOT.avi，分类：Video，大小：576665600 字节
+[2026-12-23 20:48:04.199] [DEBUG] 新增文件：I:\视频\科学频道\太阳系的奇迹\[BBC.太阳系的奇迹].Wonders.Of.The.Solar.System.03.The.Thin.Blue.Line.HDTV.XviD-OBjECT.avi，分类：Video，大小：573547754 字节
+[2026-12-23 20:48:04.199] [INFO] 扫描进度 400/377927：I:\视频\科学频道\太阳系的奇迹\[BBC.太阳系的奇迹].Wonders.Of.The.Solar.System.03.The.Thin.Blue.Line.HDTV.XviD-OBjECT.chs.srt
+[2026-12-23 20:48:04.199] [DEBUG] 新增文件：I:\视频\科学频道\太阳系的奇迹\[BBC.太阳系的奇迹].Wonders.Of.The.Solar.System.04.Dead.Or.Alive.720p.HDTV.x264-SFM.mkv，分类：Video，大小：1564528214 字节
+[2026-12-23 20:48:04.199] [DEBUG] 新增文件：I:\视频\科学频道\太阳系的奇迹\[BBC.太阳系的奇迹].Wonders.Of.The.Solar.System.04.Dead.Or.Alive.DVDRip.XviD-iNGOT.avi，分类：Video，大小：576663552 字节
+[2026-12-23 20:48:04.199] [DEBUG] 新增文件：I:\视频\科学频道\太阳系的奇迹\[BBC.太阳系的奇迹].Wonders.Of.The.Solar.System.04.Dead.Or.Alive.HDTV.XviD-FTP.avi，分类：Video，大小：576737280 字节
+[2026-12-23 20:48:04.199] [DEBUG] 新增文件：I:\视频\科学频道\太阳系的奇迹\[BBC.太阳系的奇迹].Wonders.Of.The.Solar.System.05.Aliens.720p.HDTV.x264-SFM.mkv，分类：Video，大小：1564526132 字节
+[2026-12-23 20:48:04.199] [DEBUG] 新增文件：I:\视频\科学频道\太阳系的奇迹\[BBC.太阳系的奇迹].Wonders.Of.The.Solar.System.05.Aliens.DVDRip.XviD-iNGOT.avi，分类：Video，大小：576671744 字节
+[2026-12-23 20:48:04.199] [DEBUG] 新增文件：I:\视频\科学频道\太阳系的奇迹\[BBC.太阳系的奇迹].Wonders.Of.The.Solar.System.05.Aliens.HDTV.XviD-FTP.avi，分类：Video，大小：576655360 字节
+[2026-12-23 20:48:04.215] [DEBUG] 新增文件：I:\视频\科学频道\太阳系的奇迹\[BBC.太阳系的奇迹].Wonders.Of.The.Solar.System.EP01-05.chn-eng.by.wyman5555.rar，分类：Archive，大小：179614 字节
+[2026-12-23 20:48:04.242] [DEBUG] 新增文件：I:\视频\科学频道\伟大工程巡礼系列\[国家地理.伟大工程巡礼系列E100.建设绿色北京]National.Geographic.MegaStructures.Building.Green.Beijing.720p.HDTV-DiCH.mkv，分类：Video，大小：1173776854 字节
+[2026-12-23 20:48:04.242] [DEBUG] 新增文件：I:\视频\科学频道\伟大工程巡礼系列\[国家地理.伟大工程巡礼系列E101.超级工厂-阿尔派装甲车]National.Geographic.Ultimate.Factories.Alpine.Armored.Vehicles.HDTV.720p.x264.AC3-.Unknow.mkv，分类：Video，大小：1171836118 字节
+[2026-12-23 20:48:04.242] [DEBUG] 新增文件：I:\视频\科学频道\伟大工程巡礼系列\[国家地理.伟大工程巡礼系列E102.超级工厂-兰博基尼]National.Geographic.Ultimate.Factories.Lamborghini.HDTV.720p.x264-Unknow.mkv，分类：Video，大小：1620263820 字节
+[2026-12-23 20:48:04.242] [DEBUG] 新增文件：I:\视频\科学频道\伟大工程巡礼系列\[国家地理.伟大工程巡礼系列E104.超级工厂-F18]National.Geographic.Ultimate.Factories.F18.720p.HDTV.x264-DiCH.mkv，分类：Video，大小：2204645779 字节
+[2026-12-23 20:48:04.243] [DEBUG] 新增文件：I:\视频\科学频道\伟大工程巡礼系列\[国家地理.伟大工程巡礼系列E69.迪拜神奇世界岛].National.Geographic.Megastructures.World.Island.Wonder.720p.HDTV.x264-hV.mkv，分类：Video，大小：1153434905 字节
+[2026-12-23 20:48:04.243] [DEBUG] 新增文件：I:\视频\科学频道\伟大工程巡礼系列\[国家地理.伟大工程巡礼系列E70.迪拜帆船酒店].National.Geographic.MegaStructures.Dubai's.Dream.Palace.720p.HDTV.x264-PiX.mkv，分类：Video，大小：1153169072 字节
+[2026-12-23 20:48:04.243] [DEBUG] 新增文件：I:\视频\科学频道\伟大工程巡礼系列\[国家地理.伟大工程巡礼系列E73.巴林世贸中心].National.Geographic.Megastructures.World.Trade.Centre.Bahrain.720p.HDTV.x264-DiCH.mkv，分类：Video，大小：1173869807 字节
+[2026-12-23 20:48:04.243] [DEBUG] 新增文件：I:\视频\科学频道\伟大工程巡礼系列\[国家地理.伟大工程巡礼系列E74.夏威夷超级渡轮]National.Geographic.MegaStructures.Hawaii.Superferry.720p.HDTV.x264-DiCH.mkv，分类：Video，大小：1173586410 字节
+[2026-12-23 20:48:04.243] [INFO] 扫描进度 425/377927：I:\视频\科学频道\伟大工程巡礼系列\[国家地理.伟大工程巡礼系列E75.玛丽皇后2号].National.Geographic.Megastructures.Queen.Mary.2.720p.HDTV.x264-DiCH.mkv
+[2026-12-23 20:48:04.244] [DEBUG] 新增文件：I:\视频\科学频道\伟大工程巡礼系列\[国家地理.伟大工程巡礼系列E75.玛丽皇后2号].National.Geographic.Megastructures.Queen.Mary.2.720p.HDTV.x264-DiCH.mkv，分类：Video，大小：1173605471 字节
+[2026-12-23 20:48:04.244] [DEBUG] 新增文件：I:\视频\科学频道\伟大工程巡礼系列\[国家地理.伟大工程巡礼系列E77.沙特尔大教堂].National.Geographic.Megastructures.Ancient.Chartres.Cathedral.720p.HDTV.x264-DiCH.mkv，分类：Video，大小：1173790541 字节
+[2026-12-23 20:48:04.244] [DEBUG] 新增文件：I:\视频\科学频道\伟大工程巡礼系列\[国家地理.伟大工程巡礼系列E78.古罗马圆形竞技场]National.Geographic.MegaStructures.Ancient.The.Colosseum.720p.HDTV.x264-DiCH.mkv，分类：Video，大小：1173688990 字节
+[2026-12-23 20:48:04.244] [DEBUG] 新增文件：I:\视频\科学频道\伟大工程巡礼系列\[国家地理.伟大工程巡礼系列E79.吉萨金字塔]National.Geographic.MegaStructures.Ancient.The.Great.Pyramid.720p.HDTV.x264-DHD.mkv，分类：Video，大小：1173131885 字节
+[2026-12-23 20:48:04.244] [DEBUG] 新增文件：I:\视频\科学频道\伟大工程巡礼系列\[国家地理.伟大工程巡礼系列E80.超级工厂-宝马跑车]National.Geographic.Ultimate.Factories.BMW.HDTV.720p.x264-DiCH.mkv，分类：Video，大小：1631638254 字节
+[2026-12-23 20:48:04.245] [DEBUG] 新增文件：I:\视频\科学频道\伟大工程巡礼系列\[国家地理.伟大工程巡礼系列E81.超级工厂-雪佛兰Corvette]National.Geographic.Ultimate.Factories.Corvette.HDTV.720p.x264-Unknow.mkv，分类：Video，大小：1566631547 字节
+[2026-12-23 20:48:04.245] [DEBUG] 新增文件：I:\视频\科学频道\伟大工程巡礼系列\[国家地理.伟大工程巡礼系列E82.北京水立方].National.Geographic.Megastructures.Beijing.Water.Cube.720p.HDTV.x264-DHD.mkv，分类：Video，大小：1173291053 字节
+[2026-12-23 20:48:04.245] [DEBUG] 新增文件：I:\视频\科学频道\伟大工程巡礼系列\[国家地理.伟大工程巡礼系列E87.超级工厂-消防车]National.Geographic.Ultimate.Factories.Fire.Truck.720p.HDTV.x264-DiCH.mkv，分类：Video，大小：1173460807 字节
+[2026-12-23 20:48:04.245] [DEBUG] 新增文件：I:\视频\科学频道\伟大工程巡礼系列\[国家地理.伟大工程巡礼系列E88.超级工厂-UPS快递]National.Geographic.Ultimate.Factories.UPS.Speed.Delivery.HDTV.720p.x264-DiCH.mkv，分类：Video，大小：1173400022 字节
+[2026-12-23 20:48:04.245] [DEBUG] 新增文件：I:\视频\科学频道\伟大工程巡礼系列\[国家地理.伟大工程巡礼系列E89.超级工厂-卡特彼勒卡车]National.Geographic.Ultimate.Factories.Caterpillar.HDTV.720p.x264-DHD.mkv，分类：Video，大小：1565127618 字节
+[2026-12-23 20:48:04.245] [DEBUG] 新增文件：I:\视频\科学频道\伟大工程巡礼系列\[国家地理.伟大工程巡礼系列E90.超级工厂-温尼巴哥露营车]National.Geographic.Ultimate.Factories.Winnebargo.HDTV.720p.x264-DHD.mkv，分类：Video，大小：1565078212 字节
+[2026-12-23 20:48:04.245] [INFO] 扫描进度 450/377927：I:\视频\科学频道\与霍金一起了解宇宙\[探索频道高清.与霍金一起了解宇宙].Into.the.Universe.With.Stephen.Hawking.S01E01.Aliens.720p.HDTV.DD5.1.x264-CtrlHD.mkv
+[2026-12-23 20:48:04.250] [DEBUG] 新增文件：I:\视频\科学频道\与霍金一起了解宇宙\[探索频道高清.与霍金一起了解宇宙].Into.the.Universe.With.Stephen.Hawking.S01E01.Aliens.720p.HDTV.DD5.1.x264-CtrlHD.mkv，分类：Video，大小：1593710102 字节
+[2026-12-23 20:48:04.251] [DEBUG] 新增文件：I:\视频\科学频道\与霍金一起了解宇宙\[探索频道高清.与霍金一起了解宇宙].Into.the.Universe.With.Stephen.Hawking.S01E02.Time.Travel.720p.HDTV.DD5.1.x264-CtrlHD.mkv，分类：Video，大小：1595860439 字节
+[2026-12-23 20:48:04.251] [DEBUG] 新增文件：I:\视频\科学频道\与霍金一起了解宇宙\[探索频道高清.与霍金一起了解宇宙].Into.The.Universe.with.Stephen.Hawking.S01E03.The.Story.of.Everything.720p.720p.HDTV.x264-DHD.mkv，分类：Video，大小：2347875756 字节
+[2026-12-23 20:48:04.264] [DEBUG] 新增文件：I:\视频\科学频道\不可能的物理学\[科学频道：科幻科学.不可能的物理学.第一季].Science.Channel.Sci-Fi.Science.Physics.Of.The.Impossible.1x01.How.To.Explore.The.Universe.2009-720p.HDTV.x264-CtrlHD.mkv，分类：Video，大小：735901685 字节
+[2026-12-23 20:48:04.264] [DEBUG] 新增文件：I:\视频\科学频道\不可能的物理学\[科学频道：科幻科学.不可能的物理学.第一季].Science.Channel.Sci-Fi.Science.Physics.Of.The.Impossible.1x02.How.To.Travel.To.A.Parallel.Universe.2009-720p.HDTV.x264-CtrlHD.mkv，分类：Video，大小：740685967 字节
+[2026-12-23 20:48:04.265] [DEBUG] 新增文件：I:\视频\科学频道\不可能的物理学\[科学频道：科幻科学.不可能的物理学.第一季].Science.Channel.Sci-Fi.Science.Physics.Of.The.Impossible.1x03.How.To.Blow.Up.A.Planet.2009-720p.HDTV.x264-CtrlHD.mkv，分类：Video，大小：741256102 字节
+[2026-12-23 20:48:04.265] [DEBUG] 新增文件：I:\视频\科学频道\不可能的物理学\[科学频道：科幻科学.不可能的物理学.第一季].Science.Channel.Sci-Fi.Science.Physics.Of.The.Impossible.1x04.How.To.Teleport.2009-720p.HDTV.x264-CtrlHD.mkv，分类：Video，大小：724225997 字节
+[2026-12-23 20:48:04.265] [INFO] 扫描进度 475/377927：I:\视频\科学频道\不可能的物理学\[科学频道：科幻科学.不可能的物理学.第一季].Science.Channel.Sci-Fi.Science.Physics.Of.The.Impossible.1x05.How.To.Become.Invisible.2009-720p.HDTV.x264-CtrlHD.mkv
+[2026-12-23 20:48:04.265] [DEBUG] 新增文件：I:\视频\科学频道\不可能的物理学\[科学频道：科幻科学.不可能的物理学.第一季].Science.Channel.Sci-Fi.Science.Physics.Of.The.Impossible.1x05.How.To.Become.Invisible.2009-720p.HDTV.x264-CtrlHD.mkv，分类：Video，大小：740810061 字节
+[2026-12-23 20:48:04.265] [DEBUG] 新增文件：I:\视频\科学频道\不可能的物理学\[科学频道：科幻科学.不可能的物理学.第一季].Science.Channel.Sci-Fi.Science.Physics.Of.The.Impossible.1x06.How.To.Travel.Through.Time.2009-720p.HDTV.x264-CtrlHD.mkv，分类：Video，大小：723875756 字节
+[2026-12-23 20:48:04.265] [DEBUG] 新增文件：I:\视频\科学频道\不可能的物理学\[科学频道：科幻科学.不可能的物理学.第一季].Science.Channel.Sci-Fi.Science.Physics.Of.The.Impossible.1x07.How.To.Build.A.Starship.2009-720p.HDTV.x264-CtrlHD.mkv，分类：Video，大小：740278050 字节
+[2026-12-23 20:48:04.265] [DEBUG] 新增文件：I:\视频\科学频道\不可能的物理学\[科学频道：科幻科学.不可能的物理学.第一季].Science.Channel.Sci-Fi.Science.Physics.Of.The.Impossible.1x08.How.To.Build.A.Light.Saber.2009-720p.HDTV.x264-CtrlHD.mkv，分类：Video，大小：740864640 字节
+[2026-12-23 20:48:04.265] [DEBUG] 新增文件：I:\视频\科学频道\不可能的物理学\[科学频道：科幻科学.不可能的物理学.第一季].Science.Channel.Sci-Fi.Science.Physics.Of.The.Impossible.1x09.How.To.Build.A.Sci.Fi.Robot.2009-720p.HDTV.x264-CtrlHD.mkv，分类：Video，大小：740918424 字节
+[2026-12-23 20:48:04.265] [DEBUG] 新增文件：I:\视频\科学频道\不可能的物理学\[科学频道：科幻科学.不可能的物理学.第一季].Science.Channel.Sci-Fi.Science.Physics.Of.The.Impossible.1x10.How.To.Become.A.Superhero.2009-720p.HDTV.x264-CtrlHD.mkv，分类：Video，大小：740191805 字节
+[2026-12-23 20:48:04.265] [DEBUG] 新增文件：I:\视频\科学频道\不可能的物理学\[科学频道：科幻科学.不可能的物理学.第一季].Science.Channel.Sci-Fi.Science.Physics.Of.The.Impossible.1x11.How.To.Build.A.Fying.Saucer.2009-720p.HDTV.x264-CtrlHD.mkv，分类：Video，大小：741460035 字节
+[2026-12-23 20:48:04.265] [DEBUG] 新增文件：I:\视频\科学频道\不可能的物理学\[科学频道：科幻科学.不可能的物理学.第一季].Science.Channel.Sci-Fi.Science.Physics.Of.The.Impossible.1x12.How.To.Build.A.Force.Field.2009-720p.HDTV.x264-CtrlHD.mkv，分类：Video，大小：740274915 字节
+[2026-12-23 20:48:04.269] [DEBUG] 新增文件：I:\视频\科学频道\BBC生命\[BBC生命].BBC.Life.EP1.Challenges.of.life.2009.BDRip.x264-BMDru.mkv，分类：Video，大小：1466391469 字节
+[2026-12-23 20:48:04.269] [DEBUG] 新增文件：I:\视频\科学频道\BBC生命\[BBC生命].BBC.Life.EP10.Primates.2009.BDRip.x264-BMDru.mkv，分类：Video，大小：1466499165 字节
+[2026-12-23 20:48:04.269] [DEBUG] 新增文件：I:\视频\科学频道\BBC生命\[BBC生命].BBC.Life.EP2.Reptiles.and.amphibians.2009.BDRip.x264-BMDru.mkv，分类：Video，大小：1466343815 字节
+[2026-12-23 20:48:04.270] [DEBUG] 新增文件：I:\视频\科学频道\BBC生命\[BBC生命].BBC.Life.EP3.Mammals.2009.BDRip.x264-BMDru.mkv，分类：Video，大小：1466532261 字节
+[2026-12-23 20:48:04.270] [DEBUG] 新增文件：I:\视频\科学频道\BBC生命\[BBC生命].BBC.Life.EP4.Fish.2009.BDRip.x264-BMDru.mkv，分类：Video，大小：1466439884 字节
+[2026-12-23 20:48:04.270] [DEBUG] 新增文件：I:\视频\科学频道\BBC生命\[BBC生命].BBC.Life.EP5.Birds.2009.BDRip.x264-BMDru.mkv，分类：Video，大小：1466489134 字节
+[2026-12-23 20:48:04.270] [INFO] 扫描进度 500/377927：I:\视频\科学频道\BBC生命\[BBC生命].BBC.Life.EP5.Birds.2009.BDRip.x264-BMDru.nfo
+[2026-12-23 20:48:04.270] [DEBUG] 新增文件：I:\视频\科学频道\BBC生命\[BBC生命].BBC.Life.EP6.Insects.2009.BDRip.x264-BMDru.mkv，分类：Video，大小：1466321899 字节
+[2026-12-23 20:48:04.271] [DEBUG] 新增文件：I:\视频\科学频道\BBC生命\[BBC生命].BBC.Life.EP7.Hunters.and.hunted.2009.BDRip.x264-BMDru.mkv，分类：Video，大小：1465953783 字节
+[2026-12-23 20:48:04.271] [DEBUG] 新增文件：I:\视频\科学频道\BBC生命\[BBC生命].BBC.Life.EP8.Creatures.of.the.deep.2009.BDRip.x264-BMDru.mkv，分类：Video，大小：1466249512 字节
+[2026-12-23 20:48:04.271] [DEBUG] 新增文件：I:\视频\科学频道\BBC生命\[BBC生命].BBC.Life.EP9.Plants.2009.BDRip.x264-BMDru.mkv，分类：Video，大小：1466126253 字节
+[2026-12-23 20:48:04.291] [DEBUG] 新增文件：I:\视频\科学频道\BBC生命\《BBC生命》全十集字幕打包.rar，分类：Archive，大小：437153 字节
+[2026-12-23 20:48:04.291] [DEBUG] 新增文件：I:\视频\白色星球\[白色星球].The.White.Planet.2006.DVDRip.XviD-NewMov.avi，分类：Video，大小：738412544 字节
+[2026-12-23 20:48:04.291] [INFO] 扫描进度 525/377927：I:\视频\汽车驾驶\08-夜间驾驶技法.rmvb
+[2026-12-23 20:48:04.368] [DEBUG] 新增文件：I:\视频\汽车驾驶\交通警察手势信号.rar，分类：Archive，大小：4620883 字节
+[2026-12-23 20:48:04.622] [DEBUG] 新增文件：I:\视频\汽车驾驶\汽车类题库正文.doc，分类：Document，大小：42646528 字节
+[2026-12-23 20:48:05.125] [DEBUG] 新增文件：I:\视频\汽车驾驶\科目二技巧.avi，分类：Video，大小：89103250 字节
+[2026-12-23 20:48:05.195] [DEBUG] 新增文件：I:\视频\杂项\[为人处世有诀窍].王珍.扫描版.pdf，分类：Document，大小：8269686 字节
+[2026-12-23 20:48:05.238] [DEBUG] 新增文件：I:\视频\杂项\为了谁.mp3，分类：Audio，大小：6671440 字节
+[2026-12-23 20:48:05.256] [DEBUG] 新增文件：I:\视频\杂项\耶鲁大学开放课程：金融市场.doc，分类：Document，大小：751505 字节
+[2026-12-23 20:48:05.454] [DEBUG] 新增文件：I:\视频\杂项\街霸之春丽传奇\[Comic][街霸之春丽传奇][Street.Fighter.Legends.Chun-Li][Capcom][CN].Vol.01.-.HiH.rar，分类：Archive，大小：28884354 字节
+[2026-12-23 20:48:05.605] [DEBUG] 新增文件：I:\视频\杂项\街霸之春丽传奇\[Comic][街霸之春丽传奇][Street.Fighter.Legends.Chun-Li][Capcom][CN].Vol.02.-.HiH.rar，分类：Archive，大小：22800248 字节
+[2026-12-23 20:48:05.780] [DEBUG] 新增文件：I:\视频\杂项\BBC《美丽中国》Mp3\Wild China 1.mp3，分类：Audio，大小：28274165 字节
+[2026-12-23 20:48:05.780] [DEBUG] 新增文件：I:\视频\时光旅行\Discovery.Lost.in.Time.avi，分类：Video，大小：733411328 字节
+[2026-12-23 20:48:05.780] [DEBUG] 跳过未配置类别的文件（累计 200 个）：I:\视频\时光旅行\Discovery.Lost.in.Time.idx
+[2026-12-23 20:48:05.780] [INFO] 扫描进度 550/377927：I:\视频\时光旅行\Discovery.Lost.in.Time.sub
+[2026-12-23 20:48:05.780] [DEBUG] 新增文件：I:\视频\旅行到宇宙边缘\旅行到宇宙边缘720p.mkv，分类：Video，大小：4762748592 字节
+[2026-12-23 20:48:05.795] [DEBUG] 新增文件：I:\视频\新世纪医学\ff01.jpg，分类：Image，大小：84094 字节
+[2026-12-23 20:48:05.828] [DEBUG] 新增文件：I:\视频\新世纪医学\ff02.jpg，分类：Image，大小：148148 字节
+[2026-12-23 20:48:05.832] [DEBUG] 新增文件：I:\视频\新世纪医学\ff03.jpg，分类：Image，大小：58572 字节
+[2026-12-23 20:48:05.837] [DEBUG] 新增文件：I:\视频\新世纪医学\ff04.jpg，分类：Image，大小：105071 字节
+[2026-12-23 20:48:05.841] [DEBUG] 新增文件：I:\视频\新世纪医学\ff05.jpg，分类：Image，大小：120341 字节
+[2026-12-23 20:48:05.846] [DEBUG] 新增文件：I:\视频\新世纪医学\ff06.jpg，分类：Image，大小：114195 字节
+[2026-12-23 20:48:05.875] [DEBUG] 新增文件：I:\视频\新世纪医学\新世纪医学5 - 整形革命\19974.jpg，分类：Image，大小：27907 字节
+[2026-12-23 20:48:05.876] [DEBUG] 新增文件：I:\视频\新世纪医学\新世纪医学5 - 整形革命\nmv-bp.avi，分类：Video，大小：733222912 字节
+[2026-12-23 20:48:05.882] [DEBUG] 新增文件：I:\视频\新世纪医学\新世纪医学4 - 人体透视\19973.jpg，分类：Image，大小：35881 字节
+[2026-12-23 20:48:05.882] [DEBUG] 新增文件：I:\视频\新世纪医学\新世纪医学4 - 人体透视\nmv-tiw.avi，分类：Video，大小：733233152 字节
+[2026-12-23 20:48:05.897] [DEBUG] 新增文件：I:\视频\文明 2018\文明.2018.第一集.创世的第二个瞬间.Civilisations.2018.1of9.Second.Moment.of.Creation.中英字幕.HDTV.AAC.720p.x264-人人影视.mp4，分类：Video，大小：677538791 字节
+[2026-12-23 20:48:05.897] [DEBUG] 新增文件：I:\视频\文明 2018\文明.2018.第三集.画卷天堂.Civilisations.2018.3of9.Picturing.Paradise.中英字幕.HDTV.AAC.720p.x264-人人影视.mp4，分类：Video，大小：671434219 字节
+[2026-12-23 20:48:05.897] [DEBUG] 新增文件：I:\视频\文明 2018\文明.2018.第二集.自视如何.Civilisations.2018.2of9.How.Do.We.Look.中英字幕.HDTV.AAC.720p.x264-人人影视.mp4，分类：Video，大小：672084647 字节
+[2026-12-23 20:48:06.178] [DEBUG] 新增文件：I:\视频\教育\[oCourse][中英][480p][forPC&amp;PSP][经典力学第一讲辅助媒体]十的力量.mp4，分类：Video，大小：47681897 字节
+[2026-12-23 20:48:06.883] [DEBUG] 新增文件：I:\视频\教育\[oCourse][中英][经典力学][MIT][Lewin][640x480forPC&PSP]Lec01_单位、不确定度和量纲分析.mp4，分类：Video，大小：147665762 字节
+[2026-12-23 20:48:07.061] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.01.mp3，分类：Audio，大小：25130214 字节
+[2026-12-23 20:48:07.061] [INFO] 扫描进度 575/377927：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.02.mp3
+[2026-12-23 20:48:07.215] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.02.mp3，分类：Audio，大小：23925656 字节
+[2026-12-23 20:48:07.385] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.03.mp3，分类：Audio，大小：23675298 字节
+[2026-12-23 20:48:07.532] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.04.mp3，分类：Audio，大小：23995873 字节
+[2026-12-23 20:48:07.694] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.05.mp3，分类：Audio，大小：23782713 字节
+[2026-12-23 20:48:07.837] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.06.mp3，分类：Audio，大小：24979331 字节
+[2026-12-23 20:48:07.990] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.07.mp3，分类：Audio，大小：23805283 字节
+[2026-12-23 20:48:08.141] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.08.mp3，分类：Audio，大小：24063164 字节
+[2026-12-23 20:48:08.298] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.09.mp3，分类：Audio，大小：23647713 字节
+[2026-12-23 20:48:08.298] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.10.mp3，分类：Audio，大小：0 字节
+[2026-12-23 20:48:08.298] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.11.mp3，分类：Audio，大小：0 字节
+[2026-12-23 20:48:08.298] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.12.mp3，分类：Audio，大小：0 字节
+[2026-12-23 20:48:08.298] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.13.mp3，分类：Audio，大小：0 字节
+[2026-12-23 20:48:08.453] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.14.mp3，分类：Audio，大小：24051043 字节
+[2026-12-23 20:48:08.608] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.15.mp3，分类：Audio，大小：24095765 字节
+[2026-12-23 20:48:08.772] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.16.mp3，分类：Audio，大小：25371376 字节
+[2026-12-23 20:48:08.922] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.17.mp3，分类：Audio，大小：23757636 字节
+[2026-12-23 20:48:09.088] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.18.mp3，分类：Audio，大小：23972049 字节
+[2026-12-23 20:48:09.089] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.19.mp3，分类：Audio，大小：0 字节
+[2026-12-23 20:48:09.235] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.20.mp3，分类：Audio，大小：24060238 字节
+[2026-12-23 20:48:09.235] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.21.mp3，分类：Audio，大小：0 字节
+[2026-12-23 20:48:09.386] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.22.mp3，分类：Audio，大小：23834958 字节
+[2026-12-23 20:48:09.387] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.23.mp3，分类：Audio，大小：0 字节
+[2026-12-23 20:48:09.387] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.24.mp3，分类：Audio，大小：0 字节
+[2026-12-23 20:48:09.540] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.25.mp3，分类：Audio，大小：24080300 字节
+[2026-12-23 20:48:09.684] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.26.mp3，分类：Audio，大小：25128124 字节
+[2026-12-23 20:48:09.684] [INFO] 扫描进度 600/377927：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.27.mp3
+[2026-12-23 20:48:09.830] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.27.mp3，分类：Audio，大小：23986260 字节
+[2026-12-23 20:48:09.978] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.28.mp3，分类：Audio，大小：23919386 字节
+[2026-12-23 20:48:10.125] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.29.mp3，分类：Audio，大小：24043102 字节
+[2026-12-23 20:48:10.264] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.30.mp3，分类：Audio，大小：23921894 字节
+[2026-12-23 20:48:10.408] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.31.mp3，分类：Audio，大小：25398126 字节
+[2026-12-23 20:48:10.552] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.32.mp3，分类：Audio，大小：23962436 字节
+[2026-12-23 20:48:10.721] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.33.mp3，分类：Audio，大小：23962854 字节
+[2026-12-23 20:48:10.873] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.34.mp3，分类：Audio，大小：24086988 字节
+[2026-12-23 20:48:11.025] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.35.mp3，分类：Audio，大小：24020114 字节
+[2026-12-23 20:48:11.187] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.36.mp3，分类：Audio，大小：25322475 字节
+[2026-12-23 20:48:11.333] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.37.mp3，分类：Audio，大小：23967451 字节
+[2026-12-23 20:48:11.496] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.38.mp3，分类：Audio，大小：23792327 字节
+[2026-12-23 20:48:11.640] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.39.mp3，分类：Audio，大小：23785639 字节
+[2026-12-23 20:48:11.792] [DEBUG] 新增文件：I:\视频\教育\货币战争2.金权天下\货币战争2.金权天下.40.mp3，分类：Audio，大小：24342779 字节
+[2026-12-23 20:48:11.803] [DEBUG] 新增文件：I:\视频\教育\羽毛球教学\肖杰羽毛球教学-技术讲解-国语A.jpg，分类：Image，大小：2082 字节
+[2026-12-23 20:48:11.824] [DEBUG] 新增文件：I:\视频\教育\羽毛球教学\肖杰羽毛球教学-技术讲解-国语B.jpg，分类：Image，大小：2206 字节
+[2026-12-23 20:48:14.122] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\01-36.打包文件.rar，分类：Archive，大小：457610382 字节
+[2026-12-23 20:48:14.204] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\01-概述.mp3，分类：Audio，大小：12760712 字节
+[2026-12-23 20:48:14.314] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\02-概述.第一章.青铜时代的中国人(先秦)1～2节.mp3，分类：Audio，大小：14300056 字节
+[2026-12-23 20:48:14.400] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\03-第一章.青铜时代的中国人(先秦)2～3节.mp3，分类：Audio，大小：13973629 字节
+[2026-12-23 20:48:14.489] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\04-第一章.青铜时代的中国人(先秦)3～5节.mp3，分类：Audio，大小：14074358 字节
+[2026-12-23 20:48:14.581] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\05-第一章.青铜时代的中国人(先秦)5节.mp3，分类：Audio，大小：13987840 字节
+[2026-12-23 20:48:14.581] [INFO] 扫描进度 625/377927：I:\视频\教育\历史是个什么玩意\06-第一章.青铜时代的中国人(先秦)6～8节.mp3
+[2026-12-23 20:48:14.674] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\06-第一章.青铜时代的中国人(先秦)6～8节.mp3，分类：Audio，大小：14354390 字节
+[2026-12-23 20:48:14.742] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\07-第一章.青铜时代的中国人(先秦)8节.mp3，分类：Audio，大小：10436023 字节
+[2026-12-23 20:48:14.828] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\08-第一章.青铜时代的中国人(先秦)8节.mp3，分类：Audio，大小：13688999 字节
+[2026-12-23 20:48:14.922] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\09-第一章.青铜时代的中国人(先秦)9节.mp3，分类：Audio，大小：14397440 字节
+[2026-12-23 20:48:15.016] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\10-第一章.青铜时代的中国人(先秦)9节.mp3，分类：Audio，大小：14392842 字节
+[2026-12-23 20:48:15.099] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\11-第二章.江山一统不是梦(秦汉)1～2节.mp3，分类：Audio，大小：12885682 字节
+[2026-12-23 20:48:15.193] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\12-第二章.江山一统不是梦(秦汉)2～3节.mp3，分类：Audio，大小：14333492 字节
+[2026-12-23 20:48:15.285] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\13-第二章.江山一统不是梦(秦汉)3～4节.mp3，分类：Audio，大小：14384901 字节
+[2026-12-23 20:48:15.370] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\14-第二章.江山一统不是梦(秦汉)4节.mp3，分类：Audio，大小：13095079 字节
+[2026-12-23 20:48:15.415] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\15-第二章.江山一统不是梦(秦汉)4节.mp3，分类：Audio，大小：6330410 字节
+[2026-12-23 20:48:15.504] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\16-第二章.江山一统不是梦(秦汉)5节.mp3，分类：Audio，大小：14292114 字节
+[2026-12-23 20:48:15.594] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\17-第二章.江山一统不是梦(秦汉)5节.mp3，分类：Audio，大小：14349793 字节
+[2026-12-23 20:48:15.684] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\18-第二章.江山一统不是梦(秦汉)5节.mp3，分类：Audio，大小：13648875 字节
+[2026-12-23 20:48:15.768] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\19-第二章.江山一统不是梦(秦汉)5节.mp3，分类：Audio，大小：13001038 字节
+[2026-12-23 20:48:15.863] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\20-第二章.江山一统不是梦(秦汉)5～6节.mp3，分类：Audio，大小：14396186 字节
+[2026-12-23 20:48:15.956] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\21-第二章.江山一统不是梦(秦汉)6节.mp3，分类：Audio，大小：14330567 字节
+[2026-12-23 20:48:16.047] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\22-第二章.江山一统不是梦(秦汉)6节.mp3，分类：Audio，大小：14194312 字节
+[2026-12-23 20:48:16.130] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\23-第三章.三足鼎立.南北对峙5节.mp3，分类：Audio，大小：12551314 字节
+[2026-12-23 20:48:16.240] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\24-第三章.三足鼎立.南北对峙5～7节.mp3，分类：Audio，大小：16012016 字节
+[2026-12-23 20:48:16.330] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\25-第三章.三足鼎立.南北对峙7节.mp3，分类：Audio，大小：13682312 字节
+[2026-12-23 20:48:16.419] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\26-第四章.忆昔开元全盛日(隋唐)1～2节.mp3，分类：Audio，大小：14173832 字节
+[2026-12-23 20:48:16.507] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\27-第四章.忆昔开元全盛日(隋唐)2～4节.mp3，分类：Audio，大小：14008738 字节
+[2026-12-23 20:48:16.585] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\28-第四章.忆昔开元全盛日(隋唐)4节.mp3，分类：Audio，大小：11936914 字节
+[2026-12-23 20:48:16.701] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\29-第四章.忆昔开元全盛日(隋唐)4～5节.mp3，分类：Audio，大小：14211866 字节
+[2026-12-23 20:48:16.796] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\30-第四章.忆昔开元全盛日(隋唐)5节.mp3，分类：Audio，大小：14389499 字节
+[2026-12-23 20:48:16.796] [INFO] 扫描进度 650/377927：I:\视频\教育\历史是个什么玩意\31-第四章.忆昔开元全盛日(隋唐)5节.mp3
+[2026-12-23 20:48:16.885] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\31-第四章.忆昔开元全盛日(隋唐)5节.mp3，分类：Audio，大小：14112810 字节
+[2026-12-23 20:48:16.979] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\32-第四章.忆昔开元全盛日(隋唐)6节.mp3，分类：Audio，大小：14236108 字节
+[2026-12-23 20:48:17.068] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\33-第四章.忆昔开元全盛日(隋唐)6节.mp3，分类：Audio，大小：13936849 字节
+[2026-12-23 20:48:17.163] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\34-第四章.忆昔开元全盛日(隋唐)6节.mp3，分类：Audio，大小：13885440 字节
+[2026-12-23 20:48:17.260] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\35-第四章.忆昔开元全盛日(隋唐)7节.mp3，分类：Audio，大小：13791399 字节
+[2026-12-23 20:48:17.320] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\36-第四章.忆昔开元全盛日(隋唐)7节.mp3，分类：Audio，大小：8279353 字节
+[2026-12-23 20:48:17.423] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\37-第四章.忆昔开元全盛日(隋唐)7节.mp3，分类：Audio，大小：14621466 字节
+[2026-12-23 20:48:17.551] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\38-第四章.忆昔开元全盛日(隋唐)7节.mp3，分类：Audio，大小：16870752 字节
+[2026-12-23 20:48:17.655] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\39-第四章.忆昔开元全盛日(隋唐)7节.mp3，分类：Audio，大小：15324056 字节
+[2026-12-23 20:48:17.741] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\40-第四章.忆昔开元全盛日(隋唐)7节.mp3，分类：Audio，大小：13685656 字节
+[2026-12-23 20:48:17.830] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\41-第四章.忆昔开元全盛日(隋唐)7节.mp3，分类：Audio，大小：13826090 字节
+[2026-12-23 20:48:17.901] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\42-第四章.忆昔开元全盛日(隋唐)8节.mp3，分类：Audio，大小：10887419 字节
+[2026-12-23 20:48:17.966] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\43-第四章.忆昔开元全盛日(隋唐)8节.mp3，分类：Audio，大小：10640823 字节
+[2026-12-23 20:48:18.097] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\44-第五章.你唱“霸”来我登场(宋元)12节.mp3，分类：Audio，大小：19357722 字节
+[2026-12-23 20:48:18.205] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\45-第五章.你唱“霸”来我登场(宋元)3节.mp3，分类：Audio，大小：17769059 字节
+[2026-12-23 20:48:18.329] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\46-第五章.你唱“霸”来我登场(宋元)3节.mp3，分类：Audio，大小：17185170 字节
+[2026-12-23 20:48:18.441] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\47-第五章.你唱“霸”来我登场(宋元)45节.mp3，分类：Audio，大小：20152263 字节
+[2026-12-23 20:48:18.560] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\48-第五章.你唱“霸”来我登场(宋元)6节.mp3，分类：Audio，大小：19773174 字节
+[2026-12-23 20:48:18.659] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\49-第五章.你唱“霸”来我登场(宋元)7节.mp3，分类：Audio，大小：17406689 字节
+[2026-12-23 20:48:18.759] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\55-第五章.你唱“霸”来我登场(宋元)12节.mp3，分类：Audio，大小：14172995 字节
+[2026-12-23 20:48:18.759] [INFO] 扫描进度 675/377927：I:\视频\教育\历史是个什么玩意\56-第五章.你唱“霸”来我登场(宋元)12节.mp3
+[2026-12-23 20:48:18.878] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\56-第五章.你唱“霸”来我登场(宋元)12节.mp3，分类：Audio，大小：14172512 字节
+[2026-12-23 20:48:18.995] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\57-第五章.你唱“霸”来我登场(宋元)13节.mp3，分类：Audio，大小：17642508 字节
+[2026-12-23 20:48:19.096] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\58-第五章.你唱“霸”来我登场(宋元)13节.mp3，分类：Audio，大小：14297580 字节
+[2026-12-23 20:48:19.108] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\历史是个什么玩意儿1-袁腾飞说中国历史.上-0-目录.pdf，分类：Document，大小：100782 字节
+[2026-12-23 20:48:19.118] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\历史是个什么玩意儿1-袁腾飞说中国历史.上-1-自序.pdf，分类：Document，大小：47059 字节
+[2026-12-23 20:48:19.129] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\历史是个什么玩意儿1-袁腾飞说中国历史.上-10-第七章(最后一章)(下)宋体.pdf，分类：Document，大小：369399 字节
+[2026-12-23 20:48:19.144] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\历史是个什么玩意儿1-袁腾飞说中国历史.上-2-第一章.pdf，分类：Document，大小：160246 字节
+[2026-12-23 20:48:19.156] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\历史是个什么玩意儿1-袁腾飞说中国历史.上-3-第二章(上).pdf，分类：Document，大小：110793 字节
+[2026-12-23 20:48:19.166] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\历史是个什么玩意儿1-袁腾飞说中国历史.上-4-第二章(下).pdf，分类：Document，大小：115140 字节
+[2026-12-23 20:48:19.175] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\历史是个什么玩意儿1-袁腾飞说中国历史.上-5-第三章.pdf，分类：Document，大小：135013 字节
+[2026-12-23 20:48:19.189] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\历史是个什么玩意儿1-袁腾飞说中国历史.上-6-第四章.pdf，分类：Document，大小：240000 字节
+[2026-12-23 20:48:19.199] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\历史是个什么玩意儿1-袁腾飞说中国历史.上-7-第五章.pdf，分类：Document，大小：241131 字节
+[2026-12-23 20:48:19.213] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\历史是个什么玩意儿1-袁腾飞说中国历史.上-8-第六章.pdf，分类：Document，大小：133721 字节
+[2026-12-23 20:48:19.223] [DEBUG] 新增文件：I:\视频\教育\历史是个什么玩意\历史是个什么玩意儿1-袁腾飞说中国历史.上-9-第七章(最后一章)(上)宋体.pdf，分类：Document，大小：353214 字节
+[2026-12-23 20:48:19.239] [DEBUG] 新增文件：I:\视频\教育\中国古代史\第一章-第六章.mp3，分类：Audio，大小：961419288 字节
+[2026-12-23 20:48:20.461] [DEBUG] 新增文件：I:\视频\教育\中国古代史\第一章.青铜时代的中国人(先秦部分上).wmv，分类：Video，大小：250688614 字节
+[2026-12-23 20:48:21.877] [DEBUG] 新增文件：I:\视频\教育\中国古代史\第三章.三足鼎立，南北对峙(秦汉部分下，魏晋南北朝部分上).wmv，分类：Video，大小：280685943 字节
+[2026-12-23 20:48:23.185] [DEBUG] 新增文件：I:\视频\教育\中国古代史\第二章.江山一统不是梦(先秦部分下，秦汉部分上).wmv，分类：Video，大小：263126698 字节
+[2026-12-23 20:48:23.763] [DEBUG] 新增文件：I:\视频\教育\中国古代史\第五章.忆昔开元全盛日(隋唐部分一).wmv，分类：Video，大小：102551943 字节
+[2026-12-23 20:48:25.074] [DEBUG] 新增文件：I:\视频\教育\中国古代史\第六章.忆昔开元全盛日(隋唐部分二).wmv，分类：Video，大小：272397010 字节
+[2026-12-23 20:48:25.452] [DEBUG] 新增文件：I:\视频\教育\中国古代史\第四章.三足鼎立，南北对峙(魏晋南北朝部分下).wmv，分类：Video，大小：75221573 字节
+[2026-12-23 20:48:25.452] [INFO] 扫描进度 700/377927：I:\视频\教育\Ubuntu9 Linux\18_基本命令篇_压缩包管理.swf
+[2026-12-23 20:48:25.584] [DEBUG] 新增文件：I:\视频\教育\Ubuntu9 Linux\22_应用篇_MACLeopard桌面.mp4，分类：Video，大小：19249981 字节
+[2026-12-23 20:48:25.586] [DEBUG] 新增文件：I:\视频\探索频道\[探索频道.外星球异形探索].Discovery.Channel.Alien.Planet.2010.720p.HDTV.x264.AC3.DHD.mkv，分类：Video，大小：2306999343 字节
+[2026-12-23 20:48:25.586] [DEBUG] 新增文件：I:\视频\探索频道\[探索频道.大世界.第二季].MegaWorld.2x07.Canada.HDTV.XviD-STF.avi，分类：Video，大小：671176704 字节
+[2026-12-23 20:48:25.590] [DEBUG] 新增文件：I:\视频\探索频道\[探索频道.宇宙的形成.第一季].How.the.Universe.Works.S01E02.Black.Holes.720p.HDTV.x264-DHD.mkv，分类：Video，大小：1173773247 字节
+[2026-12-23 20:48:27.397] [DEBUG] 新增文件：I:\视频\探索频道\[探索频道：极限生存挑战.第一季].Beyond.Survival.With.Les.Stroud.1x09.The.Queros.-.Descendants.Of.The.Incan.High.Priests.HDTV.XviD-MOMENTUM.avi，分类：Video，大小：366621922 字节
+[2026-12-23 20:48:29.197] [DEBUG] 新增文件：I:\视频\探索频道\[探索频道：极限生存挑战.第一季].Beyond.Survival.With.Les.Stroud.S01E01.Sri.Lanka.HDTV.XviD-GNARLY.avi，分类：Video，大小：366723450 字节
+[2026-12-23 20:48:31.020] [DEBUG] 新增文件：I:\视频\探索频道\[探索频道：极限生存挑战.第一季].Beyond.Survival.With.Les.Stroud.S01E03.San.Bushmen.HDTV.XviD-MOMENTUM.avi，分类：Video，大小：366697398 字节
+[2026-12-23 20:48:31.020] [INFO] 扫描进度 725/377927：I:\视频\探索频道\[探索频道：极限生存挑战.第一季].Beyond.Survival.With.Les.Stroud.S01E04.Papua.New.Guinea.HDTV.XviD-MOMENTUM.avi
+[2026-12-23 20:48:32.780] [DEBUG] 新增文件：I:\视频\探索频道\[探索频道：极限生存挑战.第一季].Beyond.Survival.With.Les.Stroud.S01E04.Papua.New.Guinea.HDTV.XviD-MOMENTUM.avi，分类：Video，大小：366960442 字节
+[2026-12-23 20:48:34.602] [DEBUG] 新增文件：I:\视频\探索频道\[探索频道：极限生存挑战.第一季].Beyond.Survival.With.Les.Stroud.S01E05.Madagascar.HDTV.XviD-MOMENTUM.avi，分类：Video，大小：366708894 字节
+[2026-12-23 20:48:36.382] [DEBUG] 新增文件：I:\视频\探索频道\[探索频道：极限生存挑战.第一季].Beyond.Survival.With.Les.Stroud.S01E06.The.Arctic.HDTV.XviD-MOMENTUM.avi，分类：Video，大小：366363702 字节
+[2026-12-23 20:48:38.185] [DEBUG] 新增文件：I:\视频\探索频道\[探索频道：极限生存挑战.第一季].Beyond.Survival.With.Les.Stroud.S01E07.The.Huacharia.HDTV.XviD-MOMENTUM.avi，分类：Video，大小：366871872 字节
+[2026-12-23 20:48:40.056] [DEBUG] 新增文件：I:\视频\探索频道\[探索频道：男人,女人,荒野.第一季].Man.Woman.Wild.S01E04.Tasmania.2011-HDTV.XviD-OMiCRON.avi，分类：Video，大小：365647872 字节
+[2026-12-23 20:48:40.484] [DEBUG] 新增文件：I:\视频\培训\艾莫先生成功演讲\成功交际密决1.wmv，分类：Video，大小：83322747 字节
+[2026-12-23 20:48:40.904] [DEBUG] 新增文件：I:\视频\培训\艾莫先生成功演讲\成功交际密决2.wmv，分类：Video，大小：80673997 字节
+[2026-12-23 20:48:41.334] [DEBUG] 新增文件：I:\视频\培训\艾莫先生成功演讲\成功推销密决1.wmv，分类：Video，大小：85360789 字节
+[2026-12-23 20:48:41.712] [DEBUG] 新增文件：I:\视频\培训\艾莫先生成功演讲\成功推销密决2.wmv，分类：Video，大小：73292305 字节
+[2026-12-23 20:48:42.039] [DEBUG] 新增文件：I:\视频\培训\艾莫先生成功演讲\成功演讲密决1.wmv，分类：Video，大小：62526887 字节
+[2026-12-23 20:48:42.479] [DEBUG] 新增文件：I:\视频\培训\艾莫先生成功演讲\成功演讲密决2.wmv，分类：Video，大小：87530211 字节
+[2026-12-23 20:48:42.975] [DEBUG] 新增文件：I:\视频\培训\艾莫先生成功演讲\成功激励故事1.wmv，分类：Video，大小：90771907 字节
+[2026-12-23 20:48:43.433] [DEBUG] 新增文件：I:\视频\培训\艾莫先生成功演讲\成功激励故事2.wmv，分类：Video，大小：91705713 字节
+[2026-12-23 20:48:43.433] [INFO] 扫描进度 750/377927：I:\视频\培训\教你学游泳\[教你学游泳（01—06集）-总6集].5学蝶泳.rm
+[2026-12-23 20:48:43.468] [DEBUG] 新增文件：I:\视频\培训\教你学游泳\教你学游泳.pdf，分类：Document，大小：1971420 字节
+[2026-12-23 20:48:43.468] [INFO] 扫描进度 775/377927：I:\视频\培训\市场营销\市场营销1.rm
+[2026-12-23 20:48:43.468] [INFO] 扫描进度 800/377927：I:\视频\培训\商务礼仪\17.rm
+[2026-12-23 20:48:43.468] [DEBUG] 跳过未配置类别的文件（累计 300 个）：I:\视频\培训\商务礼仪\17.rm
+[2026-12-23 20:48:44.160] [DEBUG] 新增文件：I:\视频\培训\北风网培训\C#与.NET技术平台实战演练.rar，分类：Archive，大小：129597419 字节
+[2026-12-23 20:48:44.253] [DEBUG] 新增文件：I:\视频\培训\北风网培训\C#软件项目开发全程剖析.rar，分类：Archive，大小：13567032 字节
+[2026-12-23 20:48:45.095] [DEBUG] 新增文件：I:\视频\培训\北风网培训\C#高级编程第6版.pdf，分类：Document，大小：159924575 字节
+[2026-12-23 20:48:45.145] [DEBUG] 新增文件：I:\视频\培训\北风网培训\PDF-Tools_PortableSoft.rar，分类：Archive，大小：4428637 字节
+[2026-12-23 20:48:45.384] [DEBUG] 新增文件：I:\视频\培训\北风网培训\PowerBuilder8_0数据库系统开发实例导航.rar，分类：Archive，大小：42811676 字节
+[2026-12-23 20:48:45.583] [DEBUG] 新增文件：I:\视频\培训\北风网培训\第一讲项目介绍.avi，分类：Video，大小：33970946 字节
+[2026-12-23 20:48:45.930] [DEBUG] 新增文件：I:\视频\培训\北风网培训\第二讲GUI的设计.avi，分类：Video，大小：64562846 字节
+[2026-12-23 20:48:46.114] [DEBUG] 新增文件：I:\视频\培训\北风网培训\家庭理财\北风网培训--综合案例--家庭理财（10）.avi，分类：Video，大小：30741504 字节
+[2026-12-23 20:48:46.389] [DEBUG] 新增文件：I:\视频\培训\北风网培训\家庭理财\北风网培训--综合案例--家庭理财（11）.avi，分类：Video，大小：51106420 字节
+[2026-12-23 20:48:46.627] [DEBUG] 新增文件：I:\视频\培训\北风网培训\家庭理财\北风网培训--综合案例--家庭理财（9）.avi，分类：Video，大小：37579776 字节
+[2026-12-23 20:48:46.826] [DEBUG] 新增文件：I:\视频\培训\北风网培训\家庭理财\第五十一讲--综合案例--家庭理财（1）.avi，分类：Video，大小：33701376 字节
+[2026-12-23 20:48:47.118] [DEBUG] 新增文件：I:\视频\培训\北风网培训\家庭理财\第五十七讲--综合案例--家庭理财（7）.avi，分类：Video，大小：53554850 字节
+[2026-12-23 20:48:47.358] [DEBUG] 新增文件：I:\视频\培训\北风网培训\家庭理财\第五十三讲--综合案例--家庭理财（3）.avi，分类：Video，大小：49391306 字节
+[2026-12-23 20:48:47.640] [DEBUG] 新增文件：I:\视频\培训\北风网培训\家庭理财\第五十二讲--综合案例--家庭理财（2）.avi，分类：Video，大小：53472698 字节
+[2026-12-23 20:48:47.916] [DEBUG] 新增文件：I:\视频\培训\北风网培训\家庭理财\第五十五讲--综合案例--家庭理财（5）.avi，分类：Video，大小：48419328 字节
+[2026-12-23 20:48:48.153] [DEBUG] 新增文件：I:\视频\培训\北风网培训\家庭理财\第五十八讲--综合案例--家庭理财（8）.avi，分类：Video，大小：41195008 字节
+[2026-12-23 20:48:48.518] [DEBUG] 新增文件：I:\视频\培训\北风网培训\家庭理财\第五十六讲--综合案例--家庭理财（6）.avi，分类：Video，大小：66427136 字节
+[2026-12-23 20:48:48.744] [DEBUG] 新增文件：I:\视频\培训\北风网培训\家庭理财\第五十四讲--综合案例--家庭理财（4）.avi，分类：Video，大小：42436608 字节
+[2026-12-23 20:48:48.744] [INFO] 扫描进度 825/377927：I:\视频\培训\出色主管\chusezhuguan02.rm
+[2026-12-23 20:48:48.744] [INFO] 扫描进度 850/377927：I:\视频\培训\余士维中国人寿讲座视频\AVSEQ8-2.rm
+[2026-12-23 20:48:48.744] [INFO] 扫描进度 875/377927：I:\视频\培训\企业管理\Professinal Selling\ProfessinalSelling 2.rmvb
+[2026-12-23 20:48:48.754] [DEBUG] 新增文件：I:\视频\地球起源\历史频道.地球起源.冰岛.How.the.Earth.Was.Made.S01E11.Iceland.Chi_Eng.HR-HDTV.AC3.1024X576.x264-YYeTs人人影视.mkv，分类：Video，大小：567408699 字节
+[2026-12-23 20:48:48.754] [DEBUG] 新增文件：I:\视频\地球起源\历史频道.地球起源.喀拉喀托火山.History.How.the.Earth.Was.Made.S01E03.Krakatoa.Chi_Eng.HR-HDTV.AC3.1024X576.x264-YYeTs人人影视.mkv，分类：Video，大小：557023399 字节
+[2026-12-23 20:48:48.762] [DEBUG] 新增文件：I:\视频\地球起源\历史频道.地球起源.圣安德鲁斯断层.How.the.Earth.Was.Made.S01E01.San.Andreas.Fault.Chi_Eng.HR-HDTV.AC3.1024X576.x264-YYeTs人人影视.mkv，分类：Video，大小：567717309 字节
+[2026-12-23 20:48:48.762] [DEBUG] 新增文件：I:\视频\地球起源\历史频道.地球起源.地球最深处.How.the.Earth.Was.Made.S01E02.Deepest.Place.on.Earth.Chi_Eng.HR-HDTV.AC3.1024X576.x264-YYeTs人人影视.mkv，分类：Video，大小：567934204 字节
+[2026-12-23 20:48:48.762] [DEBUG] 新增文件：I:\视频\地球起源\历史频道.地球起源.夏威夷.How.the.Earth.Was.Made.S01E12.Hawaii.Chi_Eng.HR-HDTV.AC3.1024X576.x264-YYeTs人人影视.mkv，分类：Video，大小：567456176 字节
+[2026-12-23 20:48:48.762] [DEBUG] 新增文件：I:\视频\地球起源\历史频道.地球起源.尼斯湖.How.the.Earth.Was.Made.S01E04.Loch.Ness.Chi_Eng.HR-HDTV.AC3.1024X576.x264-YYeTs人人影视.mkv，分类：Video，大小：567082666 字节
+[2026-12-23 20:48:48.762] [INFO] 扫描进度 900/377927：I:\视频\地球起源\历史频道.地球起源.科罗拉多大峡谷.How.the.Earth.Was.Made.S02E01.Grand.Canyon.Chi_Eng.HR-HDTV.AC3.1024X576.x264-YYeTs人人影视.mkv
+[2026-12-23 20:48:48.762] [DEBUG] 新增文件：I:\视频\地球起源\历史频道.地球起源.科罗拉多大峡谷.How.the.Earth.Was.Made.S02E01.Grand.Canyon.Chi_Eng.HR-HDTV.AC3.1024X576.x264-YYeTs人人影视.mkv，分类：Video，大小：556769885 字节
+[2026-12-23 20:48:48.762] [DEBUG] 新增文件：I:\视频\地球起源\历史频道.地球起源.维苏威火山.How.the.Earth.Was.Made.S02E02.Vesuvius.Chi_Eng.HR-HDTV.AC3.1024X576.x264-YYeTs人人影视.mkv，分类：Video，大小：556332119 字节
+[2026-12-23 20:48:48.762] [DEBUG] 新增文件：I:\视频\地图上未标出的地域\地图上未标出的地域.No.Maps.For.These.Territories.1of2.DivX.AC3.avi，分类：Video，大小：734576640 字节
+[2026-12-23 20:48:48.762] [DEBUG] 新增文件：I:\视频\地图上未标出的地域\地图上未标出的地域.No.Maps.For.These.Territories.2of2.DivX.AC3.avi，分类：Video，大小：733521920 字节
+[2026-12-23 20:48:51.386] [DEBUG] 新增文件：I:\视频\国家地理\National.Geographic.Beyond.the.Movie.the.Lord.of.the.Rings.avi，分类：Video，大小：525039616 字节
+[2026-12-23 20:48:51.401] [DEBUG] 新增文件：I:\视频\国家地理\NG.巡航导弹.中文字幕.7z，分类：Archive，大小：65061 字节
+[2026-12-23 20:48:52.503] [DEBUG] 新增文件：I:\视频\国家地理\[2007.01.12]National.Geographic.Channel.-.戰爭機器：坦克車.[B953362F].avi，分类：Video，大小：221067264 字节
+[2026-12-23 20:48:54.266] [DEBUG] 新增文件：I:\视频\国家地理\[2008.11.02]National.Geographic.Channel.-.中國歷險記：入境隨俗.[7971F769].mp4，分类：Video，大小：362771783 字节
+[2026-12-23 20:48:55.130] [DEBUG] 新增文件：I:\视频\国家地理\[2008.11.03]National.Geographic.Channel.-.世界萬象：第十九集.[D783E46A].mp4，分类：Video，大小：176886709 字节
+[2026-12-23 20:48:56.887] [DEBUG] 新增文件：I:\视频\国家地理\[2008.11.03]National.Geographic.Channel.-.古斯特洛夫號的最後旅程.[ADDFBEC3].mp4，分类：Video，大小：362269817 字节
+[2026-12-23 20:48:58.635] [DEBUG] 新增文件：I:\视频\国家地理\[2008.11.03]National.Geographic.Channel.-.大河生命：長江.[92A5A744].mp4，分类：Video，大小：359822133 字节
+[2026-12-23 20:49:00.354] [DEBUG] 新增文件：I:\视频\国家地理\[2008.11.04]National.Geographic.Channel.-.九死一生：高速衝擊.[8AF04A15].mp4，分类：Video，大小：360233578 字节
+[2026-12-23 20:49:01.256] [DEBUG] 新增文件：I:\视频\国家地理\[2008.11.05]National.Geographic.Channel.-.世界萬象：第二十集.[29D0ECE5].mp4，分类：Video，大小：177898757 字节
+[2026-12-23 20:49:02.998] [DEBUG] 新增文件：I:\视频\国家地理\[2008.11.06]National.Geographic.Channel.-.超大建築狂想曲：尼米茲號航空母艦.[680B232A].mp4，分类：Video，大小：359752247 字节
+[2026-12-23 20:49:04.718] [DEBUG] 新增文件：I:\视频\国家地理\[2008.11.09]National.Geographic.Channel.-.中國歷險記：前進甘肅.[C91790FF].mp4，分类：Video，大小：361020470 字节
+[2026-12-23 20:49:06.477] [DEBUG] 新增文件：I:\视频\国家地理\[2008.11.09]National.Geographic.Channel.-.偉大工程巡禮：加州科學院.[1751623E].mp4，分类：Video，大小：362277612 字节
+[2026-12-23 20:49:08.217] [DEBUG] 新增文件：I:\视频\国家地理\[2008.11.09]National.Geographic.Channel.-.透視杜拜：奇蹟還是幻影？.[F36BB369].mp4，分类：Video，大小：359736489 字节
+[2026-12-23 20:49:09.939] [DEBUG] 新增文件：I:\视频\国家地理\[2008.11.10]National.Geographic.Channel.-.大河生命：亞馬遜河.[C96357C8].mp4，分类：Video，大小：359136346 字节
+[2026-12-23 20:49:10.798] [DEBUG] 新增文件：I:\视频\国家地理\[2008.11.10]National.Geographic.Channel.-.如果這樣…會怎樣：第六集.[5C462F63].mp4，分类：Video，大小：176880161 字节
+[2026-12-23 20:49:12.550] [DEBUG] 新增文件：I:\视频\国家地理\[2008.11.11]National.Geographic.Channel.-.九死一生：從天而降.[8F65E342].mp4，分类：Video，大小：362269723 字节
+[2026-12-23 20:49:13.414] [DEBUG] 新增文件：I:\视频\国家地理\[2008.11.11]National.Geographic.Channel.-.如果這樣…會怎樣：第七集.[148DFD31].mp4，分类：Video，大小：179467656 字节
+[2026-12-23 20:49:14.295] [DEBUG] 新增文件：I:\视频\国家地理\[2008.11.12]National.Geographic.Channel.-.如果這樣…會怎樣：第八集.[EA7C0054].mp4，分类：Video，大小：178224033 字节
+[2026-12-23 20:49:16.053] [DEBUG] 新增文件：I:\视频\国家地理\[2008.11.12]National.Geographic.Channel.-.歷史奇案二：霍華休斯之死.[59D8DDE2].mp4，分类：Video，大小：361699488 字节
+[2026-12-23 20:49:16.916] [DEBUG] 新增文件：I:\视频\国家地理\[2008.11.13]National.Geographic.Channel.-.如果這樣…會怎樣：第九集.[AD79BDBD].mp4，分类：Video，大小：179502933 字节
+[2026-12-23 20:49:16.916] [INFO] 扫描进度 925/377927：I:\视频\国家地理\[2008.11.14]National.Geographic.Channel.-.如果這樣…會怎樣：第十集.[977C3B82].mp4
+[2026-12-23 20:49:17.786] [DEBUG] 新增文件：I:\视频\国家地理\[2008.11.14]National.Geographic.Channel.-.如果這樣…會怎樣：第十集.[977C3B82].mp4，分类：Video，大小：178274356 字节
+[2026-12-23 20:49:19.541] [DEBUG] 新增文件：I:\视频\国家地理\[2008.11.14]National.Geographic.Channel.-.超大建築狂想曲：明石海峽大橋.[CDE496FB].mp4，分类：Video，大小：361001279 字节
+[2026-12-23 20:49:21.255] [DEBUG] 新增文件：I:\视频\国家地理\[2008.11.15]National.Geographic.Channel.-.守護大自然：土耳其.[37F51090].mp4，分类：Video，大小：358666279 字节
+[2026-12-23 20:49:23.010] [DEBUG] 新增文件：I:\视频\国家地理\[2008.11.16]National.Geographic.Channel.-.中國歷險記：北京大不同.[E203940A].mp4，分类：Video，大小：362519320 字节
+[2026-12-23 20:49:24.767] [DEBUG] 新增文件：I:\视频\国家地理\[2008.11.17]National.Geographic.Channel.-.大河生命：恆河.[FBA4E61E].mp4，分类：Video，大小：360897589 字节
+[2026-12-23 20:49:26.518] [DEBUG] 新增文件：I:\视频\国家地理\[2008.11.17]National.Geographic.Channel.-.颶風大對抗.[A10A0B77].mp4，分类：Video，大小：362168829 字节
+[2026-12-23 20:49:28.281] [DEBUG] 新增文件：I:\视频\国家地理\[2008.11.19]National.Geographic.Channel.-.歷史奇案二：登月之祕.[8444822A].mp4，分类：Video，大小：362847180 字节
+[2026-12-23 20:49:30.004] [DEBUG] 新增文件：I:\视频\国家地理\[2008.11.20]National.Geographic.Channel.-.極限維修大挑戰：挑戰工程船.[A3456B40].mp4，分类：Video，大小：361152204 字节
+[2026-12-23 20:49:31.753] [DEBUG] 新增文件：I:\视频\国家地理\[2008.11.20]National.Geographic.Channel.-.超大建築狂想曲：希斯洛機場.[D56ACE8A].mp4，分类：Video，大小：360783974 字节
+[2026-12-23 20:49:33.498] [DEBUG] 新增文件：I:\视频\国家地理\[2008.11.24]National.Geographic.Channel.-.大河生命：密西西比河.[BC1FD5CE].mp4，分类：Video，大小：361051995 字节
+[2026-12-23 20:49:35.228] [DEBUG] 新增文件：I:\视频\国家地理\[2008.11.25]National.Geographic.Channel.-.九死一生：超人力量.[8B6824E8].mp4，分类：Video，大小：361287064 字节
+[2026-12-23 20:49:36.993] [DEBUG] 新增文件：I:\视频\国家地理\[2008.11.27]National.Geographic.Channel.-.極限維修大挑戰：挑戰噴射機.[28947D7B].mp4，分类：Video，大小：361671026 字节
+[2026-12-23 20:49:38.718] [DEBUG] 新增文件：I:\视频\国家地理\[2008.11.27]National.Geographic.Channel.-.超大建築狂想曲：杜拜塔.[99EA9119].mp4，分类：Video，大小：360816066 字节
+[2026-12-23 20:49:40.540] [DEBUG] 新增文件：I:\视频\国家地理\[2008.11.29]National.Geographic.Channel.-.前進叢林：奇樹異獸.[098A1871].mp4，分类：Video，大小：359559367 字节
+[2026-12-23 20:49:42.296] [DEBUG] 新增文件：I:\视频\国家地理\[2008.11.30]National.Geographic.Channel.-.偵訊科學.[8BD96B14].mp4，分类：Video，大小：361933059 字节
+[2026-12-23 20:49:44.022] [DEBUG] 新增文件：I:\视频\国家地理\[2008.12.01]National.Geographic.Channel.-.大河生命：尼羅河.[A869AFDE].mp4，分类：Video，大小：361839297 字节
+[2026-12-23 20:49:45.553] [DEBUG] 新增文件：I:\视频\国家地理\[2008.12.02]National.Geographic.Channel.-.九死一生：奇蹟復活.[3A2DD2FD].mp4，分类：Video，大小：314221614 字节
+[2026-12-23 20:49:47.313] [DEBUG] 新增文件：I:\视频\国家地理\[2008.12.04]National.Geographic.Channel.-.極限維修大挑戰：挑戰核能電廠.[425FC94B].mp4，分类：Video，大小：362489983 字节
+[2026-12-23 20:49:48.174] [DEBUG] 新增文件：I:\视频\国家地理\[2008.12.05]National.Geographic.Channel.-.外賣旅行團：德里、印度、北印度.[41194297].mp4，分类：Video，大小：179519251 字节
+[2026-12-23 20:49:49.058] [DEBUG] 新增文件：I:\视频\国家地理\[2008.12.05]National.Geographic.Channel.-.外賣旅行團：義大利.[1BB1D2C0].mp4，分类：Video，大小：179497473 字节
+[2026-12-23 20:49:50.817] [DEBUG] 新增文件：I:\视频\国家地理\[2008.12.05]National.Geographic.Channel.-.科學新發現：遠古火山大噴發.[7FE855E0].mp4，分类：Video，大小：361786753 字节
+[2026-12-23 20:49:52.546] [DEBUG] 新增文件：I:\视频\国家地理\[2008.12.07]National.Geographic.Channel.-.偉大工程巡禮：北京綠建築.[B6CAAC5A].mp4，分类：Video，大小：362567455 字节
+[2026-12-23 20:49:54.306] [DEBUG] 新增文件：I:\视频\国家地理\[2008.12.07]National.Geographic.Channel.-.戰機風雲：神出鬼沒v2.[8EE6A892].mp4，分类：Video，大小：362808291 字节
+[2026-12-23 20:49:56.069] [DEBUG] 新增文件：I:\视频\国家地理\[2008.12.07]National.Geographic.Channel.-.沉沒的科芬特里號.[C12DC89E].mp4，分类：Video，大小：362771116 字节
+[2026-12-23 20:49:57.770] [DEBUG] 新增文件：I:\视频\国家地理\[2008.12.07]National.Geographic.Channel.-.遊歷札記：紐西蘭.[FE9A5E1B].mp4，分类：Video，大小：349941007 字节
+[2026-12-23 20:49:57.771] [INFO] 扫描进度 950/377927：I:\视频\国家地理\[2008.12.08]National.Geographic.Channel.-.大河生命：萊茵河.[1FCD06EF].mp4
+[2026-12-23 20:49:59.523] [DEBUG] 新增文件：I:\视频\国家地理\[2008.12.08]National.Geographic.Channel.-.大河生命：萊茵河.[1FCD06EF].mp4，分类：Video，大小：360798506 字节
+[2026-12-23 20:50:01.241] [DEBUG] 新增文件：I:\视频\国家地理\[2008.12.09]National.Geographic.Channel.-.九死一生：驚險活埋.[86B5D691].mp4，分类：Video，大小：360077483 字节
+[2026-12-23 20:50:03.003] [DEBUG] 新增文件：I:\视频\国家地理\[2008.12.11]National.Geographic.Channel.-.極限維修大挑戰：挑戰郵輪.[50509DD5].mp4，分类：Video，大小：362751538 字节
+[2026-12-23 20:50:04.895] [DEBUG] 新增文件：I:\视频\国家地理\[N.G.乳罩秘史.造個好Bra].Man-Made.The.Bra.2007.X264.mkv，分类：Video，大小：368592246 字节
+[2026-12-23 20:50:06.989] [DEBUG] 新增文件：I:\视频\国家地理\[NGM.2009年10月号]【红杉林大观】[NGFANS.COM][MP4][中文字幕].mp4，分类：Video，大小：432700807 字节
+[2026-12-23 20:50:09.101] [DEBUG] 新增文件：I:\视频\国家地理\[NGM.2009年12月号]【外星世界】[NGFANS.COM][中文字幕].mp4，分类：Video，大小：436641089 字节
+[2026-12-23 20:50:11.132] [DEBUG] 新增文件：I:\视频\国家地理\[NGM.2009年2月号]【达尔文两百周年纪念特辑：达尔文的演化远征】[NGFANS.COM][中文字幕].mp4，分类：Video，大小：420373372 字节
+[2026-12-23 20:50:13.169] [DEBUG] 新增文件：I:\视频\国家地理\[NGM.2009年6月号]【唐代宝船之谜】[NGFANS.COM][中文字幕].mp4，分类：Video，大小：420547195 字节
+[2026-12-23 20:50:15.226] [DEBUG] 新增文件：I:\视频\国家地理\[NGM.2010年3月号]【纳斯卡线大揭秘】[NGFANS.COM][中文字幕].mp4，分类：Video，大小：430799246 字节
+[2026-12-23 20:50:15.226] [DEBUG] 新增文件：I:\视频\国家地理\[国家地理.万里长城.神龙盘踞].National.Geographic.Great.Wall.Of.China.Protecting.The.Dragon.720p.HDTV.x264-DiCH.mkv，分类：Video，大小：1173572006 字节
+[2026-12-23 20:50:15.226] [DEBUG] 新增文件：I:\视频\国家地理\[国家地理.空中浩劫系列S08E01.曼彻斯特跑道灾难].National.Geographic.Air.Crash.Investigation.S08E01.Manchester.Runway.Disaster.720p.HDTV.x264-OBjECT.mkv，分类：Video，大小：1564111143 字节
+[2026-12-23 20:50:15.226] [DEBUG] 新增文件：I:\视频\国家地理\[国家地理.空中浩劫系列S08E02.飞行员与飞机]National.Geographic.Air.Crash.Investigation.S08E02.Pilot.Vs.Plane.720p.HDTV.x264-watbath.mkv，分类：Video，大小：1173661505 字节
+[2026-12-23 20:50:15.241] [DEBUG] 新增文件：I:\视频\国家地理\[国家地理]【航空母舰日志：第1集：全员集合】[NGFANS.COM][MP4][中文字幕].jpg，分类：Image，大小：2515 字节
+[2026-12-23 20:50:15.247] [DEBUG] 新增文件：I:\视频\国家地理\[国家地理]【航空母舰日志：第2集：控制混乱】[NGFANS.COM][MP4][中文字幕].jpg，分类：Image，大小：2455 字节
+[2026-12-23 20:50:15.251] [DEBUG] 新增文件：I:\视频\国家地理\[国家地理]【航空母舰日志：第3集：绝对机密】[NGFANS.COM][MP4][中文字幕].jpg，分类：Image，大小：2429 字节
+[2026-12-23 20:50:15.257] [DEBUG] 新增文件：I:\视频\国家地理\[国家地理]【航空母舰日志：第4集：尽其在我】[NGFANS.COM][MP4][中文字幕].jpg，分类：Image，大小：2545 字节
+[2026-12-23 20:50:15.262] [DEBUG] 新增文件：I:\视频\国家地理\[国家地理]【航空母舰日志：第5集：武力展现】[NGFANS.COM][MP4][中文字幕].jpg，分类：Image，大小：2543 字节
+[2026-12-23 20:50:15.267] [DEBUG] 新增文件：I:\视频\国家地理\[国家地理]【航空母舰日志：第6集：日复一日】[NGFANS.COM][MP4][中文字幕].jpg，分类：Image，大小：2579 字节
+[2026-12-23 20:50:15.273] [DEBUG] 新增文件：I:\视频\国家地理\[国家地理]【航空母舰日志：第7集：行礼如仪】[NGFANS.COM][MP4][中文字幕].jpg，分类：Image，大小：2475 字节
+[2026-12-23 20:50:17.066] [DEBUG] 新增文件：I:\视频\国家地理\[国家地理：超级星期四_拆解核子潜艇].Discovery.Megastructures.Soviet.Doomsday.Sub.TVRip.Xvid-Apollotv.avi，分类：Video，大小：366671608 字节
+[2026-12-23 20:50:18.709] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.21世纪鲨鱼.N.G.21st.century.shark.HDTV.MiniSD-TLF.mkv，分类：Video，大小：333058684 字节
+[2026-12-23 20:50:20.368] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.万里长城第一集.蒙古入侵.N.G.great.wall.of.china.ep01.mongol.invaders.HDTV.MiniSD-TLF.mkv，分类：Video，大小：335908111 字节
+[2026-12-23 20:50:22.556] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.万里长城第二集.神龙盘踞.N.G.great.wall.of.china.ep02.protecting.the.dragon.HDTV.MiniSD-TLF.mkv，分类：Video，大小：338922880 字节
+[2026-12-23 20:50:24.151] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.不守规矩的狮子.N.G.lions.behaving.badly.HDTV.MiniSD-TLF.mkv，分类：Video，大小：327694194 字节
+[2026-12-23 20:50:24.151] [INFO] 扫描进度 975/377927：I:\视频\国家地理\国家地理.与大猫一同生活.N.G.living.with.big.cats.HDTV.MiniSD-TLF.mkv
+[2026-12-23 20:50:26.259] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.与大猫一同生活.N.G.living.with.big.cats.HDTV.MiniSD-TLF.mkv，分类：Video，大小：328868826 字节
+[2026-12-23 20:50:28.355] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.世界尽头的光明.梦想守护者.N.G.light.at.the.edge.of.the.world.keepers.of.the.dream.HDTV.MiniSD-TLF.mkv，分类：Video，大小：331867397 字节
+[2026-12-23 20:50:30.402] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.世界尽头的光明.草原骑士.N.G.light.at.the.edge.of.the.world.people.of.the.windhorse.HDTV.MiniSD-TLF.mkv，分类：Video，大小：325311614 字节
+[2026-12-23 20:50:32.435] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.世界致命动物.中美洲.N.G.worlds.deadliest.animals.central.america.HDTV.MiniSD-TLF.mkv，分类：Video，大小：322731292 字节
+[2026-12-23 20:50:34.447] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.世界致命动物.亚洲.N.G.worlds.deadliest.animals.asia.HDTV.MiniSD-TLF.mkv，分类：Video，大小：321087377 字节
+[2026-12-23 20:50:36.486] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.世界致命动物.亚马逊.N.G.worlds.deadliest.animals.amazon.HDTV.MiniSD-TLF.mkv，分类：Video，大小：322373745 字节
+[2026-12-23 20:50:38.489] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.世界致命动物.北美洲.N.G.worlds.deadliest.animals.north.america.HDTV.MiniSD-TLF.mkv，分类：Video，大小：317738903 字节
+[2026-12-23 20:50:40.569] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.世界致命动物.印度.N.G.worlds.deadliest.animals.india.HDTV.MiniSD-TLF.mkv，分类：Video，大小：322766272 字节
+[2026-12-23 20:50:42.169] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.世界致命动物.太平洋.N.G.worlds.deadliest.animals.asia.pacific.HDTV.MiniSD-TLF.mkv，分类：Video，大小：323018407 字节
+[2026-12-23 20:50:44.208] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.世界致命动物.澳大利亚.N.G.worlds.deadliest.animals.australia.HDTV.MiniSD-TLF.mkv，分类：Video，大小：322191612 字节
+[2026-12-23 20:50:46.262] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.世界致命动物.非洲.N.G.worlds.deadliest.animals.africa.HDTV.MiniSD-TLF.mkv，分类：Video，大小：327030161 字节
+[2026-12-23 20:50:48.314] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.中国历险记.丝路.N.G.Lost.In.China.Silk.Road.HDTV.MiniSD-TLF.mkv，分类：Video，大小：324945831 字节
+[2026-12-23 20:50:50.406] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.中国历险记.兄弟长江三峡之行.N.G.lost.in.china.with.the.hutchens.brothers.HDTV.MiniSD-TLF.mkv，分类：Video，大小：331784845 字节
+[2026-12-23 20:50:52.476] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.中国历险记.入境随俗.N.G.lost.in.china.going.local.HDTV.MiniSD-TLF.mkv，分类：Video，大小：331912284 字节
+[2026-12-23 20:50:54.055] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.中国历险记.冰城哈尔滨.N.G.lost.in.china.ice.city.HDTV.MiniSD-TLF.mkv，分类：Video，大小：320556353 字节
+[2026-12-23 20:50:55.610] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.中国历险记.北京大不同.N.G.lost.in.china.boom.in.beijing.HDTV.MiniSD-TLF.mkv，分类：Video，大小：322078748 字节
+[2026-12-23 20:50:57.419] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.中国杂技精英.N.G.China.Circus.Elites.2009.BD.MiniSD-TLF.mkv，分类：Video，大小：366047510 字节
+[2026-12-23 20:50:57.419] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.人体内旅行.N.G.inside.the.living.body.HDTV.MiniSD-TLF.mkv，分类：Video，大小：711658496 字节
+[2026-12-23 20:50:59.472] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.人工奇迹.世界上最大的邮轮.N.G.man.made.worlds.largest.cruise.ship.HDTV.MiniSD-TLF.mkv，分类：Video，大小：317607907 字节
+[2026-12-23 20:51:01.478] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.人工奇迹.再造胡佛水坝.N.G.man.made.hoover.dam.reinvented.HDTV.MiniSD-TLF.mkv，分类：Video，大小：317447453 字节
+[2026-12-23 20:51:03.506] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.人工奇迹.大峡谷天空步道.N.G.man.made.grand.canyon.skywalk.HDTV.MiniSD-TLF.mkv，分类：Video，大小：318436083 字节
+[2026-12-23 20:51:05.425] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.人工奇迹.布加迪超级跑车.N.G.man.made.bugatti.super.car.HDTV.MiniSD-TLF.mkv，分类：Video，大小：307065323 字节
+[2026-12-23 20:51:07.485] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.人工奇迹.鸟巢.N.G.man.made.beijing.olympic.stadium.HDTV.MiniSD-TLF.mkv，分类：Video，大小：323893883 字节
+[2026-12-23 20:51:09.552] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.企鹅成长记.N.G.penguins.under.siege.HDTV.MiniSD-TLF.mkv，分类：Video，大小：332222560 字节
+[2026-12-23 20:51:11.675] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.伟大工程巡礼.中国终极港口.N.G.megastructures.deep.ocean.port.HDTV.MiniSD-TLF.mkv，分类：Video，大小：333655384 字节
+[2026-12-23 20:51:11.675] [INFO] 扫描进度 1000/377927：I:\视频\国家地理\国家地理.伟大工程巡礼.冰晶旅馆.N.G.megastructures.ice.hotel.HDTV.MiniSD-TLF.mkv
+[2026-12-23 20:51:13.746] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.伟大工程巡礼.冰晶旅馆.N.G.megastructures.ice.hotel.HDTV.MiniSD-TLF.mkv，分类：Video，大小：334207122 字节
+[2026-12-23 20:51:15.872] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.伟大工程巡礼.北京水立方.N.G.megastructures.beijing.water.cube.HDTV.MiniSD-TLF.mkv，分类：Video，大小：334282954 字节
+[2026-12-23 20:51:17.922] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.伟大工程巡礼.北京绿建筑.N.G.megastructures.building.green.beijing.HDTV.MiniSD-TLF.mkv，分类：Video，大小：328294600 字节
+[2026-12-23 20:51:19.928] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.伟大工程巡礼.南极研究站.N.G.megastructures.south.pole.station.HDTV.MiniSD-TLF.mkv，分类：Video，大小：315792482 字节
+[2026-12-23 20:51:22.008] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.伟大工程巡礼.太阳引擎.N.G.megastructures.man.made.sun.HDTV.MiniSD-TLF.mkv，分类：Video，大小：332435193 字节
+[2026-12-23 20:51:24.102] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.伟大工程巡礼.巨大挖掘机.N.G.megastructures.rock.eaters.of.iceland.HDTV.MiniSD-TLF.mkv，分类：Video，大小：329719919 字节
+[2026-12-23 20:51:26.186] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.伟大工程巡礼.巴拿马运河.N.G.megastructures.panama.canal.unlocked.HDTV.MiniSD-TLF.mkv，分类：Video，大小：332997938 字节
+[2026-12-23 20:51:28.304] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.伟大工程巡礼.巴林世贸中心.N.G.megastructures.world.trade.centre.bahrain.HDTV.MiniSD-TLF.mkv，分类：Video，大小：333875872 字节
+[2026-12-23 20:51:30.303] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.伟大工程巡礼.战争机器之巡航导弹.N.G.megastructures.machines.of.war.missiles.HDTV.MiniSD-TLF.mkv，分类：Video，大小：319646210 字节
+[2026-12-23 20:51:32.362] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.伟大工程巡礼.探索地热能.N.G.megastructures.deep.earth.drillers.HDTV.MiniSD-TLF.mkv，分类：Video，大小：326917530 字节
+[2026-12-23 20:51:34.434] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.伟大工程巡礼.极限钻油.N.G.megastructures.ultimate.oil.rigs.HDTV.MiniSD-TLF.mkv，分类：Video，大小：329286040 字节
+[2026-12-23 20:51:36.507] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.伟大工程巡礼.海上巨无霸.东方亚特兰大号.N.G.megaship.oocl.atlanta.HDTV.MiniSD-TLF.mkv，分类：Video，大小：329660714 字节
+[2026-12-23 20:51:38.800] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.伟大工程巡礼.海上钻井平台.N.G.ultimate.structures.super.rigs.HDTV.MiniSD-TLF.mkv，分类：Video，大小：365789277 字节
+[2026-12-23 20:51:40.892] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.伟大工程巡礼.玛丽皇后2号豪华游轮.N.G.megastructures.queen.mary.2.HDTV.MiniSD-TLF.mkv，分类：Video，大小：320027102 字节
+[2026-12-23 20:51:42.939] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.伟大工程巡礼.破冰船.N.G.megastructures.ice.breakers.HDTV.MiniSD-TLF.mkv，分类：Video，大小：326023013 字节
+[2026-12-23 20:51:44.792] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.伟大工程巡礼.磁悬浮列车.N.G.megastructures.future.trains.HDTV.MiniSD-TLF.mkv，分类：Video，大小：293090204 字节
+[2026-12-23 20:51:46.905] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.伟大工程巡礼.超级油轮.N.G.megastructures.supertanker.HDTV.MiniSD-TLF.mkv，分类：Video，大小：335109818 字节
+[2026-12-23 20:51:49.225] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.伟大工程巡礼.超级潜艇.N.G.ultimate.structures.super.sub.HDTV.MiniSD-TLF.mkv，分类：Video，大小：367710828 字节
+[2026-12-23 20:51:51.344] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.伟大工程巡礼.超级破碎机.N.G.megastructures.world_s.biggest.shredder.HDTV.MiniSD-TLF.mkv，分类：Video，大小：336688307 字节
+[2026-12-23 20:51:53.414] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.伟大工程巡礼.超级转运港.N.G.megastructures.world_s.busiest.port.HDTV.MiniSD-TLF.mkv，分类：Video，大小：326609464 字节
+[2026-12-23 20:51:55.639] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.伟大工程巡礼.迪拜帆船酒店.N.G.megastructures.dubai_s.dream.palace.HDTV.MiniSD-TLF.mkv，分类：Video，大小：352747945 字节
+[2026-12-23 20:51:57.728] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.伟大工程巡礼.迪拜神奇世界岛.N.G.megastructures.world.island.wonder.HDTV.MiniSD-TLF.mkv，分类：Video，大小：331006738 字节
+[2026-12-23 20:51:59.831] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.伟大工程巡礼.鹿特丹港.N.G.megastructures.port.of.rotterdam.HDTV.MiniSD-TLF.mkv，分类：Video，大小：333079730 字节
+[2026-12-23 20:52:01.898] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.动物大预警.N.G.animal.omens.HDTV.MiniSD-TLF.mkv，分类：Video，大小：326714323 字节
+[2026-12-23 20:52:03.976] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.动物天才系列.狗.N.G.brilliant.beasts.dog.genius.HDTV.MiniSD-TLF.mkv，分类：Video，大小：330514335 字节
+[2026-12-23 20:52:03.976] [INFO] 扫描进度 1025/377927：I:\视频\国家地理\国家地理.动物天才系列.猪.N.G.brilliant.beasts.s01e03.2009.HDTV.MiniSD-TLF.mkv
+[2026-12-23 20:52:05.960] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.动物天才系列.猪.N.G.brilliant.beasts.s01e03.2009.HDTV.MiniSD-TLF.mkv，分类：Video，大小：311066895 字节
+[2026-12-23 20:52:08.052] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.动物天才系列.鸽子.N.G.brilliant.beasts.pigeon.genius.HDTV.MiniSD-TLF.mkv，分类：Video，大小：329323793 字节
+[2026-12-23 20:52:10.110] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.动物奇兵.前进印度.N.G.bite.me.with.dr.mike.leahy.india.HDTV.MiniSD-TLF.mkv，分类：Video，大小：325029909 字节
+[2026-12-23 20:52:12.159] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.动物奇兵.前进墨西哥.N.G.bite.me.with.dr.mike.leahy.mexico.HDTV.MiniSD-TLF.mkv，分类：Video，大小：324667059 字节
+[2026-12-23 20:52:14.202] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.动物奇兵.前进婆罗洲.N.G.bite.me.with.dr.mike.leahy.borneo.HDTV.MiniSD-TLF.mkv，分类：Video，大小：323175646 字节
+[2026-12-23 20:52:16.256] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.动物奇兵.前进巴西.N.G.bite.me.with.dr.mike.leahy.brazil.HDTV.MiniSD-TLF.mkv，分类：Video，大小：325156098 字节
+[2026-12-23 20:52:18.299] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.动物奇兵.前进昆士兰.N.G.bite.me.with.dr.mike.leahy.queensland.HDTV.MiniSD-TLF.mkv，分类：Video，大小：323243739 字节
+[2026-12-23 20:52:20.387] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.动物奇兵.前进澳洲内陆.N.G.bite.me.with.dr.mike.leahy.australian.outback.HDTV.MiniSD-TLF.mkv，分类：Video，大小：326684493 字节
+[2026-12-23 20:52:22.441] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.动物奇兵.前进越南.N.G.bite.me.with.dr.mike.leahy.vietnam.HDTV.MiniSD-TLF.mkv，分类：Video，大小：325038307 字节
+[2026-12-23 20:52:24.509] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.动物零距离.寻找巨蛇.N.G.dangerous.encounters.return.to.the.python.cave.HDTV.MiniSD-TLF.mkv，分类：Video，大小：327326105 字节
+[2026-12-23 20:52:26.555] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.动物零距离.澳洲致命毒兽.N.G.dangerous.encounters.venomland.HDTV.MiniSD-TLF.mkv，分类：Video，大小：324096980 字节
+[2026-12-23 20:52:28.635] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.动物零距离.蝾螈之王.N.G.dangerous.encounters.slimy.monsters.HDTV.MiniSD-TLF.mkv，分类：Video，大小：329138405 字节
+[2026-12-23 20:52:30.355] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.动物零距离.野猪入侵.N.G.dangerous.encounters.hog.wild.HDTV.MiniSD-TLF.mkv，分类：Video，大小：327014517 字节
+[2026-12-23 20:52:32.428] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.勇敢的疣猪妈妈.N.G.mother.warthog.HDTV.MiniSD-TLF.mkv，分类：Video，大小：326201087 字节
+[2026-12-23 20:52:34.547] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.勇闯险途.危险丛林.N.G.world's.most.dangerous.roads.hostage.highway.HDTV.MiniSD-TLF.mkv，分类：Video，大小：335173187 字节
+[2026-12-23 20:52:36.281] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.勇闯险途.攀登非洲之巅.N.G.world's.most.dangerous.roads.the.roof.of.africa.HDTV.MiniSD-TLF.mkv，分类：Video，大小：331931473 字节
+[2026-12-23 20:52:37.922] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.勇闯险途.极地冰冻之路.N.G.world's.most.dangerous.roads.the.ice.road.HDTV.MiniSD-TLF.mkv，分类：Video，大小：332995237 字节
+[2026-12-23 20:52:40.130] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.勇闯险途.横越喜马拉雅.N.G.perilous.journeys.crossing.the.himalaya.HDTV.MiniSD-TLF.mkv，分类：Video，大小：332255384 字节
+[2026-12-23 20:52:40.147] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.北极传说.N.G.arctic.tale.2007.BD.MiniSD-TLF.mkv，分类：Video，大小：606032172 字节
+[2026-12-23 20:52:42.299] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.十万火急系列.俄罗斯潜艇事故.N.G.situation.critical.russian.sub.rescue.HDTV.MiniSD-TLF.mkv，分类：Video，大小：333192147 字节
+[2026-12-23 20:52:44.397] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.十万火急系列.北好莱坞银行抢劫案.N.G.situation.critical.hollywood.shootout.HDTV.MiniSD-TLF.mkv，分类：Video，大小：332189387 字节
+[2026-12-23 20:52:46.499] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.十万火急系列.恐怖劫机.N.G.situation.critical.assault.on.entebbe.HDTV.MiniSD-TLF.mkv，分类：Video，大小：331495352 字节
+[2026-12-23 20:52:48.611] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.十万火急系列.惊涛骇浪.N.G.situation.critical.sydney.to.hobart.hell.on.high.water.HDTV.MiniSD-TLF.mkv，分类：Video，大小：334609881 字节
+[2026-12-23 20:52:50.745] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.十万火急系列.抓捕帕布洛·艾斯科巴.N.G.situation.critical.hunting.pablo.escobar.HDTV.MiniSD-TLF.mkv，分类：Video，大小：332657863 字节
+[2026-12-23 20:52:52.859] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.十万火急系列.矿坑危机.N.G.situation.critical.miracle.escape.at.quecreek.HDTV.MiniSD-TLF.mkv，分类：Video，大小：333133550 字节
+[2026-12-23 20:52:52.859] [INFO] 扫描进度 1050/377927：I:\视频\国家地理\国家地理.十万火急系列.胡德峰惊魂.N.G.situation.critical.nightmare.on.mount.hood.HDTV.MiniSD-TLF.mkv
+[2026-12-23 20:52:54.974] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.十万火急系列.胡德峰惊魂.N.G.situation.critical.nightmare.on.mount.hood.HDTV.MiniSD-TLF.mkv，分类：Video，大小：335201742 字节
+[2026-12-23 20:52:54.974] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.千古疑云巨石阵.N.G.Stonehenge.Decoded.HDTV.MiniSD-TLF.mkv，分类：Video，大小：680398410 字节
+[2026-12-23 20:52:56.747] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.反恐新科技.N.G.outsmarting.terror.HDTV.MiniSD-TLF.mkv，分类：Video，大小：335717540 字节
+[2026-12-23 20:52:58.219] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.台北故宫博物院.N.G.the.emperors.treasure.2008.hdrip.aac.MiniSD-TLF.mkv，分类：Video，大小：299760062 字节
+[2026-12-23 20:53:00.357] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.史前掠食动物.完齿猪.N.G.prehistoric.predators.e04.killer.pig.HDTV.MiniSD-TLF.mkv，分类：Video，大小：327759486 字节
+[2026-12-23 20:53:02.430] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.史前掠食动物.巨豺齿兽.N.G.prehistoric.predators.razor.jaws.HDTV.MiniSD-TLF.mkv，分类：Video，大小：326791545 字节
+[2026-12-23 20:53:04.491] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.史前掠食动物.巨齿鲨.N.G.prehistoric.predators.megalodon.HDTV.MiniSD-TLF.mkv，分类：Video，大小：326635001 字节
+[2026-12-23 20:53:06.532] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.史前掠食动物.恐鸟.N.G.prehistoric.predators.terror.raptor.HDTV.MiniSD-TLF.mkv，分类：Video，大小：322942669 字节
+[2026-12-23 20:53:08.674] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.哈伯太空望远镜.N.G.hubbles.final.frontier.HDTV.MiniSD-TLF.mkv，分类：Video，大小：338023503 字节
+[2026-12-23 20:53:10.902] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.唐代宝船之谜.N.G.secrets.of.the.tag.treasure.ship.HDTV.MiniSD-TLF.mkv，分类：Video，大小：342575296 字节
+[2026-12-23 20:53:12.626] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.圣经传说.圣殿骑士团.N.G.The.Secret.Bible.EP1.Knights.Templar.HDTV.MiniSD-TLF.mkv，分类：Video，大小：325914246 字节
+[2026-12-23 20:53:14.236] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.圣经传说.末日启示录.N.G.The.Secret.Bible.EP3.Apocalypse.HDTV.MiniSD-TLF.mkv，分类：Video，大小：325319939 字节
+[2026-12-23 20:53:15.816] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.圣经传说.耶稣的对手.N.G.The.Secret.Bible.EP2.Rivals.of.Jesus.HDTV.MiniSD-TLF.mkv，分类：Video，大小：326090479 字节
+[2026-12-23 20:53:17.442] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.地球研究.地壳探秘.N.G.earth.investigated.cracking.the.earths.crust.HDTV.MiniSD-TLF.mkv，分类：Video，大小：331190204 字节
+[2026-12-23 20:53:19.202] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.地球研究.地球启示录.N.G.earth.investigated.apocalypse.earth.HDTV.MiniSD-TLF.mkv，分类：Video，大小：333511677 字节
+[2026-12-23 20:53:20.836] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.地球研究.大峡谷之谜.N.G.earth.investigated.grand.canyon.mystery.HDTV.MiniSD-TLF.mkv，分类：Video，大小：334079382 字节
+[2026-12-23 20:53:22.419] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.地球研究.超级钻石.N.G.earth.investigated.super.diamonds.HDTV.MiniSD-TLF.mkv，分类：Video，大小：321802783 字节
+[2026-12-23 20:53:24.555] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.地球食肉动物.北极熊.N.G.planet.carnivore.icebear.HDTV.MiniSD-TLF.mkv，分类：Video，大小：335721028 字节
+[2026-12-23 20:53:26.697] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.地球食肉动物.狮子.N.G.planet.carnivore.lion.HDTV.MiniSD-TLF.mkv，分类：Video，大小：338328486 字节
+[2026-12-23 20:53:28.289] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.复活节岛探秘.N.G.Explorer.Easter.Island.Underworld.HDTV.MiniSD-TLF.mkv，分类：Video，大小：317910640 字节
+[2026-12-23 20:53:30.435] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.外星人报道.奥丽莉亚星.N.G.extraterrestrial.aurelia.HDTV.MiniSD-TLF.mkv，分类：Video，大小：332176541 字节
+[2026-12-23 20:53:32.524] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.外星人报道.蓝月.N.G.extraterrestrial.blue.moon.HDTV.MiniSD-TLF.mkv，分类：Video，大小：327576987 字节
+[2026-12-23 20:53:32.524] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.大气层.N.G.atmospheres.2008.BD.2Audio.MiniSD-TLF.mkv，分类：Video，大小：724973445 字节
+[2026-12-23 20:53:34.598] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.大熊猫.N.G.giant.panda.HDTV.MiniSD-TLF.mkv，分类：Video，大小：331864054 字节
+[2026-12-23 20:53:34.598] [INFO] 扫描进度 1075/377927：I:\视频\国家地理\国家地理.大猩猩谋杀案.N.G.gorilla.murders.HDTV.MiniSD-TLF.mkv
+[2026-12-23 20:53:36.761] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.大猩猩谋杀案.N.G.gorilla.murders.HDTV.MiniSD-TLF.mkv，分类：Video，大小：336796544 字节
+[2026-12-23 20:53:38.495] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.大自然挑战者.阿尔卑斯山赛车.N.G.nomads.racing.the.alps.HDTV.MiniSD-TLF.mkv，分类：Video，大小：328899023 字节
+[2026-12-23 20:53:40.173] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.大自然生存游戏笔记.N.G.big.game.diaries.HDTV.MiniSD-TLF.mkv，分类：Video，大小：329355389 字节
+[2026-12-23 20:53:41.774] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.大西洋战役.e1.海狼崛起.N.G.convoy.war.for.the.atlantic.wolfpack.rising.HDTV.MiniSD-TLF.mkv，分类：Video，大小：325916456 字节
+[2026-12-23 20:53:43.813] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.大西洋战役.e2.猎杀行动.N.G.convoy.war.for.the.atlantic.the.hunt.HDTV.MiniSD-TLF.mkv，分类：Video，大小：325550643 字节
+[2026-12-23 20:53:45.516] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.大西洋战役.e3.溃败边缘.N.G.convoy.war.for.the.atlantic.brink.of.defeat.HDTV.MiniSD-TLF.mkv，分类：Video，大小：325664882 字节
+[2026-12-23 20:53:47.116] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.大西洋战役.e4.致命出击.N.G.convoy.war.for.the.atlantic.death.blow.HDTV.MiniSD-TLF.mkv，分类：Video，大小：326216413 字节
+[2026-12-23 20:53:49.417] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.天才老鼠.N.G.rat.genious.HDTV.MiniSD-TLF.mkv，分类：Video，大小：347895127 字节
+[2026-12-23 20:53:51.053] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.太空搜秘.彗星.N.G.space.mysteries.comets.target.earth.HDTV.MiniSD-TLF.mkv，分类：Video，大小：333247939 字节
+[2026-12-23 20:53:51.053] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.奇妙的人体机器.N.G.incredible.human.machine.HDTV.MiniSD-TLF.mkv，分类：Video，大小：660618639 字节
+[2026-12-23 20:53:53.123] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.如何阻止龙卷风.N.G.how.to.stop.a.hurricane.HDTV.MiniSD-TLF.mkv，分类：Video，大小：323791279 字节
+[2026-12-23 20:53:53.123] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.娃娃长毛象.N.G.waking.the.baby.mammoth.HDTV.MiniSD-TLF.mkv，分类：Video，大小：646312198 字节
+[2026-12-23 20:53:55.322] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.子宫日记.动物篇.N.G.in.the.womb.animals.HDTV.MiniSD-TLF.mkv，分类：Video，大小：337599994 字节
+[2026-12-23 20:53:56.919] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.子宫日记.同卵双胞胎篇.N.G.in.the.womb.identical.twins.HDTV.MiniSD-TLF.mkv，分类：Video，大小：328343414 字节
+[2026-12-23 20:53:56.919] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.子宫日记.多胞胎.N.G.in.the.womb.twins.triplets.and.quads.HDTV.MiniSD-TLF.mkv，分类：Video，大小：652635763 字节
+[2026-12-23 20:53:58.544] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.宇宙之死.N.G.death.of.the.universe.HDTV.MiniSD-TLF.mkv，分类：Video，大小：332419196 字节
+[2026-12-23 20:54:00.330] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.宇宙大怪兽.黑洞.N.G.cosmic.monsters.HDTV.MiniSD-TLF.mkv，分类：Video，大小：333408003 字节
+[2026-12-23 20:54:01.925] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.守护大自然.土耳其.N.G.guardians.of.nature.turkey.HDTV.MiniSD-TLF.mkv，分类：Video，大小：331168357 字节
+[2026-12-23 20:54:03.971] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.守护大自然.圭亚那.N.G.guardians.of.nature.guyana.HDTV.MiniSD-TLF.mkv，分类：Video，大小：324302549 字节
+[2026-12-23 20:54:05.646] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.守护大自然.希腊.N.G.guardians.of.nature.greece.HDTV.MiniSD-TLF.mkv，分类：Video，大小：319498267 字节
+[2026-12-23 20:54:07.749] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.守护大自然.庇里牛斯山.N.G.guardians.of.nature.the.pyrenees.HDTV.MiniSD-TLF.mkv，分类：Video，大小：326359886 字节
+[2026-12-23 20:54:09.823] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.守护大自然.意大利.N.G.guardians.of.nature.italy.MiniSD-TLF.mkv，分类：Video，大小：326723668 字节
+[2026-12-23 20:54:11.930] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.守护大自然.挪威.N.G.guardians.of.nature.norway.HDTV.MiniSD-TLF.mkv，分类：Video，大小：329824520 字节
+[2026-12-23 20:54:13.980] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.守护大自然.新喀里多尼亚.N.G.guardians.of.nature.new.caledonia.HDTV.MiniSD-TLF.mkv，分类：Video，大小：322783107 字节
+[2026-12-23 20:54:16.050] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.守护大自然.梅康图尔国家公园.N.G.guardians.of.nature.le.mercantour.HDTV.MiniSD-TLF.mkv，分类：Video，大小：325222769 字节
+[2026-12-23 20:54:16.050] [INFO] 扫描进度 1100/377927：I:\视频\国家地理\国家地理.守护大自然.法国罗亚尔.N.G.guardians.of.nature.loire-atlantique.HDTV.MiniSD-TLF.mkv
+[2026-12-23 20:54:18.153] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.守护大自然.法国罗亚尔.N.G.guardians.of.nature.loire-atlantique.HDTV.MiniSD-TLF.mkv，分类：Video，大小：325501656 字节
+[2026-12-23 20:54:20.242] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.守护大自然.波兰.N.G.guardians.of.nature.poland.HDTV.MiniSD-TLF.mkv，分类：Video，大小：329749228 字节
+[2026-12-23 20:54:22.304] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.守护大自然.萨丁尼亚岛.N.G.guardians.of.nature.sardinia.HDTV.MiniSD-TLF.mkv，分类：Video，大小：326047611 字节
+[2026-12-23 20:54:24.402] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.守护大自然.西班牙之安达鲁西亚.N.G.guardians.of.nature.spain.HDTV.MiniSD-TLF.mkv，分类：Video，大小：330144776 字节
+[2026-12-23 20:54:26.490] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.寻宝人系列.丝绸之路.N.G.treasure.seekers.the.silk.road.HDTV.MiniSD-TLF.mkv，分类：Video，大小：328852613 字节
+[2026-12-23 20:54:28.595] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.寻宝人系列.伟大的吴哥窟.N.G.treasure.seekers.glories.of.angkor.wat.HDTV.MiniSD-TLF.mkv，分类：Video，大小：331038554 字节
+[2026-12-23 20:54:30.651] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.寻找亚马逊大鱼.N.G.quest.for.the.megafish.of.the.amazon.HDTV.MiniSD-TLF.mkv，分类：Video，大小：325175665 字节
+[2026-12-23 20:54:32.719] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.寻找超级大鱼.白鲟.N.G.monster.fish.great.white.sturgeon.HDTV.MiniSD-TLF.mkv，分类：Video，大小：324228723 字节
+[2026-12-23 20:54:34.716] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.工程新典范.凯克天文台.N.G.engineering.connections.keck.observatory.HDTV.MiniSD-TLF.mkv，分类：Video，大小：317097195 字节
+[2026-12-23 20:54:36.855] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.工程新典范.台北101大楼.N.G.richard.hammonds.engineering.connections.taipei.tower.HDTV.MiniSD-TLF.mkv，分类：Video，大小：333103211 字节
+[2026-12-23 20:54:38.599] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.工程新典范.悉尼歌剧院.N.G.engineering.connections.sydney.opera.house.HDTV.MiniSD-TLF.mkv，分类：Video，大小：331214848 字节
+[2026-12-23 20:54:40.177] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.工程新典范.特洛a钻井平台.N.G.engineering.connections.super.rig.HDTV.MiniSD-TLF.mkv，分类：Video，大小：317098657 字节
+[2026-12-23 20:54:42.185] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.工程新典范.空客a380.N.G.engineering.connections.airbus.a380.HDTV.MiniSD-TLF.mkv，分类：Video，大小：321161152 字节
+[2026-12-23 20:54:44.316] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.帕劳古人的秘密.N.G.lost.tribe.of.palau.HDTV.MiniSD-TLF.mkv，分类：Video，大小：333594301 字节
+[2026-12-23 20:54:46.411] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.座头鲸之歌.N.G.humpbacks.cracking.the.code.HDTV.MiniSD-TLF.mkv，分类：Video，大小：333600701 字节
+[2026-12-23 20:54:48.018] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.心事谁人知.心脏病.N.G.the.secret.heart.stressed.out.HDTV.MiniSD-TLF.mkv，分类：Video，大小：325071531 字节
+[2026-12-23 20:54:50.168] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.心事谁人知.心脏短路.N.G.the.secret.heart.short.circut.HDTV.MiniSD-TLF.mkv，分类：Video，大小：327648853 字节
+[2026-12-23 20:54:51.760] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.心事谁人知.生命之泵.N.G.the.secret.heart.pumped.HDTV.MiniSD-TLF.mkv，分类：Video，大小：324439209 字节
+[2026-12-23 20:54:53.358] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.战争机器.坦克车.N.G.war.machines.tank.HDTV.MiniSD-TLF.mkv，分类：Video，大小：325645129 字节
+[2026-12-23 20:54:55.499] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.战争武器演进史.单兵武器.N.G.ground.warfare.warrior.weapons.HDTV.MiniSD-TLF.mkv，分类：Video，大小：334877842 字节
+[2026-12-23 20:54:57.629] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.战争武器演进史.火炮威力.N.G.ground.warfare.firepower.HDTV.MiniSD-TLF.mkv，分类：Video，大小：329411052 字节
+[2026-12-23 20:54:59.262] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.抽水马桶的秘密.N.G.secrets.of.the.toilet.HDTV.MiniSD-TLF.mkv，分类：Video，大小：332636665 字节
+[2026-12-23 20:55:01.365] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.拯救犀牛.N.G.rhino.rescue.2009.BD.MiniSD-TLF.mkv，分类：Video，大小：334109123 字节
+[2026-12-23 20:55:03.496] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.掠食者犯罪现场.僵尸鳄鱼.N.G.predator.csi.zombie.alligators.HDTV.MiniSD-TLF.mkv，分类：Video，大小：333347524 字节
+[2026-12-23 20:55:03.496] [INFO] 扫描进度 1125/377927：I:\视频\国家地理\国家地理.掠食者犯罪现场.愤怒的大象.N.G.predator.csi.revenge.of.the.elephant.HDTV.MiniSD-TLF.mkv
+[2026-12-23 20:55:05.275] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.掠食者犯罪现场.愤怒的大象.N.G.predator.csi.revenge.of.the.elephant.HDTV.MiniSD-TLF.mkv，分类：Video，大小：341162210 字节
+[2026-12-23 20:55:06.943] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.探秘.中国神秘木乃伊.N.G.explorer.china's.mystery.mummies.HDTV.MiniSD-TLF.mkv，分类：Video，大小：338201584 字节
+[2026-12-23 20:55:06.943] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.改变世界的六度.N.G.six.degress.could.change.the.world.2008.BD.MiniSD-TLF.mkv，分类：Video，大小：660754522 字节
+[2026-12-23 20:55:06.943] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.旅行到宇宙边缘.N.G.journey.to.the.edge.of.the.universe.2008.BD.MiniSD-TLF.mkv，分类：Video，大小：623410615 字节
+[2026-12-23 20:55:09.038] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.昆虫的战争.N.G.insect.wars.HDTV.MiniSD-TLF.mkv，分类：Video，大小：333474210 字节
+[2026-12-23 20:55:10.731] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.暗杀希特勒的42种方法.N.G.42.ways.to.kill.hitler.HDTV.MiniSD-TLF.mkv，分类：Video，大小：320454293 字节
+[2026-12-23 20:55:12.877] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.条纹獴求生录.N.G.Bandits.of.selous.HDTV.MiniSD-TLF.mkv，分类：Video，大小：333883635 字节
+[2026-12-23 20:55:14.970] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.极限维修大挑战.挑战工程船.N.G.worlds.toughest.fixes.dst.HDTV.MiniSD-TLF.mkv，分类：Video，大小：334124543 字节
+[2026-12-23 20:55:17.104] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.极限维修大挑战.挑战核能电厂.N.G.worlds.toughest.fixes.going.nuclear.HDTV.MiniSD-TLF.mkv，分类：Video，大小：332569594 字节
+[2026-12-23 20:55:19.201] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.极限维修大挑战.挑战油轮.N.G.worlds.toughest.fixes.ocs.HDTV.MiniSD-TLF.mkv，分类：Video，大小：335408151 字节
+[2026-12-23 20:55:20.775] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.极限运动.N.G.extreme.1999.BD.MiniSD-TLF.mkv，分类：Video，大小：316513903 字节
+[2026-12-23 20:55:22.320] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.武士刀传奇.N.G.samurai.sword.2009.HDTV.MiniSD-TLF.mkv，分类：Video，大小：313010598 字节
+[2026-12-23 20:55:23.949] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.武术大师.特种部队.N.G.fight.masters.special.forces.HDTV.MiniSD-TLF.mkv，分类：Video，大小：334337883 字节
+[2026-12-23 20:55:25.957] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.河流与生命.密西西比河.N.G.rivers.and.lives.mississippi.HDTV.MiniSD-TLF.mkv，分类：Video，大小：310488295 字节
+[2026-12-23 20:55:27.489] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.河流与生命.尼罗河.N.G.rivers.and.life.the.nile.HDTV.MiniSD-TLF.mkv，分类：Video，大小：310068094 字节
+[2026-12-23 20:55:29.477] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.河流与生命.恒河.N.G.rivers.and.life.ganges.HDTV.MiniSD-TLF.mkv，分类：Video，大小：309109861 字节
+[2026-12-23 20:55:31.477] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.河流与生命.莱茵河.N.G.rivers.and.life.rhine.HDTV.MiniSD-TLF.mkv，分类：Video，大小：311127334 字节
+[2026-12-23 20:55:33.000] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.河流与生命.长江.N.G.rivers.and.life.yangtze.HDTV.MiniSD-TLF.mkv，分类：Video，大小：308815368 字节
+[2026-12-23 20:55:34.946] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.河流与生命系列之亚马逊河.N.G.rivers.and.life.the.amazon.HDTV.MiniSD-TLF.mkv，分类：Video，大小：307731748 字节
+[2026-12-23 20:55:37.211] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.泰坦尼克号的核秘密.N.G.Titanic.The.Final.Secret.HDTV.MiniSD-TLF.mkv，分类：Video，大小：353972459 字节
+[2026-12-23 20:55:38.472] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.浩瀚宇宙.s01.ep1.极速太空.N.G.known.universe.the.fastest.HDTV.HALFCD-TLF1.mkv，分类：Video，大小：199336772 字节
+[2026-12-23 20:55:39.552] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.浩瀚宇宙.s01.ep2.大小之别.N.G.known.universe.biggest.and.smallest.HDTV.HALFCD-TLF.mkv，分类：Video，大小：199892910 字节
+[2026-12-23 20:55:40.618] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.浩瀚宇宙.s01.ep3.致命危机.N.G.known.universe.the.most.explosive.HDTV.HALFCD-TLF.mkv，分类：Video，大小：201984865 字节
+[2026-12-23 20:55:42.703] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.海上救难.漏油危机.N.G.salvage.code.red.deep.trouble.HDTV.MiniSD-TLF.mkv，分类：Video，大小：329041976 字节
+[2026-12-23 20:55:42.715] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.海底大搜索.N.G.special.drain.the.ocean.2009.HDTV.MiniSD-TLF.mkv，分类：Video，大小：627155090 字节
+[2026-12-23 20:55:42.715] [INFO] 扫描进度 1150/377927：I:\视频\国家地理\国家地理.海洋巨兽史前探险.3d版红青.N.G.sea.monsters.a.prehistoric.adventure.3D.2007.BD.MiniSD-TLF.mkv
+[2026-12-23 20:55:44.157] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.海洋巨兽史前探险.3d版红青.N.G.sea.monsters.a.prehistoric.adventure.3D.2007.BD.MiniSD-TLF.mkv，分类：Video，大小：289272276 字节
+[2026-12-23 20:55:45.609] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.海洋巨兽史前探险.N.G.sea.monsters.a.prehistoric.adventure.2007.BD.MiniSD-TLF.mkv，分类：Video，大小：280435473 字节
+[2026-12-23 20:55:47.799] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.演化足迹.熊族崛起.N.G.evolutions.bear.necessities.HDTV.MiniSD-TLF.mkv，分类：Video，大小：336809179 字节
+[2026-12-23 20:55:49.879] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.演化足迹.迅猛火鸡.N.G.evolutions.dino.turkey.HDTV.MiniSD-TLF.mkv，分类：Video，大小：326589091 字节
+[2026-12-23 20:55:51.460] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.演化足迹.陆上行鲸.N.G.evolutions.the.walking.whale.2009.HDTV.MiniSD-TLF.mkv，分类：Video，大小：316581517 字节
+[2026-12-23 20:55:53.580] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.激游世界.埃格尔定点跳伞.N.G.adventure.wanted.eigor.base.jump.HDTV.MiniSD-TLF.mkv，分类：Video，大小：332846191 字节
+[2026-12-23 20:55:55.702] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.火星漫游车.N.G.martian.robots.HDTV.MiniSD-TLF.mkv，分类：Video，大小：333488292 字节
+[2026-12-23 20:55:57.784] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.灰熊与狼的战争.N.G.grizzly.cauldron.HDTV.MiniSD-TLF.mkv，分类：Video，大小：326918379 字节
+[2026-12-23 20:55:59.430] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.爆破达人.前进赌场.N.G.explosive.engineering.blowdown.vegas.casino.HDTV.MiniSD-TLF.mkv，分类：Video，大小：332579892 字节
+[2026-12-23 20:56:01.025] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.爱上狮尾狒.后宫纷争.N.G.cliffhangers.girl.power.HDTV.MiniSD-TLF.mkv，分类：Video，大小：328944564 字节
+[2026-12-23 20:56:03.213] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.爱上狮尾狒.悬崖之王.N.G.cliffhangers.king.of.the.cliffs.HDTV.MiniSD-TLF.mkv，分类：Video，大小：344076028 字节
+[2026-12-23 20:56:04.909] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.爱上狮尾狒.父子情深.N.G.cliffhangers.saving.bart.HDTV.MiniSD-TLF.mkv，分类：Video，大小：345411152 字节
+[2026-12-23 20:56:06.546] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.狮子大军.N.G.lion.army.battle.to.survive.HDTV.MiniSD-TLF.mkv，分类：Video，大小：319602544 字节
+[2026-12-23 20:56:08.675] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.狮王争霸.N.G.superpride.HDTV.MiniSD-TLF.mkv，分类：Video，大小：333252911 字节
+[2026-12-23 20:56:10.752] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.狼之谷.N.G.valley.of.the.wolves.HDTV.MiniSD-TLF.mkv，分类：Video，大小：326119957 字节
+[2026-12-23 20:56:12.828] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.猎人猎物.狼开杀戒.N.G.Hunter.Hunted.Shadow.Stalkers.HDTV.MiniSD-TLF.mkv，分类：Video，大小：326059726 字节
+[2026-12-23 20:56:14.789] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.猎人猎物.鲨鱼攻击.N.G.hunter.hunted.stalked.by.sharks.HDTV.MiniSD-TLF.mkv，分类：Video，大小：307298763 字节
+[2026-12-23 20:56:16.414] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.猎豹三兄弟.N.G.cheetah.blood.brothers.HDTV.MiniSD-TLF.mkv，分类：Video，大小：335311141 字节
+[2026-12-23 20:56:17.741] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.猪流感.N.G.swine.flu.the.science.of.pandemics.HDTV.HALFCD-TLF.mkv，分类：Video，大小：202666744 字节
+[2026-12-23 20:56:19.830] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.监视科技.N.G.science.of.surveillance.HDTV.MiniSD-TLF.mkv，分类：Video，大小：332937560 字节
+[2026-12-23 20:56:21.968] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.直升机大作战.决战沙漠.N.G.helicopter.wars.duel.in.the.desert.HDTV.MiniSD-TLF.mkv，分类：Video，大小：332481836 字节
+[2026-12-23 20:56:23.571] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.直升机大作战.火线越南.N.G.helicopter.wars.vietnam.firefight.HDTV.MiniSD-TLF.mkv，分类：Video，大小：324871449 字节
+[2026-12-23 20:56:25.163] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.直升机大作战.紧急救援.N.G.helicopter.wars.trapped.by.the.taliban.HDTV.MiniSD-TLF.mkv，分类：Video，大小：324888146 字节
+[2026-12-23 20:56:27.270] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.眼镜王蛇.同类相食.N.G.king.cobra.cannibal.snakeHDTV.MiniSD-TLF.mkv，分类：Video，大小：331334818 字节
+[2026-12-23 20:56:29.399] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.神秘鲨鱼穴.N.G.secret.shark.pit.HDTV.MiniSD-TLF.mkv，分类：Video，大小：324381176 字节
+[2026-12-23 20:56:29.399] [INFO] 扫描进度 1175/377927：I:\视频\国家地理\国家地理.禁忌异域之性别扭曲.N.G.taboo.sex.swap.HDTV.MiniSD-TLF.mkv
+[2026-12-23 20:56:30.941] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.禁忌异域之性别扭曲.N.G.taboo.sex.swap.HDTV.MiniSD-TLF.mkv，分类：Video，大小：311246177 字节
+[2026-12-23 20:56:33.075] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.种子猎人.N.G.seed.hunter.HDTV.MiniSD-TLF.mkv，分类：Video，大小：336206776 字节
+[2026-12-23 20:56:35.097] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.科学新发现.冰岛火山大喷发.N.G.iceland.volcano.eruption.HDTV.MiniSD-TLF.mkv，分类：Video，大小：315362781 字节
+[2026-12-23 20:56:37.185] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.科学新发现.太阳系的诞生.N.G.naked.science.birth.of.the.solar.system.HDTV.MiniSD-TLF.mkv，分类：Video，大小：332825513 字节
+[2026-12-23 20:56:39.346] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.科学新发现.子弹.N.G.naked.science.bullets.HDTV.MiniSD-TLF.mkv，分类：Video，大小：327135307 字节
+[2026-12-23 20:56:41.052] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.科学新发现.性欲与爱欲是什么.N.G.naked.science.what's.sexy.HDTV.MiniSD-TLF.mkv，分类：Video，大小：346627270 字节
+[2026-12-23 20:56:43.116] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.科学新发现.木星之旅.N.G.naked.science.journey.to.jupiter.HDTV.MiniSD-TLF.mkv，分类：Video，大小：324168358 字节
+[2026-12-23 20:56:45.257] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.科学新发现.第三类接触.N.G.naked.science.close.encounters.HDTV.MiniSD-TLF.mkv，分类：Video，大小：334070684 字节
+[2026-12-23 20:56:47.326] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.科学新发现.金字塔.N.G.naked.science.pyramids.HDTV.MiniSD-TLF.mkv，分类：Video，大小：327309469 字节
+[2026-12-23 20:56:49.357] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.科学新发现.霍金的宇宙.Naked.Science.Hawkings.Universe.HDTV.MiniSD-TLF.mkv，分类：Video，大小：312400962 字节
+[2026-12-23 20:56:51.417] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.空中浩劫.仪表着陆.N.G.air.crash.investigation.blind.landing.HDTV.MiniSD-TLF.mkv，分类：Video，大小：323887210 字节
+[2026-12-23 20:56:53.504] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.空中浩劫.六英里骤降.N.G.air.crash.investigation.6.mile.plunge.HDTV.MiniSD-TLF.mkv，分类：Video，大小：329445777 字节
+[2026-12-23 20:56:55.588] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.空中浩劫.军机空难.N.G.air.crash.investigation.flight.21.is.missing.HDTV.MiniSD-TLF.mkv，分类：Video，大小：328226016 字节
+[2026-12-23 20:56:57.652] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.空中浩劫.命悬一线.N.G.air.crash.investigation.hanging.by.a.thread.HDTV.MiniSD-TLF.mkv，分类：Video，大小：325059100 字节
+[2026-12-23 20:56:59.730] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.空中浩劫.失控的直升机.N.G.air.crash.investigation.helicopter.down.HDTV.MiniSD-TLF.mkv，分类：Video，大小：326794803 字节
+[2026-12-23 20:57:01.805] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.空中浩劫.奇迹般的逃脱.N.G.air.crash.investigation.miracle.escape.HDTV.MiniSD-TLF.mkv，分类：Video，大小：328091860 字节
+[2026-12-23 20:57:03.887] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.空中浩劫.帕纳航空394号.N.G.air.crash.investigation.deadly.prize.HDTV.MiniSD-TLF.mkv，分类：Video，大小：326159203 字节
+[2026-12-23 20:57:05.957] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.空中浩劫.抢救婴儿大行动.N.G.air.crash.investigation.operation.babylift.HDTV.MiniSD-TLF.mkv，分类：Video，大小：328192205 字节
+[2026-12-23 20:57:08.041] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.空中浩劫.撞机悲剧.N.G.air.crash.investigation.radio.silence.HDTV.MiniSD-TLF.mkv，分类：Video，大小：328046960 字节
+[2026-12-23 20:57:10.120] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.空中浩劫.曼切斯特跑道灾难.N.G.Air.Crash.Investigation.Manchester.Runway.Disaster.HDTV.MiniSD-TLF.mkv，分类：Video，大小：326897367 字节
+[2026-12-23 20:57:12.215] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.空中浩劫.洛克比空难.N.G.air.crash.investigation.lockerbie.HDTV.MiniSD-TLF.mkv，分类：Video，大小：327432913 字节
+[2026-12-23 20:57:14.292] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.空中浩劫.绝望俯冲.N.G.air.crash.investigation.desperate.dive.HDTV.MiniSD-TLF.mkv，分类：Video，大小：326321609 字节
+[2026-12-23 20:57:16.357] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.空中浩劫.自杀攻击.N.G.air.crash.investigation.suicide.attack.HDTV.MiniSD-TLF.mkv，分类：Video，大小：324125498 字节
+[2026-12-23 20:57:18.407] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.空中浩劫.非洲劫机.N.G.air.crash.investigation.african.hijack.HDTV.MiniSD-TLF.mkv，分类：Video，大小：323221861 字节
+[2026-12-23 20:57:20.508] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.空中浩劫.飞机不会说.N.G.air.crash.investigation.the.plane.that.wouldn't.tlak.HDTV.MiniSD-TLF.mkv，分类：Video，大小：327415560 字节
+[2026-12-23 20:57:20.508] [INFO] 扫描进度 1200/377927：I:\视频\国家地理\国家地理.窃夺艺术的纳粹.N.G.nazi.art.theft.ep1.HDTV.MiniSD-TLF.mkv
+[2026-12-23 20:57:22.552] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.窃夺艺术的纳粹.N.G.nazi.art.theft.ep1.HDTV.MiniSD-TLF.mkv，分类：Video，大小：322179827 字节
+[2026-12-23 20:57:24.595] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.窃夺艺术的纳粹.N.G.nazi.art.theft.ep2.HDTV.MiniSD-TLF.mkv，分类：Video，大小：322095862 字节
+[2026-12-23 20:57:26.700] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.章鱼与火山.N.G.octopus.volcano.HDTV.MiniSD-TLF.mkv，分类：Video，大小：331981392 字节
+[2026-12-23 20:57:28.415] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.纳斯卡线大揭秘.N.G.nasca.lines.decoded.HDTV.MiniSD-TLF.mkv，分类：Video，大小：326402911 字节
+[2026-12-23 20:57:30.020] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.纳粹备忘录.奥斯维辛相簿.N.G.nazi.scrapbooks.the.auschwitz.albums.HDTV.MiniSD-TLF.mkv，分类：Video，大小：326952461 字节
+[2026-12-23 20:57:32.121] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.终极工厂.皮尔斯消防车.N.G.ultimate.factories.fire.truck.HDTV.MiniSD-TLF.mkv，分类：Video，大小：329404218 字节
+[2026-12-23 20:57:33.732] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.美国国鸟.白头海雕传奇.N.G.american.eagle.HDTV.MiniSD-TLF.mkv，分类：Video，大小：327382379 字节
+[2026-12-23 20:57:35.891] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.致命夏日.N.G.the.deadly.summer.HDTV.MiniSD-TLF.mkv，分类：Video，大小：337147808 字节
+[2026-12-23 20:57:35.891] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.致命宿敌.N.G.relentless.enemies.2006.BD.MiniSD-TLF.mkv，分类：Video，大小：652267472 字节
+[2026-12-23 20:57:38.061] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.致命毒素.N.G.worlds.worst.venom.HDTV.MiniSD-TLF.mkv，分类：Video，大小：335853309 字节
+[2026-12-23 20:57:38.062] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.花豹之眼.N.G.eye.of.the.leopard.HDTV.MiniSD-TLF.mkv，分类：Video，大小：646568706 字节
+[2026-12-23 20:57:38.062] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.蓝鲸历险记.N.G.blue.whale.odyssey.HDTV.MiniSD-TLF.mkv，分类：Video，大小：664185539 字节
+[2026-12-23 20:57:39.753] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.虫虫兄弟.N.G.bug.brother.HDTV.MiniSD-TLF.mkv，分类：Video，大小：334358084 字节
+[2026-12-23 20:57:41.857] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.街头顽猴系列.开枝散叶.N.G.street.monkeys.boys.in.the.hood.HDTV.MiniSD-TLF.mkv，分类：Video，大小：327572869 字节
+[2026-12-23 20:57:43.993] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.街头顽猴系列.母猴天下.N.G.street.monkeys.girl.gang.HDTV.MiniSD-TLF.mkv，分类：Video，大小：328666979 字节
+[2026-12-23 20:57:45.611] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.超大建筑狂想曲.三峡大坝.N.G.big.bigger.biggest.dam.HDTV.MiniSD-TLF.mkv，分类：Video，大小：326274934 字节
+[2026-12-23 20:57:47.185] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.超大建筑狂想曲.希思罗机场.N.G.big.bigger.biggest.s01e04.airports.HDTV.MiniSD-TLF.mkv，分类：Video，大小：324278406 字节
+[2026-12-23 20:57:48.781] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.超级大猫.N.G.super.cat.HDTV.MiniSD-TLF.mkv，分类：Video，大小：323292486 字节
+[2026-12-23 20:57:50.397] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.达尔文的演化远征.N.G.darwins.lost.voyage.HDTV.MiniSD-TLF.mkv，分类：Video，大小：330524533 字节
+[2026-12-23 20:57:52.010] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.远古工程巡礼.卡兹尼神殿.N.G.ancient.megastructures.petra.HDTV.MiniSD-TLF.mkv，分类：Video，大小：328808588 字节
+[2026-12-23 20:57:53.659] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.远古工程巡礼.古罗马圆形竞技场.N.G.ancient.megastructures.the.colosseum.HDTV.MiniSD-TLF.mkv，分类：Video，大小：335556216 字节
+[2026-12-23 20:57:55.817] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.远古工程巡礼.吉萨大金字塔.N.G.ancient.megastructures.the.great.pyramid.MiniSD-TLF.mkv，分类：Video，大小：331663999 字节
+[2026-12-23 20:57:57.938] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.远古工程巡礼.圣保罗大教堂.N.G.ancient.megastructures.st.paul_s.cathedral.HDTV.MiniSD-TLF.mkv，分类：Video，大小：328399061 字节
+[2026-12-23 20:58:00.086] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.远古工程巡礼.沙特尔大教堂.N.G.ancient.megastructures.chartres.HDTV.MiniSD-TLF.mkv，分类：Video，大小：332535651 字节
+[2026-12-23 20:58:02.233] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.远古工程巡礼.阿罕布拉宫.N.G.ancient.megastructures.alhambra.HDTV.MiniSD-TLF.mkv，分类：Video，大小：332719280 字节
+[2026-12-23 20:58:02.233] [INFO] 扫描进度 1225/377927：I:\视频\国家地理\国家地理.远古工程巡礼.马丘比丘.N.G.ancient.megastructures.machu.picchu.HDTV.MiniSD-TLF.mkv
+[2026-12-23 20:58:04.327] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.远古工程巡礼.马丘比丘.N.G.ancient.megastructures.machu.picchu.HDTV.MiniSD-TLF.mkv，分类：Video，大小：323977412 字节
+[2026-12-23 20:58:06.437] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.远征南极.N.G.expedition.antarctica.HDTV.MiniSD-TLF.mkv，分类：Video，大小：325366946 字节
+[2026-12-23 20:58:08.030] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.迪拜-奇迹还是幻影.N.G.dubai.miracle.or.mirage.HDTV.MiniSD-TLF.mkv，分类：Video，大小：325303604 字节
+[2026-12-23 20:58:10.181] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.透视内幕.伊拉克危险地带.N.G.inside.iraqs.killzone.HDTV.MiniSD-TLF.mkv，分类：Video，大小：330483170 字节
+[2026-12-23 20:58:12.329] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.透视内幕.全球地下黑市.N.G.inside.global.underworld.HDTV.MiniSD-TLF.mkv，分类：Video，大小：332854436 字节
+[2026-12-23 20:58:14.517] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.透视内幕.北韩揭密.N.G.inside.uink.HDTV.aac.MiniSD-TLF.mkv，分类：Video，大小：340066547 字节
+[2026-12-23 20:58:16.131] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.透视内幕.器官交易.N.G.inside.the.body.trade.HDTV.MiniSD-TLF.mkv，分类：Video，大小：325011067 字节
+[2026-12-23 20:58:18.303] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.透视内幕.少林寺.N.G.inside.kong.fu.inc.HDTV.MiniSD-TLF.mkv，分类：Video，大小：335410405 字节
+[2026-12-23 20:58:20.405] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.透视内幕.海军陆战队一号.N.G.on.board.marine.one.HDTV.MiniSD-TLF.mkv，分类：Video，大小：324672333 字节
+[2026-12-23 20:58:22.490] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.透视内幕.相扑传承物语.N.G.inside.sumo's.ultimate.clash.HDTV.MiniSD-TLF.mkv，分类：Video，大小：324511989 字节
+[2026-12-23 20:58:24.094] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.透视内幕.空军一号.N.G.on.board.air.force.one.HDTV.MiniSD-TLF.mkv，分类：Video，大小：323546987 字节
+[2026-12-23 20:58:26.219] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.透视内幕.美墨边境战争.N.G.inside.u.s.border.wars.HDTV.MiniSD-TLF.mkv，分类：Video，大小：329032668 字节
+[2026-12-23 20:58:28.076] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.透视内幕.超级航母.N.G.inside.super.carrier.HDTV.MiniSD-TLF.mkv，分类：Video，大小：288043261 字节
+[2026-12-23 20:58:30.164] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.透视紫禁城.上.N.G.inside.the.forbidden.city.e1.secrets.HDTV.MiniSD-TLF.mkv，分类：Video，大小：324624357 字节
+[2026-12-23 20:58:32.254] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.透视紫禁城.下.N.G.inside.the.forbidden.city.e2.survival.HDTV.MiniSD-TLF.mkv，分类：Video，大小：323384808 字节
+[2026-12-23 20:58:34.361] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.重返危机现场.南亚大海啸.N.G.seconds.from.disaster.asian.tsunami.HDTV.MiniSD-TLF.mkv，分类：Video，大小：326204824 字节
+[2026-12-23 20:58:36.445] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.重返危机现场.哥伦比亚号航天飞机爆炸事件.N.G.seconds.from.disaster.columbia's.last.flight.HDTV.MiniSD-TLF.mkv，分类：Video，大小：323505771 字节
+[2026-12-23 20:58:38.001] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.重返危机现场.巴黎火车事故.N.G.seconds.from.disaster.paris.train.crash.HDTV.MiniSD-TLF.mkv，分类：Video，大小：319555852 字节
+[2026-12-23 20:58:39.070] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.重返危机现场.库斯克号潜水艇.N.G.seconds.from.disaster.russia_s.nuclear.sub.nightmare.HDTV.MiniSD-TLF.mkv，分类：Video，大小：163350313 字节
+[2026-12-23 20:58:41.345] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.重返危机现场.德州炼油厂大爆炸.N.G.seconds.from.disaster.texas.oil.explosion.HDTV.MiniSD-TLF.mkv，分类：Video，大小：335562535 字节
+[2026-12-23 20:58:43.449] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.重返危机现场.铁达尼号沉没记.N.G.seconds.from.disaster.titanic.HDTV.MiniSD-TLF.mkv，分类：Video，大小：329493273 字节
+[2026-12-23 20:58:45.100] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.阿拉斯加杀手鲨鱼.N.G.alaskan.killer.shark.HDTV.MiniSD-TLF.mkv，分类：Video，大小：331294725 字节
+[2026-12-23 20:58:47.295] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.非洲七种神秘客.N.G.africas.secret.seven.HDTV.MiniSD-TLF.mkv，分类：Video，大小：333679655 字节
+[2026-12-23 20:58:49.480] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.非洲失落的伊甸园.National.Geographic.Africas.Lost.Eden.2010.HDTV.MiniSD-TLF.mkv，分类：Video，大小：342724227 字节
+[2026-12-23 20:58:51.622] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.非洲部落大观.波科特族.N.G.pokot.the.path.to.manhood.HDTV.MiniSD-TLF.mkv，分类：Video，大小：328725894 字节
+[2026-12-23 20:58:51.622] [INFO] 扫描进度 1250/377927：I:\视频\国家地理\国家地理.非洲部落大观.马赛族.N.G.tribal.odyssey.maasai.HDTV.MiniSD-TLF.mkv
+[2026-12-23 20:58:53.724] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.非洲部落大观.马赛族.N.G.tribal.odyssey.maasai.HDTV.MiniSD-TLF.mkv，分类：Video，大小：327851136 字节
+[2026-12-23 20:58:55.318] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.顶级工厂.保时捷911gt3.N.G.ultimate.factories.porsche.911gt3.HDTV.MiniSD-TLF.mkv，分类：Video，大小：321175238 字节
+[2026-12-23 20:58:57.569] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.鬣狗争霸战.N.G.hyena.bonecrusher.queen.HDTV.MiniSD-TLF.mkv，分类：Video，大小：340651743 字节
+[2026-12-23 20:58:59.798] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.鲨鱼伊甸园.N.G.Shark.Eden.HDTV.MiniSD-TLF.mkv，分类：Video，大小：345619568 字节
+[2026-12-23 20:59:01.929] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.鲨鱼妮可.N.G.shark.nicole.HDTV.MiniSD-TLF.mkv，分类：Video，大小：330415821 字节
+[2026-12-23 20:59:04.098] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.鲨鱼新发现.N.G.sharkville.HDTV.MiniSD-TLF.mkv，分类：Video，大小：334974438 字节
+[2026-12-23 20:59:06.275] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.黑手党风云第一集.风起云涌.N.G.the.mafia.ep01.mafia.what.mafia.HDTV.MiniSD-TLF.mkv，分类：Video，大小：331276782 字节
+[2026-12-23 20:59:07.874] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.黑手党风云第三集.致命背叛.N.G.the.mafia.ep03.the.great.betrayal.HDTV.MiniSD-TLF.mkv，分类：Video，大小：331406220 字节
+[2026-12-23 20:59:10.011] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.黑手党风云第二集.横霸天下.N.G.the.mafia.ep02.going.global.HDTV.MiniSD-TLF.mkv，分类：Video，大小：331672704 字节
+[2026-12-23 20:59:11.755] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.黑手党风云第四集.终极教父.N.G.the.mafia.ep04.the.godfathers.HDTV.MiniSD-TLF.mkv，分类：Video，大小：331768286 字节
+[2026-12-23 20:59:13.857] [DEBUG] 新增文件：I:\视频\国家地理\国家地理.黑海幽魂.N.G.ghost.ships.of.the.black.sea.HDTV.MiniSD-TLF.mkv，分类：Video，大小：323502329 字节
+[2026-12-23 20:59:15.463] [DEBUG] 新增文件：I:\视频\国家地理\尚米榭库斯托海洋探险.重返亚马逊.上.N.G.jean-michel.cousteau.ocean.adventures.return.to.the.amazon.part.1.HDTV.MiniSD-TLF.mkv，分类：Video，大小：322909657 字节
+[2026-12-23 20:59:17.524] [DEBUG] 新增文件：I:\视频\国家地理\尚米榭库斯托海洋探险.重返亚马逊.下.N.G.jean-michel.cousteau.ocean.adventures.return.to.the.amazon.part.2.HDTV.MiniSD-TLF.mkv，分类：Video，大小：318907499 字节
+[2026-12-23 20:59:19.682] [DEBUG] 新增文件：I:\视频\国家地理\尚米谢库斯托海洋探险.库雷岛之旅.下集.N.G.jean-michel.cousteau.ocean.adventures.voyage.to.kure.ep2.HDTV.MiniSD-TLF.mkv，分类：Video，大小：333848981 字节
+[2026-12-23 20:59:21.816] [DEBUG] 新增文件：I:\视频\国家地理\尚米谢库斯托海洋探险.灰鲸迁徙之路.N.G.jean-michel.cousteau.ocean.adventures.the.gray.whale.obstacle.course.HDTV.MiniSD-TLF.mkv，分类：Video，大小：330099000 字节
+[2026-12-23 20:59:23.420] [DEBUG] 新增文件：I:\视频\国家地理\超级搬运机\国家地理.超级城市巡礼.伦敦.N.G.megacities.london.HDTV.MiniSD-TLF.mkv，分类：Video，大小：326978982 字节
+[2026-12-23 20:59:25.056] [DEBUG] 新增文件：I:\视频\国家地理\超级搬运机\国家地理.超级城市巡礼.台北.N.G.megacities.tai.pei.HDTV.MiniSD-TLF.mkv，分类：Video，大小：333400738 字节
+[2026-12-23 20:59:26.686] [DEBUG] 新增文件：I:\视频\国家地理\超级搬运机\国家地理.超级城市巡礼.墨西哥市.N.G.megacities.mexico.city.HDTV.MiniSD-TLF.mkv，分类：Video，大小：330709702 字节
+[2026-12-23 20:59:28.277] [DEBUG] 新增文件：I:\视频\国家地理\超级搬运机\国家地理.超级城市巡礼.纽约.N.G.megacities.new.york.HDTV.MiniSD-TLF.mkv，分类：Video，大小：327024106 字节
+[2026-12-23 20:59:29.889] [DEBUG] 新增文件：I:\视频\国家地理\超级搬运机\国家地理.超级城市巡礼.香港.N.G.megacities.hong.kong.HDTV.MiniSD-TLF.mkv，分类：Video，大小：326358437 字节
+[2026-12-23 20:59:31.518] [DEBUG] 新增文件：I:\视频\国家地理\超级搬运机\国家地理.超级搬运家.搬迁古埃及.N.G.monster.moves.moving.ancient.egypt.HDTV.MiniSD-TLF.mkv，分类：Video，大小：329755318 字节
+[2026-12-23 20:59:33.133] [DEBUG] 新增文件：I:\视频\国家地理\超级搬运机\国家地理.超级搬运家.搬运百吨火车头.N.G.monster.moves.100.tonne.train.HDTV.MiniSD-TLF.mkv，分类：Video，大小：331234436 字节
+[2026-12-23 20:59:34.859] [DEBUG] 新增文件：I:\视频\国家地理\超级搬运机\国家地理.超级搬运家.木质建筑大挑战.N.G.monster.blizzard.battle.HDTV.MiniSD-TLF.mkv，分类：Video，大小：331113864 字节
+[2026-12-23 20:59:36.476] [DEBUG] 新增文件：I:\视频\国家地理\超级搬运机\国家地理.超级搬运家.梦幻房屋.N.G.monster.moves.snake.country.HDTV.MiniSD-TLF.mkv，分类：Video，大小：329927462 字节
+[2026-12-23 20:59:38.115] [DEBUG] 新增文件：I:\视频\国家地理\超级搬运机\国家地理.超级搬运家.紧急转移.N.G.monster.moves.risky.rescues.HDTV.MiniSD-TLF.mkv，分类：Video，大小：330881023 字节
+[2026-12-23 20:59:38.115] [INFO] 扫描进度 1275/377927：I:\视频\国家地理\超级搬运机\国家地理.超级搬运机.深海钻探.N.G.mighty.movers.deep.sea.drillers.HDTV.MiniSD-TLF.mkv
+[2026-12-23 20:59:39.878] [DEBUG] 新增文件：I:\视频\国家地理\超级搬运机\国家地理.超级搬运机.深海钻探.N.G.mighty.movers.deep.sea.drillers.HDTV.MiniSD-TLF.mkv，分类：Video，大小：350209418 字节
+[2026-12-23 20:59:41.762] [DEBUG] 新增文件：I:\视频\国家地理\航空母舰日志\[国家地理]【航空母舰日志：第1集：全员集合】[NGFANS.COM][MP4][中文字幕].mp4，分类：Video，大小：390106040 字节
+[2026-12-23 20:59:43.650] [DEBUG] 新增文件：I:\视频\国家地理\航空母舰日志\[国家地理]【航空母舰日志：第2集：控制混乱】[NGFANS.COM][MP4][中文字幕].mp4，分类：Video，大小：388478456 字节
+[2026-12-23 20:59:45.465] [DEBUG] 新增文件：I:\视频\国家地理\航空母舰日志\[国家地理]【航空母舰日志：第3集：绝对机密】[NGFANS.COM][MP4][中文字幕].mp4，分类：Video，大小：369186479 字节
+[2026-12-23 20:59:47.257] [DEBUG] 新增文件：I:\视频\国家地理\航空母舰日志\[国家地理]【航空母舰日志：第4集：尽其在我】[NGFANS.COM][MP4][中文字幕].mp4，分类：Video，大小：369954692 字节
+[2026-12-23 20:59:49.266] [DEBUG] 新增文件：I:\视频\国家地理\航空母舰日志\[国家地理]【航空母舰日志：第5集：武力展现】[NGFANS.COM][MP4][中文字幕].mp4，分类：Video，大小：399782804 字节
+[2026-12-23 20:59:51.227] [DEBUG] 新增文件：I:\视频\国家地理\航空母舰日志\[国家地理]【航空母舰日志：第6集：日复一日】[NGFANS.COM][MP4][中文字幕].mp4，分类：Video，大小：411359761 字节
+[2026-12-23 20:59:53.191] [DEBUG] 新增文件：I:\视频\国家地理\航空母舰日志\[国家地理]【航空母舰日志：第7集：行礼如仪】[NGFANS.COM][MP4][中文字幕].mp4，分类：Video，大小：399804922 字节
+[2026-12-23 20:59:53.217] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Iran.jpg，分类：Image，大小：108563 字节
+[2026-12-23 20:59:53.222] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Israel.jpg，分类：Image，大小：49058 字节
+[2026-12-23 20:59:53.244] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Istanbul, Turkey.jpg，分类：Image，大小：60942 字节
+[2026-12-23 20:59:53.249] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Jiddah, Saudi Arabia.jpg，分类：Image，大小：144547 字节
+[2026-12-23 20:59:53.254] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Jodhpur, India.jpg，分类：Image，大小：140933 字节
+[2026-12-23 20:59:53.260] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Jodhpur, India1.jpg，分类：Image，大小：161751 字节
+[2026-12-23 20:59:53.265] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Kabul, Afghanistan.jpg，分类：Image，大小：57192 字节
+[2026-12-23 20:59:53.270] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Kalahari Gemsbok National Park, South Africa.jpg，分类：Image，大小：148191 字节
+[2026-12-23 20:59:53.289] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Karakoram Range, Pakistan.jpg，分类：Image，大小：150486 字节
+[2026-12-23 20:59:53.294] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Kashmir region, Asia .jpg，分类：Image，大小：155052 字节
+[2026-12-23 20:59:53.299] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Kashmir region, Asia.jpg，分类：Image，大小：130664 字节
+[2026-12-23 20:59:53.304] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Kashmir, India.jpg，分类：Image，大小：135714 字节
+[2026-12-23 20:59:53.310] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Kashmir, India1.jpg，分类：Image，大小：156521 字节
+[2026-12-23 20:59:53.315] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Kashmir, India2.jpg，分类：Image，大小：120630 字节
+[2026-12-23 20:59:53.320] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Kashmir, India3.jpg，分类：Image，大小：108325 字节
+[2026-12-23 20:59:53.337] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Kashmir, India4.jpg，分类：Image，大小：313999 字节
+[2026-12-23 20:59:53.344] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Kazakhstan.jpg，分类：Image，大小：213219 字节
+[2026-12-23 20:59:53.344] [INFO] 扫描进度 1300/377927：I:\视频\国家地理\美国国家地理图片\go1\Kenya.jpg
+[2026-12-23 20:59:53.349] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Kenya.jpg，分类：Image，大小：161693 字节
+[2026-12-23 20:59:53.355] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Kerala State, India.jpg，分类：Image，大小：201826 字节
+[2026-12-23 20:59:53.361] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Khuzestan Province, Iran.jpg，分类：Image，大小：199759 字节
+[2026-12-23 20:59:53.367] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Kimbe Bay, Papua New.jpg，分类：Image，大小：126878 字节
+[2026-12-23 20:59:53.372] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Kodiak Island, Alaska.jpg，分类：Image，大小：221517 字节
+[2026-12-23 20:59:53.378] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Kodiak, Alaska.jpg，分类：Image，大小：182404 字节
+[2026-12-23 20:59:53.384] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Kolombangara Island, Solomon Islands.jpg，分类：Image，大小：155558 字节
+[2026-12-23 20:59:53.389] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Kongou Falls, Gabon.jpg，分类：Image，大小：214977 字节
+[2026-12-23 20:59:53.395] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Kubus Mountain, Antarctica.jpg，分类：Image，大小：64775 字节
+[2026-12-23 20:59:53.400] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Kyoto, Japan.jpg，分类：Image，大小：198339 字节
+[2026-12-23 20:59:53.406] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Kyoto, Japan1.jpg，分类：Image，大小：123436 字节
+[2026-12-23 20:59:53.411] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Kyrgyzstan.jpg，分类：Image，大小：165545 字节
+[2026-12-23 20:59:53.419] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Laguna Hills, California.jpg，分类：Image，大小：126331 字节
+[2026-12-23 20:59:53.425] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Lahore, Pakistan.jpg，分类：Image，大小：191411 字节
+[2026-12-23 20:59:53.431] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Lake Baikal, Russia .jpg，分类：Image，大小：159007 字节
+[2026-12-23 20:59:53.436] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Laos.jpg，分类：Image，大小：85753 字节
+[2026-12-23 20:59:53.441] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Laytown, Ireland.jpg，分类：Image，大小：154216 字节
+[2026-12-23 20:59:53.449] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Leshan, People’s Republic of China.jpg，分类：Image，大小：181505 字节
+[2026-12-23 20:59:53.456] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Lisse, Netherlands.jpg，分类：Image，大小：389464 字节
+[2026-12-23 20:59:53.463] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\London, England.jpg，分类：Image，大小：158182 字节
+[2026-12-23 20:59:53.468] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\London, England1.jpg，分类：Image，大小：123391 字节
+[2026-12-23 20:59:53.473] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Los Angeles, California.jpg，分类：Image，大小：111871 字节
+[2026-12-23 20:59:53.480] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Lower Ausable Lake, Adirondack Mountains, New York.jpg，分类：Image，大小：160593 字节
+[2026-12-23 20:59:53.486] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Loyalton, California.jpg，分类：Image，大小：138646 字节
+[2026-12-23 20:59:53.492] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Lukulu, Zambia.jpg，分类：Image，大小：109833 字节
+[2026-12-23 20:59:53.492] [INFO] 扫描进度 1325/377927：I:\视频\国家地理\美国国家地理图片\go1\Luxor, Egypt.jpg
+[2026-12-23 20:59:53.498] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Luxor, Egypt.jpg，分类：Image，大小：221249 字节
+[2026-12-23 20:59:53.504] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Léfini Faunal Reserve, Congo.jpg，分类：Image，大小：151474 字节
+[2026-12-23 20:59:53.510] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Machu Picchu, Peru.jpg，分类：Image，大小：137070 字节
+[2026-12-23 20:59:53.516] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Madagascar.jpg，分类：Image，大小：313920 字节
+[2026-12-23 20:59:53.522] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Madhav National Park, India.jpg，分类：Image，大小：92427 字节
+[2026-12-23 20:59:53.529] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Makao village, Congo.jpg，分类：Image，大小：172398 字节
+[2026-12-23 20:59:53.535] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Malaysia.jpg，分类：Image，大小：129210 字节
+[2026-12-23 20:59:53.541] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Malheur, Oregon.jpg，分类：Image，大小：185439 字节
+[2026-12-23 20:59:53.547] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Manana Island, Maine.jpg，分类：Image，大小：194887 字节
+[2026-12-23 20:59:53.552] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Mangalore, India.jpg，分类：Image，大小：123640 字节
+[2026-12-23 20:59:53.559] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Manicaragua, Cuba.jpg，分类：Image，大小：134239 字节
+[2026-12-23 20:59:53.565] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Marrakesh, Moracco.jpg，分类：Image，大小：262329 字节
+[2026-12-23 20:59:53.570] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Marrakesh, Morocco.jpg，分类：Image，大小：172749 字节
+[2026-12-23 20:59:53.576] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Maryland Piedmont, U.S..jpg，分类：Image，大小：142757 字节
+[2026-12-23 20:59:53.581] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Maui, Hawaii.jpg，分类：Image，大小：137505 字节
+[2026-12-23 20:59:53.586] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Mauna Ulu, Hawaii.jpg，分类：Image，大小：123162 字节
+[2026-12-23 20:59:53.592] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Maymyo, Myanmar (Burma).jpg，分类：Image，大小：142557 字节
+[2026-12-23 20:59:53.598] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Mbeli Bai (clearing), Congo.jpg，分类：Image，大小：263698 字节
+[2026-12-23 20:59:53.603] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\McCarthy, Alaska.jpg，分类：Image，大小：68898 字节
+[2026-12-23 20:59:53.609] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Meiktila, Myanmar (Burma).jpg，分类：Image，大小：121333 字节
+[2026-12-23 20:59:53.614] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Mekong Delta, Vietnam.jpg，分类：Image，大小：142465 字节
+[2026-12-23 20:59:53.619] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Mentone, Texas.jpg，分类：Image，大小：153415 字节
+[2026-12-23 20:59:53.626] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Mentone, Texas1.jpg，分类：Image，大小：159182 字节
+[2026-12-23 20:59:53.631] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Mentone, Texas2.jpg，分类：Image，大小：148524 字节
+[2026-12-23 20:59:53.636] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Michigan.jpg，分类：Image，大小：92628 字节
+[2026-12-23 20:59:53.636] [INFO] 扫描进度 1350/377927：I:\视频\国家地理\美国国家地理图片\go1\Midway Islands.jpg
+[2026-12-23 20:59:53.641] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Midway Islands.jpg，分类：Image，大小：123142 字节
+[2026-12-23 20:59:53.648] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Milky Way.jpg，分类：Image，大小：248756 字节
+[2026-12-23 20:59:53.654] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Minnesota .jpg，分类：Image，大小：161488 字节
+[2026-12-23 20:59:53.660] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Minnesota.jpg，分类：Image，大小：43276 字节
+[2026-12-23 20:59:53.666] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Minnies Lake, Georgia.jpg，分类：Image，大小：260562 字节
+[2026-12-23 20:59:53.673] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Missouri Breaks region, Montana.jpg，分类：Image，大小：221723 字节
+[2026-12-23 20:59:53.679] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Missouri Breaks region, Montana1.jpg，分类：Image，大小：107563 字节
+[2026-12-23 20:59:53.684] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Missouri River, Montana.jpg，分类：Image，大小：178731 字节
+[2026-12-23 20:59:53.689] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Monaco.jpg，分类：Image，大小：54851 字节
+[2026-12-23 20:59:53.694] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Monaco1.jpg，分类：Image，大小：109907 字节
+[2026-12-23 20:59:53.700] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Monhegan Island, Maine.jpg，分类：Image，大小：153926 字节
+[2026-12-23 20:59:53.706] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Monhegan Island, Maine1.jpg，分类：Image，大小：193382 字节
+[2026-12-23 20:59:53.711] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Mont-Saint-Michel, France.jpg，分类：Image，大小：75372 字节
+[2026-12-23 20:59:53.716] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Montreal, Quebec, Canada.jpg，分类：Image，大小：165377 字节
+[2026-12-23 20:59:53.721] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Montserrat.jpg，分类：Image，大小：93125 字节
+[2026-12-23 20:59:53.730] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Montserrat1.jpg，分类：Image，大小：94148 字节
+[2026-12-23 20:59:53.736] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Montserrat2.jpg，分类：Image，大小：86339 字节
+[2026-12-23 20:59:53.742] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Montserrat3.jpg，分类：Image，大小：92065 字节
+[2026-12-23 20:59:53.747] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Moorea, French Polynesia.jpg，分类：Image，大小：95644 字节
+[2026-12-23 20:59:53.752] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Moorea, Society Islands, French Polynesia.jpg，分类：Image，大小：204705 字节
+[2026-12-23 20:59:53.758] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Moscow, Russia.jpg，分类：Image，大小：74825 字节
+[2026-12-23 20:59:53.763] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Moscow, Russia1.jpg，分类：Image，大小：98228 字节
+[2026-12-23 20:59:53.768] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Moscow, Russia2.jpg，分类：Image，大小：130741 字节
+[2026-12-23 20:59:53.774] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Mostar, Bosnia and Herzegovina.jpg，分类：Image，大小：306678 字节
+[2026-12-23 20:59:53.781] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Mount Analavelona, Madagascar .jpg，分类：Image，大小：255056 字节
+[2026-12-23 20:59:53.781] [INFO] 扫描进度 1375/377927：I:\视频\国家地理\美国国家地理图片\go1\Mount Baker, Washington.jpg
+[2026-12-23 20:59:53.786] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Mount Baker, Washington.jpg，分类：Image，大小：147001 字节
+[2026-12-23 20:59:53.800] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Mount Fuji, Japan.jpg，分类：Image，大小：77533 字节
+[2026-12-23 20:59:53.818] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Mount Hood, Oregon.jpg，分类：Image，大小：127137 字节
+[2026-12-23 20:59:53.823] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Mount Popocatépetl, Mexico.jpg，分类：Image，大小：94128 字节
+[2026-12-23 20:59:53.829] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Mount Rainier, Washington.jpg，分类：Image，大小：179050 字节
+[2026-12-23 20:59:53.835] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Mumbai (Bombay), India.jpg，分类：Image，大小：132545 字节
+[2026-12-23 20:59:53.840] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Naples, Italy.jpg，分类：Image，大小：93090 字节
+[2026-12-23 20:59:53.846] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Naples, Italy1.jpg，分类：Image，大小：161439 字节
+[2026-12-23 20:59:53.852] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\National Geographic Society headquarters, Washington, D.C..jpg，分类：Image，大小：201482 字节
+[2026-12-23 20:59:53.859] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Near Amboseli National Park, Kenya.jpg，分类：Image，大小：104891 字节
+[2026-12-23 20:59:53.864] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Near Cedar Mountain Virginia.jpg，分类：Image，大小：40883 字节
+[2026-12-23 20:59:53.870] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Near Ceres, South Africa.jpg，分类：Image，大小：231364 字节
+[2026-12-23 20:59:53.875] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Near Chandpur, Bangladesh.jpg，分类：Image，大小：85866 字节
+[2026-12-23 20:59:53.883] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Near Darjiling, India.jpg，分类：Image，大小：189300 字节
+[2026-12-23 20:59:53.888] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Near Fachi, Niger .jpg，分类：Image，大小：83278 字节
+[2026-12-23 20:59:53.893] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Near Fasad, Oman.jpg，分类：Image，大小：129577 字节
+[2026-12-23 20:59:53.898] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Near Ghanzi, Botswana.jpg，分类：Image，大小：191730 字节
+[2026-12-23 20:59:53.903] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Near Halls Creek, Australia.jpg，分类：Image，大小：157261 字节
+[2026-12-23 20:59:53.909] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Near Humpata, Angola.jpg，分类：Image，大小：71724 字节
+[2026-12-23 20:59:53.915] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Near Minkébé Reserve, Gabon.jpg，分类：Image，大小：184870 字节
+[2026-12-23 20:59:53.920] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Near Mount Pinatubo, Philippines.jpg，分类：Image，大小：182458 字节
+[2026-12-23 20:59:53.925] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Near Muscat, Oman.jpg，分类：Image，大小：164442 字节
+[2026-12-23 20:59:53.931] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Near Nizwa, Oman.jpg，分类：Image，大小：116352 字节
+[2026-12-23 20:59:53.936] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Near Ogallala, Nebraska.jpg，分类：Image，大小：88107 字节
+[2026-12-23 20:59:53.942] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Near Seligman, Arizona.jpg，分类：Image，大小：124911 字节
+[2026-12-23 20:59:53.942] [INFO] 扫描进度 1400/377927：I:\视频\国家地理\美国国家地理图片\go1\Near Truxton, Arizona.jpg
+[2026-12-23 20:59:53.948] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Near Truxton, Arizona.jpg，分类：Image，大小：90581 字节
+[2026-12-23 20:59:53.953] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Near Walton, Nebraska.jpg，分类：Image，大小：160267 字节
+[2026-12-23 20:59:53.959] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Near Willow City, Texas.jpg，分类：Image，大小：129186 字节
+[2026-12-23 20:59:53.965] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Nebraska.jpg，分类：Image，大小：137836 字节
+[2026-12-23 20:59:53.976] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Nepa.jpg，分类：Image，大小：969431 字节
+[2026-12-23 20:59:53.981] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Nepal.jpg，分类：Image，大小：192379 字节
+[2026-12-23 20:59:53.987] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Nepal1.jpg，分类：Image，大小：189210 字节
+[2026-12-23 20:59:53.996] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Nepal2.jpg，分类：Image，大小：825793 字节
+[2026-12-23 20:59:54.001] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Nepal3.jpg，分类：Image，大小：118110 字节
+[2026-12-23 20:59:54.008] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Netherlands.jpg，分类：Image，大小：203477 字节
+[2026-12-23 20:59:54.014] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Nevado Ampato, Andes Mountains, Peru.jpg，分类：Image，大小：170312 字节
+[2026-12-23 20:59:54.019] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Nevado Ampato, Andes Mountains, Peru1.jpg，分类：Image，大小：195698 字节
+[2026-12-23 20:59:54.024] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Nevado Ampato, Andes Mountains, Peru2.jpg，分类：Image，大小：37181 字节
+[2026-12-23 20:59:54.030] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\New River Gorge, West Virginia.jpg，分类：Image，大小：79732 字节
+[2026-12-23 20:59:54.034] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\New River Gorge, West Virginia1.jpg，分类：Image，大小：143669 字节
+[2026-12-23 20:59:54.041] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\New River, North Carolina.jpg，分类：Image，大小：167025 字节
+[2026-12-23 20:59:54.046] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\New York .jpg，分类：Image，大小：72720 字节
+[2026-12-23 20:59:54.052] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\New York, NY.jpg，分类：Image，大小：260977 字节
+[2026-12-23 20:59:54.058] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\New York.jpg，分类：Image，大小：125194 字节
+[2026-12-23 20:59:54.065] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\New York1.jpg，分类：Image，大小：226314 字节
+[2026-12-23 20:59:54.071] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\New York2.jpg，分类：Image，大小：222884 字节
+[2026-12-23 20:59:54.077] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\New York3.jpg，分类：Image，大小：101024 字节
+[2026-12-23 20:59:54.082] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\New York4.jpg，分类：Image，大小：123952 字节
+[2026-12-23 20:59:54.087] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\New York5.jpg，分类：Image，大小：153945 字节
+[2026-12-23 20:59:54.092] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\NGM1996_09p134-5.jpg，分类：Image，大小：176297 字节
+[2026-12-23 20:59:54.092] [INFO] 扫描进度 1425/377927：I:\视频\国家地理\美国国家地理图片\go1\NGM2001_02p106-7.jpg
+[2026-12-23 20:59:54.098] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\NGM2001_02p106-7.jpg，分类：Image，大小：126937 字节
+[2026-12-23 20:59:54.103] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Niigata, Japan.jpg，分类：Image，大小：93810 字节
+[2026-12-23 20:59:54.108] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Noatak River Valley Alaska.jpg，分类：Image，大小：110329 字节
+[2026-12-23 20:59:54.113] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\North Atlantic Ocean.jpg，分类：Image，大小：107860 字节
+[2026-12-23 20:59:54.118] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Northern Italy.jpg，分类：Image，大小：200457 字节
+[2026-12-23 20:59:54.124] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Northern Kenya.jpg，分类：Image，大小：92093 字节
+[2026-12-23 20:59:54.129] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Northern Norway .jpg，分类：Image，大小：138690 字节
+[2026-12-23 20:59:54.134] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Northwest Territories, Canada.jpg，分类：Image，大小：112405 字节
+[2026-12-23 20:59:54.141] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Northwestern Cambodia.jpg，分类：Image，大小：314245 字节
+[2026-12-23 20:59:54.147] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Nova Scotia, Canada1916.jpg，分类：Image，大小：142932 字节
+[2026-12-23 20:59:54.154] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Nullarbor Plain, Australia.jpg，分类：Image，大小：230309 字节
+[2026-12-23 20:59:54.159] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Nyae Nyae Conservancy, Namibia.jpg，分类：Image，大小：85410 字节
+[2026-12-23 20:59:54.165] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Odzala National Park, Republic of Congo.jpg，分类：Image，大小：70463 字节
+[2026-12-23 20:59:54.169] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Odzala National Park, Republic of the Congo.jpg，分类：Image，大小：90787 字节
+[2026-12-23 20:59:54.176] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Okavango Delta, Botswana.jpg，分类：Image，大小：117978 字节
+[2026-12-23 20:59:54.181] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Okavango Delta, Botswana1.jpg，分类：Image，大小：145037 字节
+[2026-12-23 20:59:54.186] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Okavango Delta, Botswana2.jpg，分类：Image，大小：138151 字节
+[2026-12-23 20:59:54.192] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Olympic Peninsula, Washington.jpg，分类：Image，大小：115666 字节
+[2026-12-23 20:59:54.198] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Oman.jpg，分类：Image，大小：167675 字节
+[2026-12-23 20:59:54.203] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Oman1.jpg，分类：Image，大小：245962 字节
+[2026-12-23 20:59:54.210] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Oregon's Kalmiopsis Wilderness.jpg，分类：Image，大小：340780 字节
+[2026-12-23 20:59:54.215] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Oregon.jpg，分类：Image，大小：62121 字节
+[2026-12-23 20:59:54.221] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Organ Pipe Cactus National Monument, Arizona.jpg，分类：Image，大小：288905 字节
+[2026-12-23 20:59:54.227] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Orinoco River Basin, South America.jpg，分类：Image，大小：242578 字节
+[2026-12-23 20:59:54.234] [DEBUG] 新增文件：I:\视频\国家地理\美国国家地理图片\go1\Orinoco River Basin, Venezuela.jpg，分类：Image，大小：329533 字节
+[2026-12-23 20:59:54.234] [INFO] 扫描进度 1450/377927：I:\视频\国家地理\终极工厂\[GTFrank][终极工厂·UPS优比速快递]National.Geographic.Ultimate.Factories.UPS.Speed.Delivery.HDTV.720p.x264.AC3.5.1.mkv
+[2026-12-23 20:59:54.246] [DEBUG] 新增文件：I:\视频\国家地理\终极工厂\[GTFrank][终极工厂·UPS优比速快递]National.Geographic.Ultimate.Factories.UPS.Speed.Delivery.HDTV.720p.x264.AC3.5.1.mkv，分类：Video，大小：1173400022 字节
+[2026-12-23 20:59:54.246] [DEBUG] 新增文件：I:\视频\国家地理\终极工厂\[GTFrank][终极工厂·卡特皮勒重卡]National.Geographic.Ultimate.Factories.Caterpillar.HDTV.720p.x264.AC3.5.1.mkv，分类：Video，大小：1565127618 字节
+[2026-12-23 20:59:54.247] [DEBUG] 新增文件：I:\视频\国家地理\终极工厂\[GTFrank][终极工厂·宝马跑车]National.Geographic.Ultimate.Factories.BMW.HDTV.720p.x264.AC3.5.1.mkv，分类：Video，大小：1631638254 字节
+[2026-12-23 20:59:54.247] [DEBUG] 新增文件：I:\视频\国家地理\终极工厂\[GTFrank][终极工厂·林宝坚尼跑车]National.Geographic.Ultimate.Factories.Lamborghini.HDTV.720p.x264.AC3.5.1.mkv，分类：Video，大小：1620263820 字节
+[2026-12-23 20:59:54.247] [DEBUG] 新增文件：I:\视频\国家地理\终极工厂\[GTFrank][终极工厂·消防车]National.Geographic.Ultimate.Factories.Fire.Truck.HDTV.720p.x264.AC3.5.1.mkv，分类：Video，大小：1173460807 字节
+[2026-12-23 20:59:54.247] [DEBUG] 新增文件：I:\视频\国家地理\终极工厂\[GTFrank][终极工厂·温尼巴格露营车]National.Geographic.Ultimate.Factories.Winnebargo.HDTV.720p.x264.AC3.5.1.mkv，分类：Video，大小：1565078212 字节
+[2026-12-23 20:59:54.247] [DEBUG] 新增文件：I:\视频\国家地理\终极工厂\[GTFrank][终极工厂·科尔维特跑车]National.Geographic.Ultimate.Factories.Corvette.HDTV.720p.x264.AC3.5.1.mkv，分类：Video，大小：1566631547 字节
+[2026-12-23 20:59:54.247] [DEBUG] 新增文件：I:\视频\国家地理\终极工厂\[GTFrank][终极工厂·阿尔派装甲车]National.Geographic.Ultimate.Factories.Alpine.Armored.Vehicles.HDTV.720p.x264.AC3.5.1.mkv，分类：Video，大小：1171836118 字节
+[2026-12-23 20:59:55.954] [DEBUG] 新增文件：I:\视频\国家地理\终极工厂\国家地理.终极工厂.强鹿收割机.N.G.ultimate.factories.john.deer.HDTV.MiniSD-TLF.mkv，分类：Video，大小：333391393 字节
+[2026-12-23 20:59:57.527] [DEBUG] 新增文件：I:\视频\国家地理\终极工厂\国家地理.终极工厂.阿帕奇直升机.N.G.ultimate.factories.apache.helicopters.BD.MiniSD-TLF.mkv，分类：Video，大小：321328717 字节
+[2026-12-23 20:59:59.190] [DEBUG] 新增文件：I:\视频\国家地理\终极工厂\国家地理.超级工厂.优比速快递.N.G.megafactories.high.speed.delivery.HDTV.MiniSD-TLF.mkv，分类：Video，大小：331936280 字节
+[2026-12-23 21:00:00.817] [DEBUG] 新增文件：I:\视频\国家地理\终极工厂\国家地理.超级工厂.克尔维特跑车.N.G.megafactories.corvette.HDTV.MiniSD-TLF.mkv，分类：Video，大小：335917424 字节
+[2026-12-23 21:00:02.366] [DEBUG] 新增文件：I:\视频\国家地理\终极工厂\国家地理.超级工厂.兰博基尼.N.G.ultimate.factories.lamborghini.HDTV.MiniSD-TLF.mkv，分类：Video，大小：314614090 字节
+[2026-12-23 21:00:03.946] [DEBUG] 新增文件：I:\视频\国家地理\终极工厂\国家地理.超级工厂.劳斯莱斯.N.G.Ultimate.Factories.Rolls-Royce.HDTV.MiniSD-TLF.mkv，分类：Video，大小：319305944 字节
+[2026-12-23 21:00:05.612] [DEBUG] 新增文件：I:\视频\国家地理\终极工厂\国家地理.超级工厂.奥迪.N.G.ultimate.factories.audi.HDTV.MiniSD-TLF.mkv，分类：Video，大小：322452158 字节
+[2026-12-23 21:00:07.225] [DEBUG] 新增文件：I:\视频\国家地理\终极工厂\国家地理.超级工厂.法拉利跑车.N.G.megafactories.ferrari.HDTV.MiniSD-TLF.mkv，分类：Video，大小：319081725 字节
+[2026-12-23 21:00:08.835] [DEBUG] 新增文件：I:\视频\国家地理\空中浩劫\国家地理.空中浩劫.华航611号班机.N.G.air.crash.investigation.s06e03.shattered.in.seconds.HDTV.MiniSD-TLF.mkv，分类：Video，大小：326443885 字节
+[2026-12-23 21:00:10.557] [DEBUG] 新增文件：I:\视频\国家地理\空中浩劫\国家地理.空中浩劫.南部风暴.N.G.air.crash.investigation.southern.storm.HDTV.MiniSD-TLF.mkv，分类：Video，大小：327645569 字节
+[2026-12-23 21:00:12.131] [DEBUG] 新增文件：I:\视频\国家地理\空中浩劫\国家地理.空中浩劫.天伦恶梦.N.G.air.crash.investigation.kid.in.the.cockpit.HDTV.MiniSD-TLF.mkv，分类：Video，大小：321766724 字节
+[2026-12-23 21:00:13.745] [DEBUG] 新增文件：I:\视频\国家地理\空中浩劫\国家地理.空中浩劫.致命撞机.N.G.air.crash.investigation.collision.over.la.HDTV.MiniSD-TLF.mkv，分类：Video，大小：328080452 字节
+[2026-12-23 21:00:13.745] [INFO] 扫描进度 1475/377927：I:\视频\国家地理\空中浩劫\国家地理.空中浩劫.飞行员与飞机.N.G.air.crash.investigation.pilot.vs.plane.HDTV.MiniSD-TLF.mkv
+[2026-12-23 21:00:15.311] [DEBUG] 新增文件：I:\视频\国家地理\空中浩劫\国家地理.空中浩劫.飞行员与飞机.N.G.air.crash.investigation.pilot.vs.plane.HDTV.MiniSD-TLF.mkv，分类：Video，大小：325760457 字节
+[2026-12-23 21:00:17.115] [DEBUG] 新增文件：I:\视频\国家地理\已知的宇宙\[国家地理频道：已知的宇宙.第三季].National.Geographic.Channel.Known.Universe.2011.3x01.Surviving.Outer.Space.2011-HDTV.XviD-FQM.avi，分类：Video，大小：367259046 字节
+[2026-12-23 21:00:18.912] [DEBUG] 新增文件：I:\视频\国家地理\已知的宇宙\[国家地理频道：已知的宇宙.第三季].National.Geographic.Channel.Known.Universe.3x02.Treasure.Hunt.2011-HDTV.XviD-FQM.avi，分类：Video，大小：366821978 字节
+[2026-12-23 21:00:20.721] [DEBUG] 新增文件：I:\视频\国家地理\已知的宇宙\[国家地理频道：已知的宇宙.第三季].National.Geographic.Channel.Known.Universe.3x04.Extreme.Space.Tech.2011-HDTV.XviD-FQM.avi，分类：Video，大小：367180036 字节
+[2026-12-23 21:00:20.722] [DEBUG] 新增文件：I:\视频\国家地理\已知的宇宙\[国家地理：已知的宇宙].Known.Universe.1x01.The.Fastest.720p.HDTV.x264.mkv，分类：Video，大小：1173952760 字节
+[2026-12-23 21:00:23.110] [DEBUG] 新增文件：I:\视频\国家地理\已知的宇宙\[国家地理：已知的宇宙].Known.Universe.1x01.The.Most.Explosive.PDTV.XviD-Ekolb.avi，分类：Video，大小：487688192 字节
+[2026-12-23 21:00:23.110] [DEBUG] 新增文件：I:\视频\国家地理\已知的宇宙\[国家地理：已知的宇宙].Known.Universe.1x02.The.Biggest.And.Smallest.720p.HDTV.x264.mkv，分类：Video，大小：1173807419 字节
+[2026-12-23 21:00:25.507] [DEBUG] 新增文件：I:\视频\国家地理\已知的宇宙\[国家地理：已知的宇宙].Known.Universe.1x02.The.Biggest.And.Smallest.PDTV.XviD-Ekolb.avi，分类：Video，大小：487612416 字节
+[2026-12-23 21:00:27.874] [DEBUG] 新增文件：I:\视频\国家地理\已知的宇宙\[国家地理：已知的宇宙].Known.Universe.1x03.The.Fastest.PDTV.XviD-Ekolb.avi，分类：Video，大小：487688192 字节
+[2026-12-23 21:00:27.874] [DEBUG] 新增文件：I:\视频\国家地理\已知的宇宙\[国家地理：已知的宇宙].Known.Universe.1x03.The.Most.Explosive.720p.HDTV.x264.mkv，分类：Video，大小：1174142224 字节
+[2026-12-23 21:00:27.874] [DEBUG] 新增文件：I:\视频\国家地理\已知的宇宙\[国家地理：已知的宇宙].Known.Universe.2x01.Cosmic.Collisions.720p.HDTV.x264-aAF.mkv，分类：Video，大小：1172488487 字节
+[2026-12-23 21:00:29.785] [DEBUG] 新增文件：I:\视频\国家地理\已知的宇宙\[国家地理：已知的宇宙].Known.Universe.2x01.Cosmic.Collisions.HDTV.XviD-aAF.avi，分类：Video，大小：367720448 字节
+[2026-12-23 21:00:29.785] [DEBUG] 新增文件：I:\视频\国家地理\已知的宇宙\[国家地理：已知的宇宙].Known.Universe.2x02.Stellar.Storms.720p.HDTV.x264-DHD.mkv，分类：Video，大小：1173163293 字节
+[2026-12-23 21:00:31.660] [DEBUG] 新增文件：I:\视频\国家地理\已知的宇宙\[国家地理：已知的宇宙].Known.Universe.2x02.Stellar.Storms.HDTV.XviD-FQM.avi，分类：Video，大小：367092918 字节
+[2026-12-23 21:00:31.661] [DEBUG] 新增文件：I:\视频\国家地理\已知的宇宙\[国家地理：已知的宇宙].Known.Universe.2x03.Alien.Contact.720p.HDTV.x264-DHD.mkv，分类：Video，大小：1172953282 字节
+[2026-12-23 21:00:33.466] [DEBUG] 新增文件：I:\视频\国家地理\已知的宇宙\[国家地理：已知的宇宙].Known.Universe.2x03.Alien.Contact.HDTV.XviD-FQM.avi，分类：Video，大小：367291682 字节
+[2026-12-23 21:00:33.466] [DEBUG] 新增文件：I:\视频\国家地理\已知的宇宙\[国家地理：已知的宇宙].Known.Universe.2x04.Decoding.The.Skies.720p.HDTV.x264-DHD.mkv，分类：Video，大小：1173174098 字节
+[2026-12-23 21:00:35.270] [DEBUG] 新增文件：I:\视频\国家地理\已知的宇宙\[国家地理：已知的宇宙].Known.Universe.2x04.Decoding.The.Skies.HDTV.XviD-FQM.avi，分类：Video，大小：367138328 字节
+[2026-12-23 21:00:35.270] [DEBUG] 新增文件：I:\视频\国家地理\已知的宇宙\[国家地理：已知的宇宙].Known.Universe.2x05.Final.Frontiers.720p.HDTV.x264-DHD.mkv，分类：Video，大小：1173452587 字节
+[2026-12-23 21:00:37.075] [DEBUG] 新增文件：I:\视频\国家地理\已知的宇宙\[国家地理：已知的宇宙].Known.Universe.2x05.Final.Frontiers.HDTV.XviD-FQM.avi，分类：Video，大小：366985494 字节
+[2026-12-23 21:00:37.075] [DEBUG] 新增文件：I:\视频\国家地理\已知的宇宙\[国家地理：已知的宇宙].Known.Universe.2x06.Cosmic.Fury.720p.HDTV.x264-DHD.mkv，分类：Video，大小：1174294956 字节
+[2026-12-23 21:00:37.075] [INFO] 扫描进度 1500/377927：I:\视频\国家地理\已知的宇宙\[国家地理：已知的宇宙].Known.Universe.2x06.Cosmic.Fury.HDTV.XviD-FQM.avi
+[2026-12-23 21:00:38.863] [DEBUG] 新增文件：I:\视频\国家地理\已知的宇宙\[国家地理：已知的宇宙].Known.Universe.2x06.Cosmic.Fury.HDTV.XviD-FQM.avi，分类：Video，大小：367297326 字节
+[2026-12-23 21:00:38.864] [DEBUG] 新增文件：I:\视频\国家地理\国家地理：万里长城\[国家地理.万里长城.蒙古入侵].National.Geographic.Great.Wall.Of.China.Mongol.Invaders.720p.HDTV.x264-DiCH.mkv，分类：Video，大小：1173418886 字节
+[2026-12-23 21:00:40.473] [DEBUG] 新增文件：I:\视频\国家地理\十万火急系列\国家地理.十万火急系列.丛林救援.N.G.situation.critical.sas.jungle.rescue.HDTV.MiniSD-TLF.mkv，分类：Video，大小：308046024 字节
+[2026-12-23 21:00:42.105] [DEBUG] 新增文件：I:\视频\国家地理\十万火急系列\国家地理.十万火急系列.塔利班暴动.N.G.situation.critical.taliban.uprising.HDTV.MiniSD-TLF.mkv，分类：Video，大小：330653381 字节
+[2026-12-23 21:00:43.743] [DEBUG] 新增文件：I:\视频\国家地理\十万火急系列\国家地理.十万火急系列.抢救飞行员.N.G.situation.critical.downed.pilot.HDTV.MiniSD-TLF.mkv，分类：Video，大小：331854263 字节
+[2026-12-23 21:00:45.369] [DEBUG] 新增文件：I:\视频\国家地理\十万火急系列\国家地理.十万火急系列.莫斯科剧院人质事件.N.G.situation.critical.moscow.theatre.siege.HDTV.MiniSD-TLF.mkv，分类：Video，大小：330493609 字节
+[2026-12-23 21:00:45.384] [DEBUG] 新增文件：I:\视频\国家地理\伟大工程巡礼\[国家地理.伟大工程巡礼系列E01.里根号超级航母]National.Geographic.Megastructures.Supercarrier.USS.Ronald.Reagan.720p.HDTV.x264-DHD.mkv，分类：Video，大小：1173184156 字节
+[2026-12-23 21:00:45.384] [DEBUG] 新增文件：I:\视频\国家地理\伟大工程巡礼\[国家地理.伟大工程巡礼系列E22.鹿特丹港].National.Geographic.Megastructures.Port.of.Rotterdam.720p.HDTV.x264-DiCH.mkv，分类：Video，大小：1173315632 字节
+[2026-12-23 21:00:45.384] [DEBUG] 新增文件：I:\视频\国家地理\伟大工程巡礼\[国家地理.伟大工程巡礼系列E23.C-5运输机].National.Geographic.Megastructures.Megaplane.720p.HDTV.x264-DiCH.mkv，分类：Video，大小：1173836587 字节
+[2026-12-23 21:00:45.384] [DEBUG] 新增文件：I:\视频\国家地理\伟大工程巡礼\[国家地理.伟大工程巡礼系列E25.空客A380]National.Geographic.MegaStructures.Airbus.A380.720p.HDTV-CMCT.avi，分类：Video，大小：1467783168 字节
+[2026-12-23 21:00:45.385] [DEBUG] 新增文件：I:\视频\国家地理\伟大工程巡礼\[国家地理.伟大工程巡礼系列E25.空客A380]National.Geographic.MegaStructures.Airbus.A380.720p.HDTV-DiCH.mkv，分类：Video，大小：1173585615 字节
+[2026-12-23 21:00:45.385] [DEBUG] 新增文件：I:\视频\国家地理\伟大工程巡礼\[国家地理.伟大工程巡礼系列E30.柏林火车站].National.Geographic.Megastructures.Berlin.Train.Terminal.720p.HDTV.x264-NOsegmenT.mkv，分类：Video，大小：1172928089 字节
+[2026-12-23 21:00:45.385] [DEBUG] 新增文件：I:\视频\国家地理\伟大工程巡礼\[国家地理.伟大工程巡礼系列E32.超级钻探平台].National.Geographic.Ultimate.Structures.Super.Rigs.720p.HDTV.x264-PiX.mkv，分类：Video，大小：1565208942 字节
+[2026-12-23 21:00:45.385] [DEBUG] 新增文件：I:\视频\国家地理\伟大工程巡礼\[国家地理.伟大工程巡礼系列E44.战争机器-导弹].National.Geographic.MegaStructures.Missiles.720p.HDTV.x264-DHD.mkv，分类：Video，大小：1173185173 字节
+[2026-12-23 21:00:45.385] [INFO] 扫描进度 1525/377927：I:\视频\国家地理\伟大工程巡礼\[国家地理.伟大工程巡礼系列E46.超级工厂-阿帕奇直升机]National.Geographic.Ultimate.Factories.Apache.Helicopter.BluRay.720p.x264-BlueHD.chs.srt
+[2026-12-23 21:00:45.385] [DEBUG] 跳过未配置类别的文件（累计 400 个）：I:\视频\国家地理\伟大工程巡礼\[国家地理.伟大工程巡礼系列E46.超级工厂-阿帕奇直升机]National.Geographic.Ultimate.Factories.Apache.Helicopter.BluRay.720p.x264-BlueHD.chs.srt
+[2026-12-23 21:00:45.385] [DEBUG] 新增文件：I:\视频\国家地理\伟大工程巡礼\[国家地理.伟大工程巡礼系列E46.超级工厂-阿帕奇直升机]National.Geographic.Ultimate.Factories.Apache.Helicopter.BluRay.720p.x264-BlueHD.mkv，分类：Video，大小：1564912394 字节
+[2026-12-23 21:00:45.386] [DEBUG] 新增文件：I:\视频\国家地理\伟大工程巡礼\[国家地理.伟大工程巡礼系列E47.战争机器-枪].National.Geographic.Megastructures.Machine.Guns.720p.HDTV.x264-DHD.mkv，分类：Video，大小：1173351372 字节
+[2026-12-23 21:00:45.386] [DEBUG] 新增文件：I:\视频\国家地理\伟大工程巡礼\[国家地理.伟大工程巡礼系列E48.巴拿马大运河].National.Geographic.Megastructures.Panama.Canal.720p.HDTV.x264-DiCH.mkv，分类：Video，大小：1173523614 字节
+[2026-12-23 21:00:45.386] [DEBUG] 新增文件：I:\视频\国家地理\伟大工程巡礼\[国家地理.伟大工程巡礼系列E51.超级工厂-法拉利跑车].National.Geographic.Ultimate.Factories.Ferrari.720p.HDTV.x264-DHD.avi，分类：Video，大小：1569861632 字节
+[2026-12-23 21:00:45.386] [DEBUG] 新增文件：I:\视频\国家地理\伟大工程巡礼\[国家地理.伟大工程巡礼系列E54.超级潜艇].National.Geographic.Ultimate.Structures.Super.Sub.720p.HDTV.x264-PiX.mkv，分类：Video，大小：1172837049 字节
+[2026-12-23 21:00:45.386] [DEBUG] 新增文件：I:\视频\国家地理\伟大工程巡礼\[国家地理.伟大工程巡礼系列E57.超级管道]National.Geographic.Megastructures.Super.Pipeline.720p.HDTV.x264-DiCH.mkv，分类：Video，大小：1173439313 字节
+[2026-12-23 21:00:45.387] [DEBUG] 新增文件：I:\视频\国家地理\伟大工程巡礼\[国家地理.伟大工程巡礼系列E59.超级直升机].National.Geographic.Ultimate.Structures.Super.Copter.720p.HDTV.x264-PiX.mkv，分类：Video，大小：1172771310 字节
+[2026-12-23 21:00:45.387] [DEBUG] 新增文件：I:\视频\国家地理\伟大工程巡礼\[国家地理.伟大工程巡礼系列E60.超级工厂-哈雷机车]National.Geographic.Ultimate.Factories.Harley.Davidson.720p.HDTV.x264-DiCH.mkv，分类：Video，大小：1173626136 字节
+[2026-12-23 21:00:45.387] [DEBUG] 新增文件：I:\视频\国家地理\伟大工程巡礼\[国家地理.伟大工程巡礼系列E61.超级工厂-强鹿收割机]National.Geographic.Ultimate.Factories.John.Deere.720p.HDTV.x264-TERRA.mkv，分类：Video，大小：1173412987 字节
+[2026-12-23 21:00:45.387] [DEBUG] 新增文件：I:\视频\国家地理\伟大工程巡礼\[国家地理.伟大工程巡礼系列E63.超级工厂-M1艾布兰主战坦克]National.Geographic.Ultimate.Factories.Tanks.M1.Abrams.720p.HDTV.x264-DHD.mkv，分类：Video，大小：1537288029 字节
+[2026-12-23 21:00:45.387] [DEBUG] 新增文件：I:\视频\国家地理\伟大工程巡礼\[国家地理.伟大工程巡礼系列E68.未来火车].National.Geographic.Megastructures.Future.Trains.720p.HDTV.x264-DiCH.mkv，分类：Video，大小：1173851171 字节
+[2026-12-23 21:00:45.387] [INFO] 扫描进度 1550/377927：I:\视频\国家地理\伟大工程巡礼\[国家地理.伟大工程巡礼系列E75.玛丽皇后2号].National.Geographic.Megastructures.Queen.Mary.2.720p.HDTV.x264-DiCH.chs.srt
+[2026-12-23 21:00:45.388] [DEBUG] 新增文件：I:\视频\国家地理\伟大工程巡礼\[国家地理.伟大工程巡礼系列E91.大型强子对撞机]National.Geographic.Megastructures.Atom.Smasher.720p.HDTV.x264-DiCH.mkv，分类：Video，大小：1173770035 字节
+[2026-12-23 21:00:45.388] [DEBUG] 新增文件：I:\视频\国家地理\伟大工程巡礼\[国家地理.伟大工程巡礼系列E96.鸟巢]National.Geographic.Megastructures.Beijing.National.Stadium.720p.HDTV.x264-DHD.mkv，分类：Video，大小：1174097330 字节
+[2026-12-23 21:00:46.993] [DEBUG] 新增文件：I:\视频\国家地理\伟大工程巡礼\国家地理.伟大工程巡礼.再造胡佛水坝.N.G.megastructures.reinventing.hoover.dam.HDTV.MiniSD-TLF.mkv，分类：Video，大小：324793083 字节
+[2026-12-23 21:00:48.595] [DEBUG] 新增文件：I:\视频\国家地理\伟大工程巡礼\国家地理.伟大工程巡礼.利翁安提利翁大桥.N.G.megastructures.megabridges.greece.HDTV.MiniSD-TLF.mkv，分类：Video，大小：331933856 字节
+[2026-12-23 21:00:50.270] [DEBUG] 新增文件：I:\视频\国家地理\伟大工程巡礼\国家地理.伟大工程巡礼.弗吉尼亚级攻击核潜艇.N.G.megastructures.uss.virginia.HDTV.MiniSD-TLF.mkv，分类：Video，大小：331896479 字节
+[2026-12-23 21:00:51.968] [DEBUG] 新增文件：I:\视频\国家地理\伟大工程巡礼\国家地理.伟大工程巡礼.米约大桥.N.G.megastructures.millau.bridge.HDTV.MiniSD-TLF.mkv，分类：Video，大小：347511761 字节
+[2026-12-23 21:00:53.549] [DEBUG] 新增文件：I:\视频\国家地理\伟大工程巡礼\国家地理.伟大工程巡礼.纽约环保摩天大楼.N.G.megastructures.ultimate.skyscraper.nyc.HDTV.MiniSD-TLF.mkv，分类：Video，大小：331051501 字节
+[2026-12-23 21:00:53.567] [DEBUG] 新增文件：I:\视频\国家地理\【国家地理－万里长城】(全2集) (720P) [2.18G]\【万里长城㈠蒙古入侵】National.Geographic.Great.Wall.Of.China①Mongol.Invaders.720p.HDTV.x264.mkv，分类：Video，大小：1173418886 字节
+[2026-12-23 21:00:53.567] [DEBUG] 新增文件：I:\视频\国家地理\【国家地理－万里长城】(全2集) (720P) [2.18G]\【万里长城㈡神龙盘踞】National.Geographic.Great.Wall.Of.China②Protecting.The.Dragon.720p.HDTV.x264.mkv，分类：Video，大小：1173572006 字节
+[2026-12-23 21:00:55.931] [DEBUG] 新增文件：I:\视频\哈勃眼中的宇宙\[遥望星空_哈勃眼中的宇宙].Hubble's.View.Of.The.Universe.avi，分类：Video，大小：466413568 字节
+[2026-12-23 21:00:56.613] [DEBUG] 新增文件：I:\视频\哈勃太空望远镜\10月3日：NGC.4522和4402（包括四段1080P视频片段）.zip，分类：Archive，大小：134782951 字节
+[2026-12-23 21:00:56.613] [DEBUG] 新增文件：I:\视频\哈勃太空望远镜\8月23日《哈勃太空望远镜Top100超高清原始片源》（Hubble.Top.100.Original）TIF.及.JPG格式.rar，分类：Archive，大小：2019423756 字节
+[2026-12-23 21:00:56.822] [DEBUG] 新增文件：I:\视频\哈勃太空望远镜\8月24日哈勃太空望远镜Top100超高清原始片源压缩版，宽度多为1280像素.zip，分类：Archive，大小：27476777 字节
+[2026-12-23 21:00:58.267] [DEBUG] 新增文件：I:\视频\哈勃太空望远镜\9月10日哈勃“重生”后首批原图.The.Rebirth.of.Hubble.Sep.2009.rar，分类：Archive，大小：301818431 字节
+[2026-12-23 21:00:58.352] [DEBUG] 新增文件：I:\视频\哈勃太空望远镜\9月22日：哈勃TOP100图片.中文注释.pdf，分类：Document，大小：10602689 字节
+[2026-12-23 21:00:58.352] [INFO] 扫描进度 1575/377927：I:\视频\哈勃太空望远镜\9月23日：（单幅图片）宏伟的螺旋星系M81（689MB）.tif
+[2026-12-23 21:00:58.352] [DEBUG] 新增文件：I:\视频\哈勃太空望远镜\9月23日：（单幅图片）宏伟的螺旋星系M81（689MB）.tif，分类：Image，大小：723028048 字节
+[2026-12-23 21:00:58.846] [DEBUG] 新增文件：I:\视频\哈勃太空望远镜\[国家地理地图集地球和太空].NG-Maps.zip，分类：Archive，大小：98075201 字节
+[2026-12-23 21:00:58.846] [DEBUG] 新增文件：I:\视频\哈勃太空望远镜\[最大影像：哈勃望远镜3D].IMAX.Hubble.2010.Blu-ray.RE.x264.1080P.DTS.MySilu.mkv，分类：Video，大小：4686824959 字节
+[2026-12-23 21:00:58.852] [DEBUG] 新增文件：I:\视频\再说长江\[再说长江].Recovering.The.Yangtse.River.EP01.x264.480p.AAC.HDTVRE-CHD.mkv，分类：Video，大小：573327524 字节
+[2026-12-23 21:00:58.852] [DEBUG] 新增文件：I:\视频\再说长江\[再说长江].Recovering.The.Yangtse.River.EP02.x264.480p.AAC.HDTVRE-CHD.mkv，分类：Video，大小：578747730 字节
+[2026-12-23 21:00:58.852] [DEBUG] 新增文件：I:\视频\再说长江\[再说长江].Recovering.The.Yangtse.River.EP03.x264.480p.AAC.HDTVRE-CHD.mkv，分类：Video，大小：578636855 字节
+[2026-12-23 21:00:58.858] [DEBUG] 新增文件：I:\视频\再说长江\[再说长江].Recovering.The.Yangtse.River.EP04.x264.480p.AAC.HDRE.mkv，分类：Video，大小：578412912 字节
+[2026-12-23 21:00:58.858] [DEBUG] 新增文件：I:\视频\再说长江\[再说长江].Recovering.The.Yangtse.River.EP05.x264.480p.AAC.HDRE.mkv，分类：Video，大小：578578371 字节
+[2026-12-23 21:00:58.858] [DEBUG] 新增文件：I:\视频\再说长江\[再说长江].Recovering.The.Yangtse.River.EP06.x264.480p.AAC.HDRE.mkv，分类：Video，大小：578498239 字节
+[2026-12-23 21:00:58.858] [DEBUG] 新增文件：I:\视频\再说长江\[再说长江].Recovering.The.Yangtse.River.EP07.x264.480p.AAC.HDRE.mkv，分类：Video，大小：574620007 字节
+[2026-12-23 21:00:58.858] [DEBUG] 新增文件：I:\视频\再说长江\[再说长江].Recovering.The.Yangtse.River.EP08.x264.480p.AAC.HDRE.mkv，分类：Video，大小：578433550 字节
+[2026-12-23 21:00:58.858] [DEBUG] 新增文件：I:\视频\再说长江\[再说长江].Recovering.The.Yangtse.River.EP09.x264.480p.AAC.HDRE.mkv，分类：Video，大小：576808046 字节
+[2026-12-23 21:00:58.858] [DEBUG] 新增文件：I:\视频\再说长江\[再说长江].Recovering.The.Yangtse.River.EP10.x264.480p.AAC.HDRE.mkv，分类：Video，大小：574472385 字节
+[2026-12-23 21:00:58.858] [INFO] 扫描进度 1600/377927：I:\视频\健康之路\[LessBug]2008.01.31.健康之路_谁动了孩子的胃口.rmvb
+[2026-12-23 21:00:59.357] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.02.08.健康之路_和谐养生——四季.flv，分类：Video，大小：89687630 字节
+[2026-12-23 21:00:59.672] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.02.09.健康之路_和谐养生——饮食(上).flv，分类：Video，大小：62448389 字节
+[2026-12-23 21:00:59.886] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.02.09.健康之路_和谐养生——饮食(下).flv，分类：Video，大小：40325958 字节
+[2026-12-23 21:01:00.176] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.02.10.健康之路_和谐养生——情绪(上).flv，分类：Video，大小：56508401 字节
+[2026-12-23 21:01:00.409] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.02.10.健康之路_和谐养生——情绪(下).flv，分类：Video，大小：39795880 字节
+[2026-12-23 21:01:00.409] [INFO] 扫描进度 1625/377927：I:\视频\健康之路\[LessBug]2008.03.28.健康之路_今天你吃豆了吗.rmvb
+[2026-12-23 21:01:01.805] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.04.25.健康之路_中医按摩备战奥运.avi，分类：Video，大小：287858688 字节
+[2026-12-23 21:01:03.220] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.04.29.健康之路_难以放手的颈痛.avi，分类：Video，大小：287733760 字节
+[2026-12-23 21:01:04.629] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.04.30.健康之路_向口腔溃疡说不.avi，分类：Video，大小：287238144 字节
+[2026-12-23 21:01:06.022] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.05.02.健康之路_养生系列——顺四时.avi，分类：Video，大小：288739328 字节
+[2026-12-23 21:01:07.497] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.05.03.健康之路_养生系列——节饮食.avi，分类：Video，大小：287686656 字节
+[2026-12-23 21:01:08.913] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.05.04.健康之路_养生系列——调情志.avi，分类：Video，大小：287766528 字节
+[2026-12-23 21:01:10.343] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.05.05.健康之路_养生系列——慎用药.avi，分类：Video，大小：287893504 字节
+[2026-12-23 21:01:11.748] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.05.08.健康之路_从弯腰驼背到亭亭玉立.avi，分类：Video，大小：287201280 字节
+[2026-12-23 21:01:13.151] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.05.12.健康之路_与主食亲密接触.avi，分类：Video，大小：287266816 字节
+[2026-12-23 21:01:14.637] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.05.14.健康之路_夏季养心计划.avi，分类：Video，大小：286709760 字节
+[2026-12-23 21:01:16.038] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.06.10.健康之路_终生不断奶.avi，分类：Video，大小：287346688 字节
+[2026-12-23 21:01:17.454] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.06.16.健康之路_爱上主食.avi，分类：Video，大小：287148032 字节
+[2026-12-23 21:01:18.874] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.06.17.健康之路_冬病夏治正当时.avi，分类：Video，大小：287008768 字节
+[2026-12-23 21:01:20.302] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.06.18.健康之路_小心肾受伤.avi，分类：Video，大小：286607360 字节
+[2026-12-23 21:01:21.779] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.06.20.健康之路_胸外科医生集体戒烟.avi，分类：Video，大小：286896128 字节
+[2026-12-23 21:01:23.212] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.06.23.健康之路_饮食——人之命脉.avi，分类：Video，大小：287442944 字节
+[2026-12-23 21:01:24.592] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.06.26.健康之路_饮食与高血脂.avi，分类：Video，大小：286537728 字节
+[2026-12-23 21:01:26.009] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.06.27.健康之路_蹊跷的阑尾炎.avi，分类：Video，大小：286873600 字节
+[2026-12-23 21:01:27.419] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.06.30.健康之路_膳食与就餐十大平衡.avi，分类：Video，大小：286996480 字节
+[2026-12-23 21:01:27.419] [INFO] 扫描进度 1650/377927：I:\视频\健康之路\[LessBug]2008.07.01.健康之路_夏季养生——吃啥我做主.avi
+[2026-12-23 21:01:28.831] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.07.01.健康之路_夏季养生——吃啥我做主.avi，分类：Video，大小：286611456 字节
+[2026-12-23 21:01:30.274] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.07.02.健康之路_夏季养生——自我保健ABC.avi，分类：Video，大小：286611456 字节
+[2026-12-23 21:01:31.673] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.07.03.健康之路_夏季养生——皮肤无烦恼.avi，分类：Video，大小：286517248 字节
+[2026-12-23 21:01:33.068] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.07.04.健康之路_夏季养生——心静自然凉.avi，分类：Video，大小：286511104 字节
+[2026-12-23 21:01:34.465] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.07.07.健康之路_谁动了我们的血管.avi，分类：Video，大小：287227904 字节
+[2026-12-23 21:01:35.863] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.07.08.健康之路_脑中的“虫”影.avi，分类：Video，大小：286760960 字节
+[2026-12-23 21:01:37.277] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.07.09.健康之路_胸部丰满的男人.avi，分类：Video，大小：286572544 字节
+[2026-12-23 21:01:38.661] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.07.10.健康之路_蛇形腿的侗族女孩.avi，分类：Video，大小：286494720 字节
+[2026-12-23 21:01:40.155] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.07.11.健康之路_夏季饮料挑着喝.avi，分类：Video，大小：286083072 字节
+[2026-12-23 21:01:41.626] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.07.14.健康之路_对话希望——大肠癌可防可治.avi，分类：Video，大小：286541824 字节
+[2026-12-23 21:01:43.028] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.07.15.健康之路_颈椎病新手术.avi，分类：Video，大小：285810688 字节
+[2026-12-23 21:01:44.423] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.07.16.健康之路_食中之宝——燕麦.avi，分类：Video，大小：285884416 字节
+[2026-12-23 21:01:45.832] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.07.17.健康之路_想做女人的他.avi，分类：Video，大小：285992960 字节
+[2026-12-23 21:01:47.218] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.07.18.健康之路_甜食该不该吃.avi，分类：Video，大小：285812736 字节
+[2026-12-23 21:01:48.623] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.07.21.健康之路_给肝脏减肥.avi，分类：Video，大小：286734336 字节
+[2026-12-23 21:01:50.068] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.07.22.健康之路_孩子弱视早矫治.avi，分类：Video，大小：285882368 字节
+[2026-12-23 21:01:51.450] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.07.23.健康之路_莫让近视再加深.avi，分类：Video，大小：285992960 字节
+[2026-12-23 21:01:52.852] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.07.24.健康之路_当头部意外受伤.avi，分类：Video，大小：286164992 字节
+[2026-12-23 21:01:54.240] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.07.25.健康之路_我为减肥忙.avi，分类：Video，大小：285921280 字节
+[2026-12-23 21:01:55.722] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.07.28.健康之路_健康大讲堂——凡膳皆药寓医于食.avi，分类：Video，大小：286760960 字节
+[2026-12-23 21:01:57.101] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.07.29.健康之路_救救我的“白血公主”.avi，分类：Video，大小：285892608 字节
+[2026-12-23 21:01:58.509] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.07.30.健康之路_不可忽视的胃疼.avi，分类：Video，大小：285997056 字节
+[2026-12-23 21:01:59.943] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.07.31.健康之路_食鸭有道.avi，分类：Video，大小：286009344 字节
+[2026-12-23 21:02:01.326] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.08.01.健康之路_胸口的不定时“炸弹”.avi，分类：Video，大小：286197760 字节
+[2026-12-23 21:02:02.809] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.08.04.健康之路_健康大讲堂——饮食——人之命脉.avi，分类：Video，大小：287158272 字节
+[2026-12-23 21:02:02.809] [INFO] 扫描进度 1675/377927：I:\视频\健康之路\[LessBug]2008.08.05.健康之路_健康大讲堂——膳食与就餐十大平衡.avi
+[2026-12-23 21:02:04.219] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2008.08.05.健康之路_健康大讲堂——膳食与就餐十大平衡.avi，分类：Video，大小：286767104 字节
+[2026-12-23 21:02:05.635] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2009.01.01.健康之路_(精编版)健康大讲堂——茶为万病之药勿忘饮茶健身.avi，分类：Video，大小：288598016 字节
+[2026-12-23 21:02:07.054] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2009.01.02.健康之路_(精编版)健康大讲堂——酒为百药之长饮必适量.avi，分类：Video，大小：287457280 字节
+[2026-12-23 21:02:08.443] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2009.01.14.健康之路_背部僵直的男人们.avi，分类：Video，大小：286285824 字节
+[2026-12-23 21:02:09.892] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2009.02.04.健康之路_春季宜养肝.avi，分类：Video，大小：286177280 字节
+[2026-12-23 21:02:11.313] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2009.02.10.健康之路_我们的眼睛累了.avi，分类：Video，大小：286349312 字节
+[2026-12-23 21:02:12.794] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2009.02.12.健康之路_中医应对腰背痛.avi，分类：Video，大小：286275584 字节
+[2026-12-23 21:02:14.195] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2009.02.13.健康之路_孤独的肾.avi，分类：Video，大小：286144512 字节
+[2026-12-23 21:02:15.579] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2009.02.27.健康之路_劳累的颈椎.avi，分类：Video，大小：286064640 字节
+[2026-12-23 21:02:16.987] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2009.03.11.健康之路_养胃——中医保健.avi，分类：Video，大小：285966336 字节
+[2026-12-23 21:02:18.400] [DEBUG] 新增文件：I:\视频\健康之路\[LessBug]2009.03.12.健康之路_养胃——食物调理.avi，分类：Video，大小：285949952 字节
