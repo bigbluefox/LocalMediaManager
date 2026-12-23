@@ -1,0 +1,15 @@
+D:\Codes\Apps\LocalMediaManager\MediaManager.Infrastructure\bin\Release\net11.0\MediaManager.Infrastructure.deps.json
+D:\Codes\Apps\LocalMediaManager\MediaManager.Infrastructure\bin\Release\net11.0\MediaManager.Infrastructure.dll
+D:\Codes\Apps\LocalMediaManager\MediaManager.Infrastructure\bin\Release\net11.0\MediaManager.Infrastructure.pdb
+D:\Codes\Apps\LocalMediaManager\MediaManager.Infrastructure\bin\Release\net11.0\MediaManager.Core.dll
+D:\Codes\Apps\LocalMediaManager\MediaManager.Infrastructure\bin\Release\net11.0\MediaManager.Core.pdb
+D:\Codes\Apps\LocalMediaManager\MediaManager.Infrastructure\obj\Release\net11.0\MediaManager.Infrastructure.csproj.AssemblyReference.cache
+D:\Codes\Apps\LocalMediaManager\MediaManager.Infrastructure\obj\Release\net11.0\MediaManager.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Codes\Apps\LocalMediaManager\MediaManager.Infrastructure\obj\Release\net11.0\MediaManager.Infrastructure.AssemblyInfoInputs.cache
+D:\Codes\Apps\LocalMediaManager\MediaManager.Infrastructure\obj\Release\net11.0\MediaManager.Infrastructure.AssemblyInfo.cs
+D:\Codes\Apps\LocalMediaManager\MediaManager.Infrastructure\obj\Release\net11.0\MediaManager.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Codes\Apps\LocalMediaManager\MediaManager.Infrastructure\obj\Release\net11.0\MediaMan.E1690D80.Up2Date
+D:\Codes\Apps\LocalMediaManager\MediaManager.Infrastructure\obj\Release\net11.0\MediaManager.Infrastructure.dll
+D:\Codes\Apps\LocalMediaManager\MediaManager.Infrastructure\obj\Release\net11.0\refint\MediaManager.Infrastructure.dll
+D:\Codes\Apps\LocalMediaManager\MediaManager.Infrastructure\obj\Release\net11.0\MediaManager.Infrastructure.pdb
+D:\Codes\Apps\LocalMediaManager\MediaManager.Infrastructure\obj\Release\net11.0\ref\MediaManager.Infrastructure.dll

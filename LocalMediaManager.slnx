@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="MediaManager.App/MediaManager.App.csproj" />
+  <Project Path="MediaManager.Core/MediaManager.Core.csproj" />
+  <Project Path="MediaManager.Infrastructure/MediaManager.Infrastructure.csproj" />
+  <Project Path="MediaManager.Metadata/MediaManager.Metadata.csproj" />
+  <Project Path="MediaManager.Tests/MediaManager.Tests.csproj" />
+</Solution>
